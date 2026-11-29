@@ -55,7 +55,7 @@ export const gymMetadata: Record<string, GymMeta> = {
     reviewHref: "/review/outline/",
     googleMapQuery: "OUTLINE+パーソナルジム",
     type: "女性専用パーソナルジム",
-    hours: "8:00〜23:00",
+    hours: "9:00〜23:00",
   },
   "UNDEUX SUPERBODY（アンドゥスーパーボディ）": {
     image: "/ss-undeux.jpg",
@@ -90,7 +90,7 @@ export const gymMetadata: Record<string, GymMeta> = {
     affiliateUrl: "https://t.felmat.net/fmcl?ak=E45324.1.T82347J.A132329L",
     googleMapQuery: "Apple+GYM+アップルジム",
     type: "海外式ボディメイクジム",
-    hours: "7:00〜23:00",
+    hours: "9:00〜21:25（一部店舗は7:00〜23:05）",
   },
   "ASPI（アスピ）": {
     reviewHref: "/review/aspi/",

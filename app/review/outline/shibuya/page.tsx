@@ -13,13 +13,13 @@ export const metadata: Metadata = {
 const basicInfo = [
   { label: "店舗名", value: "OUTLINE 渋谷店" },
   { label: "エリア", value: "東京都渋谷区渋谷（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間（ブランド標準）", value: "8:00〜23:00（店舗により異なります。公式サイトでご確認ください）" },
+  { label: "営業時間", value: "公式サイトの店舗一覧に掲載がないため、当サイトでは確認できていません（2026年11月29日確認）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
 const faqItems = [
   { q: "OUTLINE渋谷店の料金はいくらですか？", a: "公式サイトの店舗一覧に渋谷店の掲載がないため（2026年11月28日確認）、当サイトでは渋谷店の料金を確認できていません。公式の料金ページでは、フルサポートコースが16回184,800円〜（税込）、入会金は0円です。" },
-  { q: "OUTLINE渋谷店の営業時間を教えてください。", a: "8:00〜23:00です。最新情報は公式サイトでご確認ください。" },
+  { q: "OUTLINE渋谷店の営業時間を教えてください。", a: "公式サイトの店舗一覧に渋谷店の掲載がないため（2026年11月29日確認）、当サイトでは営業時間を確認できていません。" },
   { q: "OUTLINE渋谷店は無料カウンセリングを受けられますか？", a: "はい、無料カウンセリング（体験）が用意されています。公式サイトから予約可能です。" },
   { q: "OUTLINE渋谷店のアクセスを教えてください。", a: "公式サイトの店舗一覧に渋谷店の掲載がないため（2026年11月28日確認）、当サイトでは所在地・アクセスを確認できていません。営業している店舗は公式サイトの店舗一覧でご確認ください。" },
 ];
@@ -55,7 +55,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">OUTLINE 渋谷店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年11月28日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年11月29日</p>
         {/* 2026-11-28 saburo-2 判断：公式の店舗一覧に渋谷店がないことを注記（削除・noindex変更・301はしない） */}
         <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
           <p className="font-bold">ご注意：OUTLINEの公式サイトの店舗一覧に、渋谷店の掲載がありません（2026年11月28日確認）</p>
