@@ -229,7 +229,7 @@ export const AREA_PICKS: Record<string, Pick[]> = {
     { brand: "apple", stores: ["恵比寿東口店"], storeCheckedOn: D22, priceUrl: "https://applegym.jp/shop/ebisu/", priceNote: "個別指導は最大2名までの指導です。" },
   ],
   fukuoka: [
-    { brand: "rizap", stores: ["天神店", "博多店", "小倉店"] },
+    { brand: "rizap", stores: ["博多店", "小倉店"] },
     { brand: "w247", stores: ["福岡薬院・天神店"] },
     { brand: "beyond", stores: ["福岡天神店", "博多店", "香椎駅前店"], storeCheckedOn: D1111 },
     { brand: "aspi", stores: ["福岡天神", "博多"], storeCheckedOn: D1111, priceUrl: "https://aspirest.com/access/fukuoka/fukuoka/" },
@@ -283,7 +283,7 @@ export const AREA_PICKS: Record<string, Pick[]> = {
     { brand: "beyond", stores: ["神戸元町店"] },
   ],
   kyoto: [
-    { brand: "rizap", stores: ["京都四条店", "京都河原町店"] },
+    { brand: "rizap", stores: ["京都河原町店"] },
     { brand: "w247", stores: ["京都河原町店"] },
     { brand: "beyond", stores: ["京都四条店"] },
   ],

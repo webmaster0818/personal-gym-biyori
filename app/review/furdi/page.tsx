@@ -255,7 +255,7 @@ export default function FurdiReview() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           ファディー（FURDI）の口コミ・評判｜月7,678円は46店舗中9店舗・店舗別の料金と解約金を検証
         </h1>
-        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月17日（公式46店舗の店舗別の月会費・プライベート会員・FIT Searchの口コミ21件の内訳・検索上位記事の掲載値を追加）</p>
+        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月30日（比較表のエクササイズコーチの料金を公式の店舗ページで再確認し、プランの条件を追記）</p>
 
         <section className="rounded-xl border border-teal-200 bg-teal-50/60 p-5 mb-6" aria-label="ファディーとは">
           <h2 className="font-bold text-gray-900 mb-3">ファディー（FURDI）とは：要点のまとめ</h2>
@@ -624,7 +624,7 @@ export default function FurdiReview() {
                   <td className="px-3 py-2 text-center text-gray-700 bg-teal-50">7,678円〜</td>
                   <td className="px-3 py-2 text-center text-gray-700">月18,000円〜（マンツーマン30分×月4回）</td>
                   <td className="px-3 py-2 text-center text-gray-700">7,150円〜8,360円（税込・公式 2026年11月26日確認）</td>
-                  <td className="px-3 py-2 text-center text-gray-700">9,900円〜</td>
+                  <td className="px-3 py-2 text-center text-gray-700">パートナーコース（コーチ1名にお客様2名）のデイプラン月4回9,900円〜／1対1は月4回17,600円〜（税込・入会金19,800円・店舗により異なる。公式 2026年11月30日確認）</td>
                 </tr>
                 <tr className="border-b border-gray-100 bg-gray-50">
                   <td className="px-3 py-2 font-medium text-gray-800">指導形式</td>

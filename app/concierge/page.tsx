@@ -120,7 +120,6 @@ const stores: Store[] = [
     ['神奈川', '横浜', '/review/rizap/yokohama/'],
     ['大阪', '梅田', '/review/rizap/umeda/'],
     ['愛知', '名古屋', '/review/rizap/nagoya/'],
-    ['福岡', '天神', '/review/rizap/fukuoka/'],
   ]),
   /* ── 24/7ワークアウト (no affiliate, premium) ─────────── */
   ...mkStores('24/7ワークアウト', {

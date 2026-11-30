@@ -48,7 +48,7 @@ export const gymMetadata: Record<string, GymMeta> = {
     reviewHref: "/review/exercise-coach/",
     googleMapQuery: "エクササイズコーチ",
     type: "AI主導マシントレーニング",
-    hours: "10:00〜22:00",
+    hours: "店舗・曜日により異なります（公式の各店舗ページでは8:00〜22:00の範囲・2026年11月30日確認）",
   },
   "OUTLINE（アウトライン）": {
     image: "/ss-outline.jpg",

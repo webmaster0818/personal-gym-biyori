@@ -11,7 +11,7 @@ import BrandStoreLinks from "@/components/BrandStoreLinks";
 export const metadata: Metadata = {
   title: "RIZAP（ライザップ）の口コミ・評判｜Googleマップ1,057件の集計と「満足度99.6%」の中身、総額382,800円を検証",
   description:
-    "RIZAP（ライザップ）の口コミ・評判を、公式の料金表・会則・店舗一覧で検証します。BASIC・PRIMEの期間別総額と1回あたりの料金、30日間全額返金保証と中途解約の返金計算、全国100店舗の一覧、Googleマップ31店舗・1,057件の集計、公式「満足度99.6%」の調査条件をまとめています。",
+    "RIZAP（ライザップ）の口コミ・評判を、公式の料金表・会則・店舗一覧で検証します。BASIC・PRIMEの期間別総額と1回あたりの料金、30日間全額返金保証と中途解約の返金計算、全国97店舗の一覧、Googleマップ31店舗・1,057件の集計、公式「満足度99.6%」の調査条件をまとめています。",
 };
 
 /*
@@ -23,6 +23,7 @@ export const metadata: Metadata = {
  * 出典のない口コミのカテゴリ別要約（10項目）は削除し、Googleマップ集計と検索上位記事の論点照合に置き換えた。
  */
 const CHECKED = "2026年10月27日";
+const STORE_CHECKED = "2026年11月30日"; // 公式の都道府県別一覧・サイトマップの店舗ページ97件（天神・京都四条・佐世保が掲載なし）
 const RECHECKED = "2026年11月18日"; // 料金・支払い方法・店舗数（都道府県別ページ45件の合計100）・公式トップの満足度表記を再確認
 
 const SRC = {
@@ -50,14 +51,14 @@ const summary = [
   { label: "どんなジムか", value: "RIZAP株式会社（東京都新宿区）が運営する、完全個室・専属トレーナー制のパーソナルジムです。1回50分・週2回のトレーニングに、1日3食の食事指導（LINEで毎日報告）を組み合わせます。公式サイトは会員実績を「18万人以上（2022年8月末時点の累計）」と表記しています。" },
   { label: "料金", value: "BASIC 2ヶ月16回はコース料金327,800円に入会金55,000円を加えた総額382,800円（税込）で、1回あたり23,925円です。月額制のPRIMEは月8回77,000円ですが、別途登録料440,000円と入会金がかかります。" },
   { label: "返金・解約", value: "コース初回利用日から30日以内であれば、理由を問わず返金を受けられる全額返金保証があります。30日を過ぎた後の中途解約は、未実施分のコース費用から違約金（10%または2万円の低い方）を差し引いて返還されます。" },
-  { label: "店舗", value: "公式の店舗一覧に掲載されているのは全国100店舗・45都道府県です（鳥取県・島根県は店舗なし）。女性専用店舗は銀座（女性専用）の1店舗で、営業時間は錦糸町店を除き7:00〜23:00です。" },
+  { label: "店舗", value: "公式の店舗一覧に掲載されているのは全国97店舗・45都道府県です（鳥取県・島根県は店舗なし・2026年11月30日確認）。女性専用店舗は銀座（女性専用）の1店舗で、営業時間は錦糸町店を除き7:00〜23:00です。" },
   { label: "向いている方", value: "費用をかけてでも、食事を含めた生活習慣を短期間で管理してもらいたい方に向いています。費用を抑えたい方や、糖質を段階的に調整する食事管理に抵抗がある方は、他のジムと比較してから判断されることをおすすめします。" },
   { label: "口コミ", value: "当サイトが集計したGoogleマップの31店舗・1,057件の評点は、店舗単純平均4.49です。トレーナーの説明のわかりやすさや包括的なサポートを評価する声が多く、料金の高さと一部店舗の内装の古さが主な指摘です。" },
 ];
 
 const basicInfo = [
   { label: "運営会社", value: "RIZAP株式会社（東京都新宿区西新宿8-17-1 住友不動産新宿グランドタワー36階・2010年5月設立・代表取締役社長 瀬戸健）" },
-  { label: "店舗数", value: "全国100店舗・45都道府県（公式の都道府県別店舗一覧を当サイトで集計・2026年10月27日確認）" },
+  { label: "店舗数", value: "全国97店舗・45都道府県（公式の都道府県別店舗一覧を当サイトで集計・2026年11月30日確認）" },
   { label: "営業時間", value: "7:00〜23:00（錦糸町店のみ10:00〜22:00）" },
   { label: "トレーニング", value: "1回50分・週2回が基本。完全個室・専属トレーナー制" },
   { label: "入会条件", value: "満16歳以上（18歳未満は親権者の同意が必要）。妊娠中の方は入会不可。小学生以下の子どもの同伴は不可（会則）" },
@@ -71,8 +72,8 @@ const strengths = [
     desc: "公式サイトでは、2ヶ月で180食を専属トレーナーが指導すると説明しています。食事は写真付きでLINEから毎日報告し、糖質は「減量期」「筋肉向上期」「スタイルキープ期」の3段階で調整します。医師や管理栄養士を含む専門チームには、食事や健康面の相談ができます。",
   },
   {
-    title: "全国100店舗・7時から23時まで営業",
-    desc: "公式の店舗一覧には45都道府県・100店舗が掲載されており、錦糸町店を除く99店舗が7:00〜23:00の営業です。出勤前や仕事帰りにも予約を入れやすい営業時間です。",
+    title: "全国97店舗・7時から23時まで営業",
+    desc: "公式の店舗一覧には45都道府県・97店舗が掲載されており（2026年11月30日確認）、錦糸町店を除く96店舗が7:00〜23:00の営業です。出勤前や仕事帰りにも予約を入れやすい営業時間です。",
   },
   {
     title: "30日間の全額返金保証を会則で定めている",
@@ -131,7 +132,7 @@ const issueCheck = [
   { issue: "食事制限がつらい", official: "公式は糖質を3段階で調整する方式と説明しています。毎食へのフィードバックは専属トレーナーが行い、管理栄養士には相談できる体制です。" },
   { issue: "卒業後にリバウンドする", official: "BASICは期間を定めたコースです。継続型のPRIMEは平均継続期間を20ヶ月（2021年度の契約者実績）と公表しています。" },
   { issue: "返金保証は本当に使えるのか", official: "会則第26条で、初回利用日から30日以内・来店書面での手続きを条件に、支払い済みの諸費用の全額を返還すると定めています。" },
-  { issue: "店舗数（記事により119店舗など）", official: "2026年10月27日時点の公式店舗一覧は100店舗・45都道府県です。古い記事の店舗数は現在と一致しません。" },
+  { issue: "店舗数（記事により119店舗など）", official: "2026年11月30日時点の公式店舗一覧は97店舗・45都道府県です。古い記事の店舗数は現在と一致しません。" },
 ];
 
 const faqItems = [
@@ -185,7 +186,7 @@ const storesByRegion: { region: string; stores: StoreItem[] }[] = [
   { region: "愛知県", stores: [{ name: "名古屋栄", href: "/review/rizap/nagoya/" }, { name: "名駅南" }, { name: "金山", href: "/review/rizap/kanayama/" }, { name: "豊橋" }, { name: "刈谷" }] },
   { region: "三重県", stores: [{ name: "四日市" }] },
   { region: "滋賀県", stores: [{ name: "滋賀" }] },
-  { region: "京都府", stores: [{ name: "京都四条" }, { name: "京都河原町" }] },
+  { region: "京都府", stores: [{ name: "京都河原町" }] },
   { region: "大阪府", stores: [{ name: "梅田", href: "/review/rizap/umeda/" }, { name: "なんば", href: "/review/rizap/namba/" }, { name: "天王寺", href: "/review/rizap/tennoji/" }, { name: "京橋" }, { name: "江坂" }, { name: "枚方" }, { name: "堺東" }, { name: "岸和田" }] },
   { region: "兵庫県", stores: [{ name: "神戸", href: "/review/rizap/kobe/" }, { name: "西宮北口" }, { name: "尼崎" }, { name: "明石" }, { name: "姫路" }] },
   { region: "奈良県", stores: [{ name: "奈良" }] },
@@ -197,9 +198,9 @@ const storesByRegion: { region: string; stores: StoreItem[] }[] = [
   { region: "香川県", stores: [{ name: "高松" }] },
   { region: "愛媛県", stores: [{ name: "松山" }] },
   { region: "高知県", stores: [{ name: "高知" }] },
-  { region: "福岡県", stores: [{ name: "天神", href: "/review/rizap/fukuoka/" }, { name: "博多", href: "/review/rizap/hakata/" }, { name: "小倉" }, { name: "久留米" }] },
+  { region: "福岡県", stores: [{ name: "博多", href: "/review/rizap/hakata/" }, { name: "小倉" }, { name: "久留米" }] },
   { region: "佐賀県", stores: [{ name: "佐賀" }] },
-  { region: "長崎県", stores: [{ name: "長崎" }, { name: "佐世保" }] },
+  { region: "長崎県", stores: [{ name: "長崎" }] },
   { region: "熊本県", stores: [{ name: "熊本", href: "/review/rizap/kumamoto/" }] },
   { region: "大分県", stores: [{ name: "大分" }] },
   { region: "宮崎県", stores: [{ name: "宮崎" }] },
@@ -262,7 +263,7 @@ export default function RizapReview() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           RIZAP（ライザップ）の口コミ・評判｜Googleマップ1,057件の集計と「満足度99.6%」の中身、総額382,800円を検証
         </h1>
-        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月18日（料金・支払い方法・店舗数100を公式サイトで再確認し、公式の「満足度99.6%」の調査条件、卒業後・リバウンドの論点、検索上位記事の調査規模の比較を追加。会則・営業時間・運営会社は2026年10月27日確認）</p>
+        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月30日（公式の店舗一覧を再確認し、掲載のなくなった天神・京都四条・佐世保の3店舗を店舗一覧から外して97店舗に訂正。2026年11月18日に料金・支払い方法を公式サイトで再確認し、公式の「満足度99.6%」の調査条件、卒業後・リバウンドの論点、検索上位記事の調査規模の比較を追加。会則・営業時間・運営会社は2026年10月27日確認）</p>
 
         <section className="rounded-xl border border-teal-200 bg-teal-50/60 p-5 mb-6" aria-label="RIZAPとは">
           <h2 className="font-bold text-gray-900 mb-3">RIZAP（ライザップ）とは：要点のまとめ</h2>
@@ -299,7 +300,7 @@ export default function RizapReview() {
             <li><a href="#s6b" className="text-teal-600 hover:underline">公式の「満足度99.6%」と卒業後・リバウンドの論点</a></li>
             <li><a href="#s8" className="text-teal-600 hover:underline">他のジムと比較（2ヶ月16回の総額）</a></li>
             <li><a href="#s10" className="text-teal-600 hover:underline">RIZAPのよくある質問</a></li>
-            <li><a href="#s11" className="text-teal-600 hover:underline">RIZAPの店舗一覧（全国100店舗）</a></li>
+            <li><a href="#s11" className="text-teal-600 hover:underline">RIZAPの店舗一覧（全国97店舗）</a></li>
             <li><a href="#s12" className="text-teal-600 hover:underline">RIZAPが気になった方へ</a></li>
             <li><a href="#s13" className="text-teal-600 hover:underline">他のパーソナルジムも見る</a></li>
           </ol>
@@ -658,7 +659,7 @@ export default function RizapReview() {
         <section id="stores" className="mb-12">
           <h2 id="s11" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">RIZAPの店舗一覧（全国{storeTotal}店舗）</h2>
           <p className="text-sm text-gray-700 mb-4 leading-relaxed">
-            公式の都道府県別店舗一覧に掲載されている店舗を、当サイトで都道府県ごとに集計しました（{CHECKED}確認）。店舗数が多いのは{topRegions.map((r) => `${r.region}（${r.stores.length}店舗）`).join("・")}です。リンクのある店舗は、当サイトの店舗別ページをご覧いただけます。
+            公式の都道府県別店舗一覧に掲載されている店舗を、当サイトで都道府県ごとに集計しました（{STORE_CHECKED}確認）。店舗数が多いのは{topRegions.map((r) => `${r.region}（${r.stores.length}店舗）`).join("・")}です。リンクのある店舗は、当サイトの店舗別ページをご覧いただけます。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
@@ -686,7 +687,7 @@ export default function RizapReview() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            出典: <Src href={SRC.studios}>RIZAP公式 店舗検索（都道府県別一覧）</Src>（{CHECKED}確認）。鳥取県・島根県には店舗がありません。営業時間は錦糸町店が10:00〜22:00、その他の店舗は7:00〜23:00です。出店・閉店により変わる場合があるため、最新の店舗情報は公式サイトでご確認ください。
+            出典: <Src href={SRC.studios}>RIZAP公式 店舗検索（都道府県別一覧）</Src>（{STORE_CHECKED}確認）。鳥取県・島根県には店舗がありません。営業時間は錦糸町店が10:00〜22:00、その他の店舗は7:00〜23:00です。出店・閉店により変わる場合があるため、最新の店舗情報は公式サイトでご確認ください。
           </p>
         </section>
 

@@ -222,7 +222,7 @@ export default function NexusReview() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           Nexusジム（ネクサス）の口コミ・評判｜料金・入会金と60日のボディメイク保証を公式で確認
         </h1>
-        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月17日（公式料金表・店舗一覧を再確認し、ボディメイク保証制度・マイベストの最新評価・検索上位記事との記載の違いを追加）</p>
+        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月30日（比較表のエクササイズコーチの料金を公式の店舗ページで再確認し、プランの条件を追記）</p>
 
         <section className="rounded-xl border border-teal-200 bg-teal-50/60 p-5 mb-6" aria-label="Nexusジムとは">
           <h2 className="font-bold text-gray-900 mb-3">Nexusジム（NEXUSパーソナルジム）とは：要点のまとめ</h2>
@@ -522,7 +522,7 @@ export default function NexusReview() {
                   <td className="px-3 py-2 text-center text-gray-700 bg-teal-50">月18,000円〜（マンツーマン30分×月4回）</td>
                   <td className="px-3 py-2 text-center text-gray-700">月額7,678円〜（店舗により異なる）</td>
                   <td className="px-3 py-2 text-center text-gray-700">月額制</td>
-                  <td className="px-3 py-2 text-center text-gray-700">月額9,900円〜</td>
+                  <td className="px-3 py-2 text-center text-gray-700">パートナーコース（コーチ1名にお客様2名）のデイプラン月4回9,900円〜／1対1は月4回17,600円〜（税込・入会金19,800円・店舗により異なる。公式 2026年11月30日確認）</td>
                 </tr>
                 <tr className="border-b border-gray-100 bg-gray-50">
                   <td className="px-3 py-2 font-medium text-gray-800">指導形式</td>

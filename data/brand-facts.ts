@@ -54,7 +54,7 @@ export const BRAND_FACTS: Record<string, BrandFacts> = {
       { label: "返金保証", value: "コース初回利用日から30日以内に来店・書面で申し出（電話・メール不可）。会則第26条は「支払い済みの諸費用の全額」を返還と規定（第9条で諸費用は入会金・コース費用等）。料金ページ等の表記は「コース料金」。適用後は再入会不可", src: "https://www.rizap.jp/images/rizap_kaisoku.pdf" },
       { label: "中途解約", value: "未実施分のコース費用から、その10%または2万円の低い方を差し引いて返還。入会金など他の費用は返還なし。初回トレーニング前の解約は全額返還（会則第21条）。休会の条項はなし", src: "https://www.rizap.jp/images/rizap_kaisoku.pdf" },
       { label: "支払い", value: "一括は銀行振込・Jデビット。分割は最大60回（実質年率19.8%）", src: "https://www.rizap.jp/guide/payment" },
-      { label: "店舗", value: "公式の都道府県別店舗一覧に100店舗・45都道府県（鳥取・島根なし）。営業時間は7:00〜23:00（錦糸町のみ10:00〜22:00）。女性専用は銀座（女性専用）の1店舗", src: "https://www.rizap.jp/studios/search/area" },
+      { label: "店舗", value: "公式の都道府県別店舗一覧に97店舗・45都道府県（鳥取・島根なし・2026年11月30日確認）。営業時間は7:00〜23:00（錦糸町のみ10:00〜22:00）。女性専用は銀座（女性専用）の1店舗", src: "https://www.rizap.jp/studios/search/area" },
       { label: "会員実績", value: "「18万人以上」（2022年8月末時点の累計会員数）", src: "https://www.rizap.jp/plan" },
       { label: "無料カウンセリング", value: "あり（約60〜90分）。公式に「カウンセリングのみでも問題ございません」「無理な勧誘は一切ございません」", src: "https://www.rizap.jp/" },
     ],
