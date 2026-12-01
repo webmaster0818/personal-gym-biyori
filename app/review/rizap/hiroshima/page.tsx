@@ -37,7 +37,7 @@ const faqJsonLd = {
 };
 
 const relatedStores = [
-  { name: "RIZAP 天神店", href: "/review/rizap/fukuoka/" },
+  { name: "RIZAP 天神店（2026年12月1日時点で公式の店舗一覧に掲載なし）", href: "/review/rizap/fukuoka/" },
   { name: "RIZAP 神戸店", href: "/review/rizap/kobe/" },
   { name: "RIZAP 梅田店", href: "/review/rizap/umeda/" }
 ];

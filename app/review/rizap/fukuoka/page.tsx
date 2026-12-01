@@ -64,10 +64,10 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           RIZAP 天神店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年11月30日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月1日</p>
         {/* 2026-11-30 saburo-2 判断：公式の店舗一覧に天神店がないことを注記（削除・noindex変更・301はしない） */}
         <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
-          <p className="font-bold">ご注意：RIZAPの公式サイトの店舗一覧に、天神店の掲載がありません（2026年11月30日確認）</p>
+          <p className="font-bold">ご注意：RIZAPの公式サイトの店舗一覧に、天神店の掲載がありません（2026年11月30日・12月1日確認）</p>
           <p className="mt-1">当サイトで公式サイトの都道府県別店舗一覧と店舗ページ（97件）を確認したところ、天神店は掲載されていませんでした。福岡県では博多店・小倉店・久留米店が掲載されています。このページの所在地・アクセスは2026年11月12日時点の情報です。ご利用の前に、<a href="https://www.rizap.jp/studios/prefectures/40" target="_blank" rel="noopener nofollow" className="underline">公式サイトの福岡県の店舗一覧</a>で店舗の有無をご確認ください。</p>
         </div>
         <p className="text-sm mb-6">

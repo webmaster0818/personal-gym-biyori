@@ -681,12 +681,6 @@
     "href": "/review/rizap/",
     "stores": [
      {
-      "href": "/review/rizap/fukuoka/",
-      "name": "RIZAP 天神店",
-      "area": "福岡市中央区大名",
-      "indexable": true
-     },
-     {
       "href": "/review/rizap/hakata/",
       "name": "RIZAP 博多店",
       "area": "福岡県福岡市",

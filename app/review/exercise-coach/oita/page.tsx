@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 /* ---------- 基本情報 ---------- */
 const basicInfo = [
   { label: "店舗名", value: "エクササイズコーチ トキハわさだタウン店" },
-  { label: "エリア", value: "大分県大分市（正確な所在地は公式サイト・Googleマップでご確認ください）" },
+  { label: "所在地", value: "大分県大分市大字玉沢字楠本755-1 トキハわさだタウン2街区 3階（公式の店舗一覧・2026年12月1日確認）" },
   { label: "営業時間", value: "10:00〜20:00（定休日は日曜日）（公式の店舗ページ・2026年11月28日確認。最終受付は終了の20〜30分前）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
@@ -64,7 +64,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           エクササイズコーチ トキハわさだタウン店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年11月28日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月1日</p>
 
         {/* ---------- 基本情報テーブル ---------- */}
         <section className="mb-10">
