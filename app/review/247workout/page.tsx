@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import GmapStats from "@/components/GmapStats";
 import Link from "next/link";
+import FelmatText from "@/components/FelmatText";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 import ReviewSummary from "@/components/ReviewSummary";
@@ -501,6 +502,7 @@ export default function Workout247Review() {
           <p className="text-teal-100 text-sm mb-6">
             まずは無料カウンセリングで、目的に合ったコースをご相談ください。
           </p>
+          <FelmatText id="247workout" label="公式サイト（無料カウンセリングの申し込み）" />
           <Link
             href="/#ranking"
             className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm"

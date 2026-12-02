@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FelmatText from "@/components/FelmatText";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 import ReviewSummary from "@/components/ReviewSummary";
@@ -246,6 +247,7 @@ export default function ElementReview() {
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">ELEMENTが気になった方へ</h2>
           <p className="text-teal-100 text-sm mb-6">体験トレーニングにて、ピラティスとパーソナルトレーニングを組み合わせた指導をご体験いただけます。</p>
+          <FelmatText id="element" label="公式サイト（体験トレーニングの申し込み）" />
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">
             ランキングに戻る
           </Link>
