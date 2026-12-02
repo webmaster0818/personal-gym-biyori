@@ -263,9 +263,14 @@
    "name": "エクササイズコーチトキハわさだタウン店",
    "rating": 4.9,
    "reviews": 8,
-   "address": "日本、〒870-1198 大分県大分市玉沢字楠本７５５−１ トキハわさだタウン2街区 3階",
+   "address": "大分県大分市大字玉沢字楠本755-1 トキハわさだタウン2街区 3階",
    "maps": "https://maps.google.com/?cid=13266717961556831279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "status": "OPERATIONAL"
+   "status": "OPERATIONAL",
+   "addressSrc": {
+    "label": "エクササイズコーチ公式の店舗一覧",
+    "url": "https://exercisecoach.co.jp/store/",
+    "checked": "2026-12-02"
+   }
   },
   {
    "name": "パーソナルジム FOLLOW(フォロー) 大分",

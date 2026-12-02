@@ -15,7 +15,7 @@ function gymSlugOf(g: { name: string; address?: string }): string | undefined {
 
 export const metadata: Metadata = dbCityMetadata("sapporo", db as CityDb);
 
-type Gym = { name: string; rating?: number; reviews?: number; address?: string; maps?: string };
+type Gym = { name: string; rating?: number; reviews?: number; address?: string; maps?: string; addressSrc?: { label: string; url: string; checked: string } };
 
 const faqs = [
   {
@@ -77,14 +77,19 @@ export default function SapporoDbPage() {
                 </td>
                 <td className="px-3 py-2 whitespace-nowrap">{g.rating ?? "—"}</td>
                 <td className="px-3 py-2 whitespace-nowrap">{g.reviews?.toLocaleString() ?? "—"}件</td>
-                <td className="px-3 py-2 text-xs text-gray-500">{(g.address || "").replace("日本、", "")}</td>
+                <td className="px-3 py-2 text-xs text-gray-500">
+                  {(g.address || "").replace("日本、", "")}
+                  {g.addressSrc ? (
+                    <span className="block">（所在地の出典：<a href={g.addressSrc.url} target="_blank" rel="nofollow noopener" className="underline">{g.addressSrc.label}</a>・{jaDate(g.addressSrc.checked)}確認）</span>
+                  ) : null}
+                </td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
       <p className="mt-2 text-xs text-gray-400">
-        ※評点・口コミ件数はGoogleマップの{jaDate(db.fetchedAt)}時点の表示値をそのまま転記したもので、当サイトによる評価ではありません。営業状況・料金は、各公式サイトにてご確認ください。ジム名のリンクは、当サイトの店舗ページまたはGoogleマップの該当ページにつながります。
+        ※評点・口コミ件数はGoogleマップの{jaDate(db.fetchedAt)}時点の表示値をそのまま転記したもので、当サイトによる評価ではありません。営業状況・料金は、各公式サイトにてご確認ください。{gyms.some((g) => g.addressSrc) ? "所在地は、出典を併記した行を除きGoogleマップの同時点の表示値です。" : ""}ジム名のリンクは、当サイトの店舗ページまたはGoogleマップの該当ページにつながります。
       </p>
 
       <DbCityPartners slug="sapporo" db={db as CityDb} />
