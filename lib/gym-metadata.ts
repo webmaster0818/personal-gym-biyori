@@ -102,7 +102,7 @@ export const gymMetadata: Record<string, GymMeta> = {
     reviewHref: "/review/katagiri/",
     googleMapQuery: "かたぎり塾",
     type: "理学療法士監修パーソナルジム",
-    hours: "10:00〜22:00",
+    hours: "店舗により異なります（例: 平日10:00〜22:00。公式の各店舗ページ・2026年12月3日確認）",
   },
   "Bodyke（ボディーク）": {
     googleMapQuery: "Bodyke+パーソナルジム",

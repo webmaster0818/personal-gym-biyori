@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 };
 
 /*
+ * 2026-12-03 再確認: 初回体験 4,620円→4,950円・所要 約75分（トレーニング45分）→約90分（体験プログラム50分）を公式トップ・料金ページ・FAQで訂正。その他の料金・入会金・所在地・営業時間外割増は一致。
  * 2026-10-28 改訂: 公式トップ・料金ページ・よくある質問を2026-10-28に確認。
  * 訂正: 「食事指導が含まれており追加費用が不要」→ 食事指導は2週間15,400円の別料金（料金ページ）。
  *       「無料カウンセリング」→ 公式は初回体験4,620円（当日入会で0円）。体験前の相談は問い合わせで可能（FAQ）。
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
  * 削除: 出典のない口コミ要約（「完全個室で人目を気にせず」等）、公式トップ・料金・FAQで確認できない「隠れ家的」「完全個室」の断定（ギャラリー等の他ページは未確認のため、記載の有無は断定しない）。
  * 追加: 1回あたり料金、初月の費用試算、繰越・技術料・持ち物（裸足でのトレーニング）・トレーナーの選び方、第三者の口コミ記事の確認結果。
  */
-const CHECKED = "2026年10月28日";
+const CHECKED = "2026年12月3日";
 
 const SRC = {
   top: "https://bodydesign.cocodakara.net/",
@@ -48,7 +49,7 @@ const summary = [
 const basicInfo = [
   { label: "ジム名", value: "CoCoDakara Body Design 麻布十番店（ココダカラ ボディデザイン）" },
   { label: "所在地", value: "東京都港区東麻布2-22-5（麻布十番駅・赤羽橋駅 徒歩約4分）" },
-  { label: "1回の時間", value: "50分（初回体験はトレーニング45分を含め約75分）" },
+  { label: "1回の時間", value: "50分（初回体験は体験プログラム50分とカウンセリングなどを含め約90分）" },
   { label: "プログラム", value: "機能改善ボディメイク / ストレッチ整体 / マタニティトレーニング / 産後トレーニング" },
   { label: "持ち物", value: "トレーニングウェア上下・飲み物・タオル。裸足でトレーニングするためシューズは不要（希望すれば着用可）" },
   { label: "支払い", value: "クレジットカード・電子マネーのみ（現金不可）" },
@@ -96,7 +97,7 @@ const demerits = [
   },
   {
     title: "体験は有料・直前のキャンセルに費用がかかる",
-    desc: "初回体験は4,620円（当日入会で0円）です。開始2時間前を過ぎた変更・キャンセルは、都度払いでは料金の50%、月額制では1回分の消化となります。",
+    desc: "初回体験は4,950円（当日入会で0円）です。開始2時間前を過ぎた変更・キャンセルは、都度払いでは料金の50%、月額制では1回分の消化となります。",
   },
 ];
 
@@ -106,7 +107,7 @@ const pricingPlans = [
   { name: "月4回", duration: "50分", price: "39,600円/月", note: "税込・1回9,900円（学生37,400円）" },
   { name: "月8回", duration: "50分", price: "77,440円/月", note: "税込・1回9,680円（学生71,280円）" },
   { name: "入会金", duration: "—", price: "19,800円", note: "税込・体験当日の入会で9,900円" },
-  { name: "初回体験", duration: "約75分", price: "4,620円", note: "税込・当日入会で0円" },
+  { name: "初回体験", duration: "約90分", price: "4,950円", note: "税込・当日入会で0円" },
   { name: "食事指導（栄養士監修）", duration: "2週間", price: "15,400円", note: "税込・別料金" },
 ];
 
@@ -114,16 +115,16 @@ const pricingPlans = [
 const firstMonth = [
   { label: "体験当日に入会・月4回", items: "体験0円＋入会金9,900円＋月額39,600円", total: 49500 },
   { label: "体験当日に入会・月8回", items: "体験0円＋入会金9,900円＋月額77,440円", total: 87340 },
-  { label: "後日に入会・月4回", items: "体験4,620円＋入会金19,800円＋月額39,600円", total: 64020 },
+  { label: "後日に入会・月4回", items: "体験4,950円＋入会金19,800円＋月額39,600円", total: 64350 },
   { label: "体験当日に入会・月4回＋食事指導2週間", items: "体験0円＋入会金9,900円＋月額39,600円＋15,400円", total: 64900 },
 ];
 
 const reviewSummary = "当サイトでは2026年10月28日に「ココダカラ ボディデザイン 口コミ」「CoCoDakara Body Design 麻布十番」で検索し、上位のページを確認しました。CoCoDakara Body Designについて、口コミの件数・投稿日・出典を示した第三者の記事や口コミサイトのページは見つかりませんでした。公式トップには「お客様の声」として、年代・職業などの属性つきの声が掲載されていますが、運営者が掲載しているものです。評価の確認には、Googleマップの店舗ページをご利用ください。";
 
 const faqItems = [
-  { q: "CoCoDakara Body Designの入会金はいくらですか？", a: "入会金は19,800円（税込）で、体験当日に入会すると9,900円です。都度払い・月額制のどちらを選ぶ場合も入会が必要です（料金ページ・2026年10月28日確認）。" },
+  { q: "CoCoDakara Body Designの入会金はいくらですか？", a: "入会金は19,800円（税込）で、体験当日に入会すると9,900円です。都度払い・月額制のどちらを選ぶ場合も入会が必要です（料金ページ・2026年12月3日確認）。" },
   { q: "食事指導は料金に含まれますか？", a: "含まれません。食事指導（栄養士監修）は2週間15,400円（税込）の別料金です。公式FAQでは、食事の写真を送ってアドバイスを受けるレコーディングダイエットを採用し、無理な食事制限は求めないとしています。" },
-  { q: "無料体験やカウンセリングはありますか？", a: "初回体験は4,620円（税込）で、体験当日に入会すると0円です。体験はトレーニング45分とカウンセリングなどを含め約75分です。不安な点は体験前でも問い合わせで相談できます（公式FAQ）。" },
+  { q: "無料体験やカウンセリングはありますか？", a: "初回体験は4,950円（税込）で、体験当日に入会すると0円です。体験は体験プログラム50分（姿勢チェック・可動域調整・トレーニング）とカウンセリングなどを含め約90分です（2026年12月3日確認）。不安な点は体験前でも問い合わせで相談できます（公式FAQ）。" },
   { q: "月額制の解約や回数の繰越はどうなりますか？", a: "毎月23日までに申し出ると当月末、24日以降は翌月末の解約です。未利用の回数は、月4回コースは2回まで、月8回コースは4回まで翌月末まで繰り越せます（料金ページ）。返金保証の記載は料金ページ・FAQにありません。" },
   { q: "トレーニング未経験でも大丈夫ですか？", a: "公式FAQでは、運動が苦手な方や習慣がない方でも、低負荷の種目から始めるオーダーメイドのプログラムで進めるとしています。年齢・性別の条件はなく、18歳未満は親権者の同意が必要です。" },
   { q: "持ち物は何が必要ですか？", a: "トレーニングウェア上下・飲み物・タオルを持参します。足裏からの神経伝達を高めるため裸足でトレーニングを行うので、シューズは不要です（希望すれば持参のシューズで可）。" },
@@ -167,7 +168,7 @@ export default function CocodakaraReview() {
           "name": "パーソナルジムびより"
         },
         "datePublished": "2026-04-01",
-        "dateModified": "2026-10-28"
+        "dateModified": "2026-12-03"
       }) }} />
       <Breadcrumb items={[{ name: "口コミ・レビュー", href: "/#ranking" }, { name: "CoCoDakara Body Design" }]} />
 
@@ -175,7 +176,7 @@ export default function CocodakaraReview() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           CoCoDakara Body Design（ココダカラ）の口コミ・評判｜料金を検証
         </h1>
-        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年10月28日（料金・規定・持ち物を公式サイトで再確認し、検索上位の口コミ情報を確認）</p>
+        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年12月3日（料金・入会金・初回体験・所在地を公式サイトで再確認。検索上位の口コミ情報は2026年10月28日確認）</p>
 
         <section className="rounded-xl border border-teal-200 bg-teal-50/60 p-5 mb-6" aria-label="CoCoDakara Body Designとは">
           <h2 className="font-bold text-gray-900 mb-3">CoCoDakara Body Design（ココダカラ）の口コミ・評判と料金：要点のまとめ</h2>
@@ -196,7 +197,7 @@ export default function CocodakaraReview() {
           <img src="/brand-ss/cocodakara.jpg" alt="CoCoDakara Body Designの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">CoCoDakara Body Design 公式サイトのスクリーンショット(2026年9月16日取得)。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <GymCta slug="cocodakara" name="CoCoDakara Body Design" variant="top" heading="CoCoDakara Body Designの初回体験のご案内" note="初回体験は約75分で、InBody（体組成）・姿勢・可動域・動作の評価とトレーニング45分を受けられます。料金は4,620円（税込・当日入会で0円）です（公式サイト 2026年10月28日確認）。" button="CoCoDakara Body Designの初回体験を予約する" />
+        <GymCta slug="cocodakara" name="CoCoDakara Body Design" variant="top" heading="CoCoDakara Body Designの初回体験のご案内" note="初回体験は、体験プログラム50分（姿勢チェック・可動域調整・トレーニング）とカウンセリングなどを含め約90分です。料金は4,950円（税込・当日入会で0円）です（公式サイト 2026年12月3日確認）。" button="CoCoDakara Body Designの初回体験を予約する" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
         <nav className="mb-10 rounded-xl border border-gray-200 bg-gray-50 p-5">
@@ -329,14 +330,14 @@ export default function CocodakaraReview() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-2">体験当日に入会すると、体験料4,620円と入会金の半額9,900円の計14,520円が通常より低くなります。技術料・時間外割増・出張費は含めていません。</p>
+          <p className="text-xs text-gray-500 mt-2">体験当日に入会すると、体験料4,950円と入会金の半額9,900円の計14,850円が通常より低くなります。技術料・時間外割増・出張費は含めていません。</p>
         </section>
 
         {/* 中間CTA */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-orange-500 to-orange-600 rounded-xl p-6 text-center text-white">
             <p className="font-bold text-lg mb-2">体験トレーニングのご案内</p>
-            <p className="text-orange-100 text-sm mb-4">初回体験（約75分・4,620円、当日入会で0円）で、姿勢・可動域の評価とプランの提案を受けられます。</p>
+            <p className="text-orange-100 text-sm mb-4">初回体験（約90分・4,950円、当日入会で0円）で、姿勢・可動域の評価とプランの提案を受けられます。</p>
             <a href="https://t.felmat.net/fmcl?ak=L10446X.1.C147837Q.Q136169A" target="_blank" rel="noopener noreferrer nofollow" className="inline-block bg-white text-orange-600 font-bold py-3 px-8 rounded-lg hover:bg-orange-50 transition-colors">体験トレーニングを予約する</a>
           </div>
         </section>
@@ -351,7 +352,7 @@ export default function CocodakaraReview() {
         </section>
 
         {/* FAQ */}
-      <GymCta slug="cocodakara" name="CoCoDakara Body Design" heading="CoCoDakara Body Designの初回体験のご案内" note="初回体験は約75分で、InBody（体組成）・姿勢・可動域・動作の評価とトレーニング45分を受けられます。料金は4,620円（税込・当日入会で0円）です（公式サイト 2026年10月28日確認）。" button="CoCoDakara Body Designの初回体験を予約する" />
+      <GymCta slug="cocodakara" name="CoCoDakara Body Design" heading="CoCoDakara Body Designの初回体験のご案内" note="初回体験は、体験プログラム50分（姿勢チェック・可動域調整・トレーニング）とカウンセリングなどを含め約90分です。料金は4,950円（税込・当日入会で0円）です（公式サイト 2026年12月3日確認）。" button="CoCoDakara Body Designの初回体験を予約する" />
 
         <section className="mb-12">
           <h2 id="s7" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">CoCoDakara Body Designのよくある質問</h2>

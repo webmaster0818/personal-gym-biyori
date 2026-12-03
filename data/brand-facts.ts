@@ -140,7 +140,7 @@ export const BRAND_FACTS: Record<string, BrandFacts> = {
     facts: [
       { label: "店舗", value: "麻布十番店のみ（港区東麻布2-22-5 ベルス麻布3階・麻布十番駅／赤羽橋駅 徒歩4分）", src: "https://bodydesign.cocodakara.net/" },
       { label: "入会金", value: "19,800円（税込）→ 体験当日入会で9,900円", src: "https://bodydesign.cocodakara.net/price" },
-      { label: "体験", value: "4,620円（税込・約75分・カウンセリング込み）→ 当日入会で0円", src: "https://bodydesign.cocodakara.net/price" },
+      { label: "体験", value: "4,950円（税込・約90分・体験プログラム50分とカウンセリングなどを含む）→ 当日入会で0円（2026年12月3日確認）", src: "https://bodydesign.cocodakara.net/price" },
       { label: "料金（50分・税込）", value: "都度払い10,780円／月4回39,600円・月8回77,440円／学生 月4回37,400円・月8回71,280円", src: "https://bodydesign.cocodakara.net/price" },
       { label: "その他の料金", value: "食事指導（2週間）15,400円、出張費 2km以内2,200円・3km以内2,750円、営業時間外は10%割増", src: "https://bodydesign.cocodakara.net/price" },
       { label: "キャンセル", value: "2時間前まで無料。以降は都度払い50%・月額制は1回消化", src: "https://bodydesign.cocodakara.net/faq" },

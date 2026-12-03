@@ -387,14 +387,14 @@ const stores: Store[] = [
   ]),
   /* ── CoCoDakara (affiliate, mid) ─────────────────────── */
   ...mkStores('CoCoDakara', {
-    price: '月額4万円〜',
+    price: '月4回39,600円〜（税込・1回50分・公式に掲載の店舗は麻布十番店のみ・公式12/3確認）',
     priceCategory: 'mid',
-    hours: '10:00〜22:00',
+    hours: '9:00〜22:00（麻布十番店・公式12/3確認）',
     lateNight: false,
-    features: ['完全個室', '食事指導付き', 'マンツーマン指導'],
+    features: ['マンツーマン指導', '食事指導（別料金オプション）'],
     purpose: ['ダイエット・減量', '筋肥大・ボディメイク', '健康維持・運動不足解消'],
     intensity: ['しっかり追い込みたい', '体験から始めたい'],
-    options: ['食事指導あり', '完全個室', '駅近(徒歩5分以内)'],
+    options: ['食事指導あり', '駅近(徒歩5分以内)'],
     affiliateUrl: COCODAKARA_AFF,
   }, [
     ['東京', '渋谷', '/review/cocodakara/shibuya/'],

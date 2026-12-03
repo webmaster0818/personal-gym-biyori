@@ -209,8 +209,9 @@ export const BRAND_PRICES: BrandPrice[] = [
   {
     slug: "katagiri", name: "かたぎり塾",
     price: "月4プラン 〜33,000円・月8プラン 59,400円・無期限チケット1回8,800円／ペア 月4プラン〜49,500円・月8プラン79,200円（すべて税込）",
-    kind: "月額制", lowest: 33000, entry: "店舗により異なる",
-    officialUrl: "https://katagirijuku.jp/price", area: "全国（店舗ごとの所在地は公式の店舗検索）",
+    kind: "月額制", lowest: 33000, entry: "店舗により異なる（料金ページの他社比較表では0円〜55,000円・税込）",
+    officialUrl: "https://katagirijuku.jp/price", area: "全国（公式の表記は「全国300店舗以上」・店舗ごとの所在地は公式の店舗検索・2026年12月3日確認）",
+    checkedOn: "2026年12月3日",
   },
   {
     slug: "triple-m", name: "トリプルM",
@@ -235,7 +236,8 @@ export const BRAND_PRICES: BrandPrice[] = [
     slug: "cocodakara", name: "CoCoDakara Body Design",
     price: "月4回（50分）39,600円・月8回77,440円／都度払い50分10,780円（すべて税込）。学生料金 月4回37,400円・月8回71,280円",
     kind: "月額制", lowest: 39600, entry: "19,800円（税込）／当日入会9,900円",
-    officialUrl: "https://bodydesign.cocodakara.net/price", area: "東京都港区東麻布（麻布十番駅・赤羽橋駅 徒歩4分）",
+    officialUrl: "https://bodydesign.cocodakara.net/price", area: "東京都港区東麻布（麻布十番駅・赤羽橋駅 徒歩4分・公式に掲載の店舗は麻布十番店のみ・2026年12月3日確認）",
+    checkedOn: "2026年12月3日",
   },
   {
     slug: "plume", name: "PLUME",
