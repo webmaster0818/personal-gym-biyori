@@ -397,9 +397,9 @@ const stores: Store[] = [
     options: ['食事指導あり', '駅近(徒歩5分以内)'],
     affiliateUrl: COCODAKARA_AFF,
   }, [
-    ['東京', '渋谷', '/review/cocodakara/shibuya/'],
-    ['東京', '新宿', '/review/cocodakara/shinjuku/'],
-    ['東京', '池袋', '/review/cocodakara/ikebukuro/'],
+    // 2026-12-03: 公式（bodydesign.cocodakara.net・sitemap含む）に掲載の店舗は麻布十番店のみ。
+    // 渋谷・新宿・池袋は公式に無いため外し、麻布十番店に置き換え（事実の是正）。
+    ['東京', '麻布十番', '/review/cocodakara/'],
   ]),
   /* ── Lastyle (affiliate, mid) ──────────────────────── */
   ...mkStores('Lastyle', {
