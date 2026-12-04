@@ -5,6 +5,7 @@ import { jaDate } from "@/lib/date-ja";
 import fs from "node:fs";
 import path from "node:path";
 import { gymMetadata } from "@/lib/gym-metadata";
+import ListingFelmat, { firstBrandRows } from "@/components/ListingFelmat";
 
 type Gym = { name: string; rating?: number; count: number; address: string; mapsUri?: string; website?: string };
 
@@ -17,12 +18,14 @@ function matchBrand(gymName: string) {
   return null;
 }
 
-export default function AreaGymList({ area, areaName }: { area: string; areaName: string }) {
+// prListing: 専用ページの無い提携ブランド（W2・GYMS）の felmat リンクを各ブランドの最初の行に出す（2026-12-04・指定ページだけ true）
+export default function AreaGymList({ area, areaName, prListing = false }: { area: string; areaName: string; prListing?: boolean }) {
   const raw = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data-area-gyms.json"), "utf-8"));
   const all: Gym[] = raw[area] || [];
   const eligible = all.filter((g) => g.count >= 5);
   const gyms = eligible.slice(0, 30);
   const surveyedAt: string = raw.surveyedAt;
+  const prRows = prListing ? firstBrandRows(gyms.map((g) => g.name)) : new Map<number, string>();
 
   const itemListLd = {
     "@context": "https://schema.org",
@@ -60,6 +63,7 @@ export default function AreaGymList({ area, areaName }: { area: string; areaName
                   )}
                 </div>
                 <p className="text-sm text-gray-600 mt-2">{g.address}</p>
+                <ListingFelmat brand={prRows.get(i)} />
                 <div className="flex flex-wrap gap-3 mt-3 text-sm font-bold">
                   {b?.meta.reviewHref && (
                     <Link href={b.meta.reviewHref} className="text-orange-600 underline underline-offset-2">

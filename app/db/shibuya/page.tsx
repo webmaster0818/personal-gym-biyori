@@ -5,6 +5,7 @@ import db from "@/data/gym-db/shibuya.json";
 
 import gymIdx from "@/data/gym-index.json";
 import { dbCityMetadata, DbCitySummary, DbCityPartners, cityLabel, type CityDb } from "@/components/DbCity";
+import ListingFelmat, { firstBrandRows } from "@/components/ListingFelmat";
 import { getAreaPickCopy } from "@/lib/area-picks";
 import AreaTopSummary from "@/components/AreaTopSummary";
 
@@ -44,6 +45,7 @@ const faqLd = {
 
 export default function ShibuyaDbPage() {
   const gyms = db.gyms as Gym[];
+  const prRows = firstBrandRows(gyms.map((g) => g.name));
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
@@ -79,6 +81,7 @@ export default function ShibuyaDbPage() {
                   ) : (
                     g.name
                   )}
+                  <ListingFelmat brand={prRows.get(i)} />
                 </td>
                 <td className="px-3 py-2 whitespace-nowrap">{g.rating ?? "—"}</td>
                 <td className="px-3 py-2 whitespace-nowrap">{g.reviews?.toLocaleString() ?? "—"}件</td>

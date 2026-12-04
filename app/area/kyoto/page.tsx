@@ -94,7 +94,7 @@ export default function KyotoAreaPage() {
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングを見る</Link>
         </section>
 
-        <AreaGymList area="kyoto" areaName="京都" />
+        <AreaGymList area="kyoto" areaName="京都" prListing />
 
         <section>
           <p className="mb-6 text-sm"><Link href="/db/kyoto/" className="underline text-teal-700 font-medium">→ 京都のパーソナルジム店舗データベース(Googleマップの掲載データ・口コミ件数順)を見る</Link></p>

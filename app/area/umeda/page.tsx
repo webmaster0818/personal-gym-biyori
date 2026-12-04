@@ -95,7 +95,7 @@ export default function UmedaAreaPage() {
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングを見る</Link>
         </section>
 
-        <AreaGymList area="umeda" areaName="梅田" />
+        <AreaGymList area="umeda" areaName="梅田" prListing />
 
         <section>
           <h2 className="text-lg font-bold mb-4">関連エリアのパーソナルジム</h2>
