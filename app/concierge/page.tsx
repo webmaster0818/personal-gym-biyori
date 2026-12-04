@@ -52,12 +52,12 @@ const gymImages: Record<string, string> = {
 function mkStores(
   gymName: string,
   base: Omit<Store, 'gymName' | 'storeName' | 'slug' | 'prefecture' | 'area'>,
-  locations: [string, string, string][], // [prefecture, area, slugSuffix]
+  locations: ([string, string, string] | [string, string, string, string])[], // [prefecture, area, slugSuffix, storeName?]
 ): Store[] {
-  return locations.map(([prefecture, area, suffix]) => ({
+  return locations.map(([prefecture, area, suffix, storeName]) => ({
     ...base,
     gymName,
-    storeName: `${area}店`,
+    storeName: storeName ?? `${area}店`,
     slug: suffix,
     prefecture,
     area,
@@ -519,15 +519,17 @@ const stores: Store[] = [
     intensity: ['無理なく楽しく', '体験から始めたい'],
     options: ['深夜営業', '月額制(解約しやすい)', 'AI・マシン主導'],
   }, [
-    ['東京', '新宿', '/review/chocozap/shinjuku/'],
-    ['東京', '渋谷', '/review/chocozap/shibuya/'],
-    ['東京', '池袋', '/review/chocozap/ikebukuro/'],
-    ['東京', '銀座', '/review/chocozap/ginza/'],
-    ['神奈川', '横浜', '/review/chocozap/yokohama/'],
-    ['埼玉', '大宮', '/review/chocozap/omiya/'],
+    // 2026-12-04: 公式の店舗検索データに同名店舗があるのは梅田店のみ。
+    // 他の8つは公式に同名の店舗が無いため「〇〇エリア」と表示（店舗名を名乗らない・事実の是正）。
+    ['東京', '新宿', '/review/chocozap/shinjuku/', '新宿エリア'],
+    ['東京', '渋谷', '/review/chocozap/shibuya/', '渋谷エリア'],
+    ['東京', '池袋', '/review/chocozap/ikebukuro/', '池袋エリア'],
+    ['東京', '銀座', '/review/chocozap/ginza/', '銀座エリア'],
+    ['神奈川', '横浜', '/review/chocozap/yokohama/', '横浜エリア'],
+    ['埼玉', '大宮', '/review/chocozap/omiya/', '大宮エリア'],
     ['大阪', '梅田', '/review/chocozap/umeda/'],
-    ['愛知', '名古屋', '/review/chocozap/nagoya/'],
-    ['福岡', '福岡', '/review/chocozap/fukuoka/'],
+    ['愛知', '名古屋', '/review/chocozap/nagoya/', '名古屋エリア'],
+    ['福岡', '福岡', '/review/chocozap/fukuoka/', '福岡エリア'],
   ]),
   /* ── THE PERSONAL GYM (no affiliate, mid) ────────────── */
   ...mkStores('THE PERSONAL GYM', {
