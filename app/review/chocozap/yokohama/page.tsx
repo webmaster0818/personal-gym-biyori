@@ -11,16 +11,16 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "chocoZAP 横浜店" },
-  { label: "エリア", value: "神奈川県横浜市（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間（ブランド標準）", value: "24時間営業（店舗により異なります。公式サイトでご確認ください）" },
+  { label: "エリア", value: "公式サイトの店舗検索に「横浜店」という名称の店舗は掲載されていません（2026年12月4日確認）。神奈川県横浜市の公式掲載店舗は98店舗です（営業中・当サイト集計）" },
+  { label: "営業時間（ブランド標準）", value: "24時間営業（公式サイトに、テナント規制等により24時間営業ではない店舗・休館日がある店舗もあると記載されています）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
 const faqItems = [
-  { q: "chocoZAP横浜店の料金はいくらですか？", a: "chocoZAP横浜店の料金は、月額3,278円（税込）で全店舗通い放題です。入会金・事務手数料は各2,200円（税込）です。最新の料金は公式サイトでご確認ください。" },
-  { q: "chocoZAP横浜店の営業時間を教えてください。", a: "24時間営業です。最新情報は公式サイトでご確認ください。" },
+  { q: "chocoZAP横浜店の料金はいくらですか？", a: "chocoZAP横浜店の料金は、月額3,278円（税込）で全店舗通い放題です。入会金・事務手数料は0円です（初回入会に限る。退会後の再入会は再入会金3,000円）。年額プラン（32,780円・税込）もあります（公式の料金ページ・2026年12月4日確認）。" },
+  { q: "chocoZAP横浜店の営業時間を教えてください。", a: "公式サイトの店舗検索に「横浜店」という名称の店舗は掲載されていないため、当サイトでは営業時間を確認できていません。chocoZAPは原則24時間営業ですが、一部の店舗は24時間営業ではありません（例：横浜戸部店は24時間営業・公式の店舗情報・2026年12月4日確認）。" },
   { q: "chocoZAP横浜店にはどんな設備がありますか？", a: "トレーニングマシン、セルフエステ、セルフ脱毛などの設備が利用できます。店舗により設備が異なる場合がありますので、アプリでご確認ください。" },
-  { q: "chocoZAP横浜店のアクセスを教えてください。", a: "横浜駅 徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "chocoZAP横浜店のアクセスを教えてください。", a: "公式サイトの店舗検索に「横浜店」という名称の店舗は掲載されていないため、所在地・アクセスは確認できていません。当サイトが公式の店舗検索データを確認した範囲では、横浜駅を最寄り駅として掲載している店舗はありませんでした（2026年12月4日確認）。参考として、公式サイトに掲載されている近隣の店舗は、横浜戸部店（神奈川県横浜市西区戸部町6-213 1F・横浜市営地下鉄ブルーライン 高島町駅 1番出口から徒歩4分）です。" },
 ];
 
 const faqJsonLd = {
@@ -54,7 +54,15 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">chocoZAP 横浜店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月4日</p>
+        {/* 2026-12-04: 公式サイトに「横浜店」の掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：chocoZAPの公式サイトに「横浜店」という名称の店舗は掲載されていません（2026年12月4日確認）</p>
+          <p className="mt-1">当サイトで公式サイトの店舗検索（営業中2,276店舗）を確認したところ、「横浜店」という名称の店舗はありませんでした。このページの情報は以前のものです。神奈川県横浜市には公式掲載の店舗が98店舗あります。ご利用の前に、<a href="https://chocozap.jp/studios/search/area" target="_blank" rel="noopener nofollow" className="underline">公式の店舗検索</a>で店舗をご確認ください。</p>
+          <ul className="mt-2 list-disc pl-5">
+            <li><a href="https://chocozap.jp/studios/716" target="_blank" rel="noopener nofollow" className="underline">chocoZAP 横浜戸部店</a>：神奈川県横浜市西区戸部町6-213 1F（横浜市営地下鉄ブルーライン 高島町駅 1番出口から徒歩4分・24時間営業）</li>
+          </ul>
+        </div>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -86,7 +94,7 @@ export default function StorePage() {
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
-          <p className="text-gray-700 leading-relaxed">chocoZAP横浜店は、横浜駅近くに位置する24時間営業のコンビニジムです。月額3,278円（税込）という低価格で、トレーニングマシンに加えてセルフエステ・セルフ脱毛も利用できます。</p>
+          <p className="text-gray-700 leading-relaxed">公式サイトの店舗検索に「横浜店」という名称の店舗は掲載されていません（2026年12月4日確認）。横浜周辺でchocoZAPを利用する場合は、横浜戸部店など、公式サイトに掲載されている店舗をご確認ください。chocoZAPは月額3,278円（税込）で全国の店舗を利用できます。</p>
         </section>
 
         <section className="mb-10">

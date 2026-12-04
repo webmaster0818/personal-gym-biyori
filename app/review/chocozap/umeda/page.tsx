@@ -14,16 +14,17 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "chocoZAP 梅田店" },
-  { label: "エリア", value: "大阪府大阪市北区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間（ブランド標準）", value: "24時間営業（店舗により異なります。公式サイトでご確認ください）" },
+  { label: "所在地", value: "大阪府大阪市北区茶屋町5-8 MEFULL茶屋町 6F/7F（公式の店舗情報・2026年12月4日確認）" },
+  { label: "アクセス", value: "阪急宝塚線 大阪梅田駅 出入口から徒歩2分（公式の店舗情報・2026年12月4日確認）" },
+  { label: "営業時間", value: "24時間営業（公式の店舗情報・2026年12月4日確認）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
 const faqItems = [
-  { q: "chocoZAP梅田店の料金はいくらですか？", a: "chocoZAP梅田店の料金は、月額3,278円（税込）で全店舗通い放題です。入会金・事務手数料は各2,200円（税込）です。最新の料金は公式サイトでご確認ください。" },
-  { q: "chocoZAP梅田店の営業時間を教えてください。", a: "24時間営業です。最新情報は公式サイトでご確認ください。" },
+  { q: "chocoZAP梅田店の料金はいくらですか？", a: "chocoZAP梅田店の料金は、月額3,278円（税込）で全店舗通い放題です。入会金・事務手数料は0円です（初回入会に限る。退会後の再入会は再入会金3,000円）。年額プラン（32,780円・税込）もあります（公式の料金ページ・2026年12月4日確認）。" },
+  { q: "chocoZAP梅田店の営業時間を教えてください。", a: "24時間営業です（公式の店舗情報・2026年12月4日確認）。メンテナンスのため利用できない時間がある場合があります。" },
   { q: "chocoZAP梅田店にはどんな設備がありますか？", a: "トレーニングマシン、セルフエステ、セルフ脱毛などの設備が利用できます。店舗により設備が異なる場合がありますので、アプリでご確認ください。" },
-  { q: "chocoZAP梅田店のアクセスを教えてください。", a: "梅田駅 徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "chocoZAP梅田店のアクセスを教えてください。", a: "所在地は大阪府大阪市北区茶屋町5-8 MEFULL茶屋町 6F/7Fで、阪急宝塚線 大阪梅田駅の出入口から徒歩2分です（公式の店舗情報・2026年12月4日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -58,7 +59,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">chocoZAP 梅田店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月4日（所在地・営業時間・料金を公式サイトで確認）</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -90,7 +91,7 @@ export default function StorePage() {
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
-          <p className="text-gray-700 leading-relaxed">chocoZAP梅田店は、梅田駅近くにある24時間営業のコンビニジムです。</p>
+          <p className="text-gray-700 leading-relaxed">chocoZAP梅田店は、大阪市北区茶屋町の商業ビル「MEFULL茶屋町」の6階・7階にある24時間営業のコンビニジムです。阪急宝塚線 大阪梅田駅から徒歩2分です（公式の店舗情報・2026年12月4日確認）。最新の設備・営業状況は<a href="https://chocozap.jp/studios/search/area" target="_blank" rel="noopener nofollow" className="underline">公式の店舗検索</a>でご確認ください。</p>
         </section>
 
         

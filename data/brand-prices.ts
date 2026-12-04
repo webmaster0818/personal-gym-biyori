@@ -56,16 +56,19 @@ export const BRAND_PRICES: BrandPrice[] = [
   // ---------- 月額制 ----------
   {
     slug: "chocozap", name: "chocoZAP（チョコザップ）",
-    price: "月額2,980円（税込3,278円）／24時間通い放題",
-    kind: "月額制", lowest: 3278, entry: "公式トップに記載なし",
-    officialUrl: "https://chocozap.jp/", area: "全国1,800店舗以上",
+    price: "月額2,980円（税込3,278円）／24時間通い放題（一部店舗を除く）",
+    kind: "月額制", lowest: 3278, entry: "0円（入会金・事務手数料不要・初回入会に限る。再入会は再入会金3,000円）",
+    officialUrl: "https://chocozap.jp/price", area: "全国2,000店舗以上（公式の料金ページ・2026年7月末時点）",
+    note: "年額プランは32,780円（税込）です。公式サイトの店舗検索に掲載されている営業中の店舗は2,276店舗で、うち58店舗は24時間営業ではありません（当サイト集計）。",
+    checkedOn: "2026年12月4日",
   },
   {
     slug: "hakogym", name: "ハコジム",
     price: "月会費3,800円（税込4,180円）／パーソナルは1時間2,980円（税込3,270円）が別途",
     kind: "月額制", lowest: 4180, entry: "6,000円（税込6,600円）",
-    officialUrl: "https://hacogym.jp/hiroshimastation", area: "広島・福岡ほか（広島駅前店の掲載値）",
-    note: "月会費は個室ジムの利用料です。パーソナル指導は都度追加料金がかかります。",
+    officialUrl: "https://hacogym.jp/hiroshima/hiroshimastation", area: "全国34店舗（広島10・大阪9・福岡5ほか）",
+    note: "月会費は個室ジムの利用料です。パーソナル指導は都度追加料金がかかります。公式サイトの34店舗の店舗ページで、月会費・入会金・パーソナル料金が全店舗同額であることを確認しました。",
+    checkedOn: "2026年12月4日",
   },
   {
     slug: "furdi", name: "FURDI（ファディー）",
