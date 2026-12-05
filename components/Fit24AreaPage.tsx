@@ -58,7 +58,7 @@ export default function Fit24AreaPage({ slug }: { slug: string }) {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">FIT24 {a.label}の店舗（{a.city}・{a.stores.length}店舗）</h1>
         <p className="text-gray-500 text-sm mb-6">最終更新: {FIT24_AREA_CHECKED}（FIT24公式の店舗データで確認）</p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          FIT24公式の店舗一覧（全122店舗）のうち、{a.city}にある店舗は{a.stores.map((s) => s.name).join("・")}の{a.stores.length}店舗です。
+          FIT24公式の店舗一覧（全124店舗・うち3店舗はオープン前）のうち、{a.city}にある店舗は{a.stores.map((s) => s.name).join("・")}の{a.stores.length}店舗です。
           住所・アクセス・営業時間・電話番号・月会費は、各店舗の公式ページの記載をそのまま掲載しています。
         </p>
         <p className="text-sm mb-6">

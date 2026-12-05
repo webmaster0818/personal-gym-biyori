@@ -1,6 +1,7 @@
 // FIT24 公式の店舗データ（www.fit24.jp/shop/data/shop.js と各店舗ページ）を 2026-10-26 に確認した値。
+// 2026-12-05 再確認: 10店舗の住所・電話・営業時間・通常プラン月会費（税抜）が店舗ページと一致（町田忠生店の営業時間表記は「24時間,年中無休」）。
 // 月会費は店舗ページの表示（税抜）。税込は当サイトが×1.1で計算。営業時間が空欄の店舗は、店舗ページに営業時間の欄がないもの。
-export const FIT24_AREA_CHECKED = "2026年10月26日";
+export const FIT24_AREA_CHECKED = "2026年12月5日";
 
 export type Fit24Store = { name: string; zip: string; address: string; access: string; hours: string; tel: string; monthly: string; monthlyInc: string; url: string };
 export type Fit24Area = { label: string; city: string; stores: Fit24Store[] };

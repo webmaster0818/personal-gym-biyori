@@ -219,7 +219,7 @@ export default function Fit24Review() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           FiT24（フィット24）の口コミ・評判｜オリコン2026年総合3位・月会費と店舗を検証
         </h1>
-        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月11日（オリコン2026年調査の項目別得点・他社比較、店舗数124店舗・月会費を公式サイトで再確認。休会/退会の条件・設備は10月25日確認）</p>
+        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年11月11日（オリコン2026年調査の項目別得点・他社比較、店舗数124店舗・月会費を公式サイトで再確認。休会/退会の条件・設備は10月25日確認。12月5日に公式トップの月会費表記・店舗検索データの店舗数・FAQの入会時費用/休会/シャワー/ロッカーを再確認し、変更がないことを確認）</p>
 
         <section className="rounded-xl border border-teal-200 bg-teal-50/60 p-5 mb-6" aria-label="FiT24とは">
           <h2 className="font-bold text-gray-900 mb-3">FiT24（フィット24）とは：要点のまとめ</h2>

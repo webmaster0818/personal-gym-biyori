@@ -8,77 +8,88 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "スターライトフィットネスの口コミ・評判｜料金・メリット・デメリットの解説",
   description:
-    "スターライトフィットネスの口コミ・評判をご紹介します。24時間営業のパーソナルジムの料金体系、メリット・デメリットについて解説します。",
+    "札幌市東区・栄町エリアのパーソナルジム、スターライトフィットネスの料金（月1会員 月8,800円〜）・営業時間・設備・無料体験を公式サイトで確認し、メリット・デメリットとあわせて解説しています。",
 };
 
+// 2026-12-05 公式サイト（トップ・料金・設備・特定商取引法の表記）で照合。
+// 旧版の「24時間営業」「カードキー・深夜のセキュリティ」「入会金15,000〜30,000円」「月4回20,000円〜の料金表」は公式に根拠がなく、削除・訂正した。
+const CHECKED = "2026年12月5日";
+const SRC_TOP = "https://starlight-fitness.jp/";
+const SRC_PRICE = "https://starlight-fitness.jp/price/";
+
 const basicInfo = [
-  { label: "ジム名", value: "スターライトフィットネス" },
-  { label: "タイプ", value: "24時間営業パーソナルジム" },
-  { label: "料金帯", value: "月額8,800円〜" },
-  { label: "エリア", value: "札幌市東区" },
-  { label: "特徴", value: "24時間営業 / 深夜早朝対応 / セキュリティ完備 / 柔軟な予約" },
+  { label: "ジム名", value: "スターライトフィットネス（運営：Migi Agari株式会社）" },
+  { label: "タイプ", value: "パーソナルトレーニング＋ジムの自主トレ利用（月会員）" },
+  { label: "料金帯", value: "月額8,800円〜（月1会員・年間プラン・税込）" },
+  { label: "所在地", value: "北海道札幌市東区北38条東7丁目2-17 北栄メディカルビル2階（1店舗）" },
+  { label: "営業時間", value: "平日・祝日 9時〜22時／土日 9時〜18時" },
+  { label: "駐車場", value: "北栄メディカルビル共用駐車場（第1駐車場16台・第2駐車場3台）" },
+  { label: "体験", value: "初回限定 60分の無料体験" },
 ];
 
 const strengths = [
   {
-    title: "24時間営業で時間を選ばずトレーニングできる",
-    desc: "早朝5時でも深夜23時でも、ご自身のライフスタイルに合わせてトレーニングできます。シフト勤務や不規則な生活リズムの方でも無理なく通えます。",
+    title: "月会員はパーソナルとジムの自主トレを組み合わせられる",
+    desc: "月会員は、30分のパーソナルトレーニング（月1〜4回）に加えて、施設で自主トレーニングに毎日通えます。自主トレの際は、パーソナルトレーニングの指導内容をオリジナルメニューとして受け取れると案内されています（公式料金ページ）。",
   },
   {
-    title: "セキュリティ完備で深夜でも安心",
-    desc: "24時間営業に対応したセキュリティシステムを完備しています。カードキーによる入退室管理、防犯カメラの設置など、深夜帯でも安全にトレーニングできる環境が整っています。",
+    title: "160平米のフロアにマシン・フリーウェイト・ピラティスマシンを設置",
+    desc: "公式サイトでは、160平米のワンフロアに空気圧トレーニングマシン、ストレッチ専用マシン6台、パワーラック・スミスマシン各1台、ダンベル（1〜32kg）、ピラティスマシン（キャデラック）、トレッドミル・スピニングバイクを設置していると紹介されています。",
   },
   {
-    title: "予約の柔軟性が高い",
-    desc: "営業時間が長いぶん予約枠も多く、希望の時間帯でトレーニングを受けやすい環境です。急なスケジュール変更にも柔軟に対応しています。",
+    title: "食事分析アプリを使ったダイエットコース",
+    desc: "ダイエットコース（月額18,700円・年間プラン）は、パーソナルトレーニング月4回、スマホアプリでの食事分析とカウンセリング、ジムの通い放題がセットです。BFR（加圧）トレーニングとEMSは各1回5,500円のオプションです（公式料金ページ）。",
   },
 ];
 
 const merits = [
   {
-    title: "生活リズムに合わせて通える",
-    desc: "一般的なジムの営業時間外でもトレーニングが可能なため、シフト勤務の方、早朝に運動したい方、仕事が遅くなりがちな方にとって大きなメリットです。",
+    title: "月1回から始められる",
+    desc: "月1会員（年間プラン月8,800円・縛りなし月12,000円）は、パーソナルトレーニング月1回とジムの通い放題がセットです。健康維持を目的に、少ない回数から始めたい方に向いています。",
   },
   {
-    title: "混雑を避けてトレーニングできる",
-    desc: "深夜や早朝は利用者が少ないため、ゴールデンタイムを避けて快適にトレーニングできます。",
+    title: "車で通いやすい",
+    desc: "ビルの共用駐車場（第1駐車場16台・第2駐車場3台）を利用できます。地下鉄東豊線の栄町駅周辺からも通える立地と案内されています。",
   },
   {
-    title: "予約が取りやすい",
-    desc: "営業時間が長いため、一般的なジムよりも予約枠が豊富です。人気の時間帯を避ければ、希望の日時で予約が取りやすい環境です。",
+    title: "初回60分の無料体験がある",
+    desc: "初回限定で、カウンセリング・姿勢や動きのチェック・トレーニングを含む60分の無料体験を受けられます。",
   },
 ];
 
 const demerits = [
   {
-    title: "深夜帯はトレーナーが限定される場合がある",
-    desc: "深夜・早朝のセッションでは対応可能なトレーナーが限られることがあり、希望のトレーナーを指名できない場合があります。",
+    title: "24時間営業ではない",
+    desc: "営業時間は平日・祝日が9時〜22時、土日が9時〜18時です。早朝・深夜に利用したい方には向きません。",
   },
   {
-    title: "深夜のトレーニングは生活リズムに影響する可能性がある",
-    desc: "深夜の激しい運動は睡眠に影響する場合があります。トレーナーと相談のうえ、適切な時間帯と強度をお選びください。",
+    title: "店舗は札幌市東区の1か所のみ",
+    desc: "公式サイトに掲載されている店舗は札幌市東区の1店舗のみです。札幌市外や遠方の方は通いにくい場合があります。",
   },
   {
-    title: "立地によっては深夜の通勤が不便",
-    desc: "深夜帯は公共交通機関が限られるため、車や自転車での通勤が必要になる場合があります。",
+    title: "年間プラン以外は月額が上がる",
+    desc: "同じ会員種別でも、縛りなしの月額は年間プランより高く設定されています（例：月1会員 8,800円→12,000円、ダイエットコース 18,700円→20,700円）。",
   },
 ];
 
 const pricingPlans = [
-  { name: "月4回プラン", duration: "60分/回", price: "月額20,000円〜", note: "週1回ペース" },
-  { name: "月8回プラン", duration: "60分/回", price: "月額38,000円〜", note: "週2回ペース" },
-  { name: "通い放題プラン", duration: "60分/回", price: "月額60,000円〜", note: "回数無制限" },
+  { name: "月1会員", duration: "パーソナル月1回＋ジム通い放題", price: "年間プラン 月8,800円／縛りなし 月12,000円", note: "税込" },
+  { name: "月2会員", duration: "パーソナル月2回＋ジム通い放題", price: "年間プラン 月12,100円／縛りなし 月16,000円", note: "税込" },
+  { name: "ダイエットコース", duration: "パーソナル月4回＋食事分析＋ジム通い放題", price: "年間プラン 月18,700円／縛りなし 月20,700円", note: "税込" },
+  { name: "アスリートコース", duration: "パーソナル月4回＋食事分析＋ジム通い放題", price: "年間プラン 月18,700円／縛りなし 月20,700円", note: "税込" },
+  { name: "チケット会員", duration: "4回チケット（ジム通い放題なし）", price: "19,800円", note: "税込" },
+  { name: "オプション", duration: "BFR（加圧）1回20分／EMS 1回30分", price: "各5,500円", note: "税込" },
 ];
 
 const reviewSummary = "スターライトフィットネスの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "本当に24時間いつでもトレーニングできますか？", a: "パーソナルトレーニングは予約制のため、トレーナーの対応可能な時間帯に限られます。詳細は公式サイトでご確認ください。" },
-  { q: "深夜のセキュリティは大丈夫ですか？", a: "カードキーによる入退室管理、防犯カメラの設置など、セキュリティ対策が施されています。" },
-  { q: "入会金はいくらですか？", a: "入会金は15,000円〜30,000円程度です。キャンペーンで割引になることもあります。" },
-  { q: "シャワーは深夜でも使えますか？", a: "はい、シャワー設備は24時間利用可能です。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約できます。" },
-  { q: "女性一人でも深夜に安心して通えますか？", a: "セキュリティ対策は施されていますが、深夜帯の通勤経路の安全性もご自身でご確認ください。" },
+  { q: "24時間営業ですか？", a: "いいえ。公式サイトの営業時間は、平日・祝日が9時〜22時、土日が9時〜18時です（2026年12月5日確認）。" },
+  { q: "入会金はいくらですか？", a: "公式サイト（トップ・料金ページ・特定商取引法に関する表記）には入会金の記載がありません（2026年12月5日確認）。入会時の費用は、無料体験の際に店舗でご確認ください。" },
+  { q: "支払い方法を教えてください。", a: "公式のよくある質問では、毎月の会費はクレジットカードでの引き落とし（決済会社スクエア）で、チケット・オプション・ドリンク類は現金でも支払えると案内されています。" },
+  { q: "無料体験はありますか？", a: "初回限定で60分の無料体験があります。公式サイトの予約フォームか電話（011-299-3556）で申し込めます。" },
+  { q: "駐車場はありますか？", a: "北栄メディカルビルの共用駐車場（第1駐車場16台・第2駐車場3台）を利用できます（公式サイト）。" },
+  { q: "シャワーはありますか？", a: "公式サイトの設備紹介には、無料の置きロッカー・ウォーターサーバー・ドライヤーの記載がありますが、シャワーの記載は確認できませんでした（2026年12月5日確認）。必要な方は事前に店舗へお問い合わせください。" },
 ];
 
 const faqJsonLd = {
@@ -106,7 +117,7 @@ export default function StarlightReview() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">スターライトフィットネスの口コミ・評判｜料金・メリット・デメリットの解説</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月5日（料金・営業時間・所在地・設備を公式サイトで確認）</p>
         <GymCta slug="starlight" name="スターライトフィットネス" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -127,7 +138,7 @@ export default function StarlightReview() {
         <ReviewSummary gymName="スターライトフィットネス" />
 
         <p className="text-gray-700 leading-relaxed mb-10">
-          スターライトフィットネスは24時間営業を特徴とするパーソナルジムです。早朝から深夜まで、ライフスタイルに合わせた柔軟なトレーニングが可能です。本記事では、スターライトフィットネスの料金体系、メリット・デメリットを詳しく解説します。
+          スターライトフィットネスは、札幌市東区・栄町エリア（北光線沿い）にあるパーソナルジムです。月会員になると、30分のパーソナルトレーニングに加えて施設での自主トレーニングに通えます。本記事では、公式サイトで確認した料金・営業時間・設備と、メリット・デメリットをご説明します（公式{CHECKED}確認）。
         </p>
 
         <section className="mb-12">
@@ -135,6 +146,7 @@ export default function StarlightReview() {
           <div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>
             {basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}
           </tbody></table></div>
+          <p className="text-xs text-gray-500 mt-3">出典：<a href={SRC_TOP} target="_blank" rel="noopener nofollow" className="underline">スターライトフィットネス公式サイト</a>（アクセス・よくある質問・特定商取引法に関する表記。公式{CHECKED}確認）。</p>
         </section>
 
         <section className="mb-12">
@@ -162,7 +174,7 @@ export default function StarlightReview() {
             <thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead>
             <tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody>
           </table></div>
-          <p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p>
+          <p className="text-xs text-gray-500 mt-3">※ 料金は税込です。出典：<a href={SRC_PRICE} target="_blank" rel="noopener nofollow" className="underline">スターライトフィットネス公式 料金・コース</a>（公式{CHECKED}確認）。髙木トレーナーの担当は別料金と案内されています。</p>
         </section>
 
         <section className="mb-12">
@@ -181,7 +193,7 @@ export default function StarlightReview() {
 
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">スターライトフィットネスが気になった方へ</h2>
-          <p className="text-teal-100 text-sm mb-6">まずは無料カウンセリングで、ご自身に合ったプランをご相談ください。</p>
+          <p className="text-teal-100 text-sm mb-6">初回限定の60分無料体験で、設備とプランをご確認ください。</p>
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングに戻る</Link>
         </section>
 

@@ -8,77 +8,91 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "fis.lady'sの口コミ・評判｜料金・メリット・デメリットを解説",
   description:
-    "fis.lady's（フィスレディース）の口コミ・評判を解説します。女性専用・ダイエット特化パーソナルジムの料金とメリット・デメリットをまとめています。",
+    "大阪の女性専用パーソナルジム fis.lady's（フィスレディース）の料金（月2回18,900円〜・回数券8回73,600円〜）・入会金・初回体験・4店舗の所在地を公式サイトで確認し、メリット・デメリットとあわせて解説しています。",
 };
 
+// 2026-12-05 公式サイト（料金・店舗一覧・店舗アクセス・よくある質問）で照合。
+// 料金を改定後の公式値に訂正（旧：月2回16,400円〜・回数券8回65,800円〜）。旧版の「ライト/スタンダード/集中ダイエットプラン（20,000円〜110,000円）」
+// 「入会金10,000〜20,000円程度」「管理栄養士監修の食事プラン（全プラン込み）」「無料体験」は公式と異なるため削除・訂正した。
+const CHECKED = "2026年12月5日";
+const SRC_PRICE = "https://fis-ladys.com/price/";
+
 const basicInfo = [
-  { label: "ジム名", value: "fis.lady's（フィスレディース）" },
-  { label: "タイプ", value: "女性専用ダイエット特化パーソナルジム" },
-  { label: "料金帯", value: "月額16,400円〜" },
-  { label: "エリア", value: "大阪（天満橋・江坂・南森町・高槻ほか）" },
-  { label: "特徴", value: "女性専用 / ダイエット特化 / 低価格 / 食事指導込み" },
+  { label: "ジム名", value: "fis.lady's（フィスレディース／運営：fis株式会社）" },
+  { label: "タイプ", value: "女性専用パーソナルジム（トレーナーも全員女性・完全個室のマンツーマン）" },
+  { label: "料金帯", value: "月額制 月2回18,900円〜（税込・1回50分）" },
+  { label: "入会金", value: "通常50,000円／体験当日の入会で20,000円（税込）" },
+  { label: "店舗", value: "天満橋店（大阪市中央区）・南森町店（大阪市北区）・江坂店（吹田市）・高槻店（高槻市）の4店舗（全店直営）" },
+  { label: "営業時間", value: "基本は10時〜22時（店舗により9時から・23時まで営業の店舗あり）" },
+  { label: "初回体験", value: "3,000円（税込）。体験当日の入会で無料" },
 ];
 
 const strengths = [
   {
-    title: "女性専用でダイエットに特化",
-    desc: "女性のダイエットに特化したプログラムを提供しています。女性ホルモンのバランスや生理周期を考慮したトレーニングメニューで、女性ならではの悩みに寄り添った指導が受けられます。",
+    title: "女性専用で、トレーナーも全員女性",
+    desc: "全店で女性専用・全員女性トレーナーによるマンツーマン指導と案内されています。トレーナーは全員資格を持っているとされています（公式サイト）。",
   },
   {
-    title: "関西エリアで低価格帯の料金設定",
-    desc: "月額20,000円〜と、関西エリアのパーソナルジムの中でも低価格帯の料金設定です。食事指導込みの料金のため、追加費用を心配する必要がありません。",
+    title: "マシンピラティスを取り入れた指導",
+    desc: "ウエイトトレーニングだけでなく、理学療法士が監修した「マシンピラティス骨格矯正」で、姿勢や体のゆがみの改善にも取り組むと案内されています。",
   },
   {
-    title: "食事指導込みで総合的にサポート",
-    desc: "全プランに食事指導が含まれており、トレーニングと食事の両面からダイエットをサポートします。管理栄養士監修の食事プランで、健康的に痩せることを目指します。",
+    title: "追加費用がかからない料金体系",
+    desc: "公式料金ページでは、入会金とコース料金以外の費用（年会費・事務手数料・ウェアレンタル・プロテイン代など）はかからないと明記されています。パーソナルトレーナーによる食事指導は標準で付いています。",
   },
 ];
 
 const merits = [
   {
-    title: "ダイエット成功率が高い",
-    desc: "食事指導とトレーニングの相乗効果で、短期間での成果が期待できます。",
+    title: "手ぶらで通える",
+    desc: "レンタルウェア（上下）・タオル・シューズ・靴下・ミネラルウォーター・プロテインを無料で用意していると案内されています（公式のよくある質問）。",
   },
   {
-    title: "食事指導が追加料金なし",
-    desc: "他社では別料金になることが多い食事指導がプランに含まれています。総額で比較すると、費用対効果の高さが特徴です。",
+    title: "月額制と回数券を選べる",
+    desc: "毎月決まった回数を通う月額制（月2〜10回）と、自分のペースで使える回数券（8〜32回）があります。回数券はfisグループ全店（fis.osaka・fis.lady's・fis.pilates・fisfree）で使えます。",
   },
   {
-    title: "女性トレーナーが在籍",
-    desc: "女性トレーナーが在籍しているため、身体の悩みや不安を気軽に相談できます。",
+    title: "ペアプランがある",
+    desc: "お2人で一緒にセッションを受けるペアプランがあり、お1人あたり月2回12,290円（税込）〜です。",
   },
 ];
 
 const demerits = [
   {
-    title: "関西エリア中心の展開",
-    desc: "大阪・関西エリアが中心のため、関東や他地域在住の方は利用が難しい状況です。",
+    title: "店舗は大阪府内の4店舗のみ",
+    desc: "店舗は天満橋・南森町・江坂・高槻の4店舗です。大阪府外の方は通いにくい場合があります。",
   },
   {
-    title: "筋肥大目的には向かない",
-    desc: "ダイエットに特化しているため、筋肉を大きくしたい方や本格的なウェイトトレーニングを求める方には物足りない可能性があります。",
+    title: "後日入会だと入会金が高くなる",
+    desc: "入会金は通常50,000円で、体験当日に入会した場合は20,000円です（税込）。比較検討してから入会する場合は、費用の差をご確認ください。",
   },
   {
-    title: "男性は利用できない",
-    desc: "完全女性専用のため、男性の利用はできません。",
+    title: "シャワーはほとんどの店舗にない",
+    desc: "公式のよくある質問では、シャワーはほとんどの店舗にないと案内されています。また、男性は利用できません（男性も通える系列店はfis.osakaです）。",
   },
 ];
 
 const pricingPlans = [
-  { name: "ライトプラン", duration: "50分/回・月4回", price: "月額20,000円〜", note: "食事指導込み" },
-  { name: "スタンダードプラン", duration: "50分/回・月8回", price: "月額38,000円〜", note: "食事指導込み・人気" },
-  { name: "集中ダイエットプラン", duration: "50分/回・全16回", price: "総額110,000円〜", note: "2ヶ月集中・食事指導込み" },
+  { name: "月額制 月2回", duration: "50分/回", price: "月18,900円", note: "1回あたり9,450円" },
+  { name: "月額制 月4回", duration: "50分/回", price: "月34,800円", note: "1回あたり8,700円" },
+  { name: "月額制 月6回", duration: "50分/回", price: "月49,800円", note: "1回あたり8,300円" },
+  { name: "月額制 月8回", duration: "50分/回", price: "月62,800円", note: "1回あたり7,850円" },
+  { name: "月額制 月10回", duration: "50分/回", price: "月72,500円", note: "1回あたり7,250円" },
+  { name: "回数券 8回", duration: "50分/回", price: "73,600円", note: "1回あたり9,200円（終了後は継続コースに進めません）" },
+  { name: "回数券 16回", duration: "50分/回", price: "140,800円", note: "1回あたり8,800円" },
+  { name: "回数券 24回", duration: "50分/回", price: "205,200円", note: "1回あたり8,550円" },
+  { name: "回数券 32回", duration: "50分/回", price: "265,600円", note: "1回あたり8,300円" },
 ];
 
 const reviewSummary = "fis.lady'sの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "fis.lady'sは女性専用ですか？", a: "はい、完全女性専用のパーソナルジムです。男性は利用できません。" },
-  { q: "入会金はいくらですか？", a: "入会金は10,000円〜20,000円程度です。キャンペーンで無料になることもあります。最新情報は公式サイトでご確認ください。" },
-  { q: "食事指導はどのように行われますか？", a: "LINEなどで食事内容を報告し、トレーナーからフィードバックを受ける形式が一般的です。" },
-  { q: "どのくらいで効果が出ますか？", a: "効果の出方には個人差があります。目標と期間は無料カウンセリングでご相談ください。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約できます。" },
-  { q: "大阪以外に店舗はありますか？", a: "関西エリアを中心に展開しています。最新の店舗情報は公式サイトでご確認ください。" },
+  { q: "fis.lady'sは女性専用ですか？", a: "はい。女性専用のパーソナルジムで、トレーナーも全員女性です。同じfisグループのfis.osakaは、男性も女性も通えます（公式のよくある質問）。" },
+  { q: "入会金はいくらですか？", a: "通常50,000円で、体験当日に入会した場合は20,000円です（税込）。紹介や他社ジムからの乗り換えでさらに10,000円割引になる制度があります（公式料金ページ・2026年12月5日確認）。" },
+  { q: "月額制の契約期間の縛りはありますか？", a: "月額制は初回2か月分を支払い、3か月目からクレジットカードの引き落としになります。契約期間の縛りは、初回2か月間を除いてないと案内されています。休会は月1,100円です。" },
+  { q: "食事指導は受けられますか？", a: "パーソナルトレーナーによる食事指導は標準で付いています。管理栄養士による食事指導は、1週間の食事管理アドバイス11,000円（税込）のオプションです（公式料金ページ）。" },
+  { q: "体験はありますか？", a: "初回体験（カウンセリング・姿勢診断・パーソナルトレーニング）は3,000円（税込）で、体験当日に入会すると無料になります。" },
+  { q: "大阪以外に店舗はありますか？", a: "公式サイトの店舗一覧に掲載されている店舗は、天満橋・南森町・江坂・高槻の大阪府内4店舗です（2026年12月5日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -111,7 +125,7 @@ export default function FisLadysReview() {
           <img src="/brand-ss/fis-ladys.jpg" alt="fis.lady&apos;sの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">fis.lady&apos;s 公式サイトのスクリーンショット(2026年9月16日取得)。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月5日（料金・入会金・店舗を公式サイトで確認）</p>
         <GymCta slug="fis-ladys" name="fis.lady's" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -132,7 +146,7 @@ export default function FisLadysReview() {
         <ReviewSummary gymName="fis.lady's" />
 
         <p className="text-gray-700 leading-relaxed mb-10">
-          fis.lady&apos;s（フィスレディース）は<span className="font-bold bg-yellow-100 px-0.5">女性専用</span>・ダイエット特化のパーソナルジムです。関西エリアを中心に展開し、<span className="font-bold bg-yellow-100 px-0.5">食事指導</span>込みの低価格な料金設定が特徴です。本記事では、fis.lady&apos;sの料金体系、メリット・デメリットを詳しく解説します。
+          fis.lady&apos;s（フィスレディース）は、大阪府内に4店舗を展開する<span className="font-bold bg-yellow-100 px-0.5">女性専用</span>のパーソナルジムです。トレーナーは全員女性で、ウエイトトレーニングとマシンピラティスを組み合わせた指導が特徴です。本記事では、公式サイトで確認した料金・入会金・店舗と、メリット・デメリットをご説明します（公式{CHECKED}確認）。
         </p>
 
         <section className="mb-12">
@@ -167,7 +181,7 @@ export default function FisLadysReview() {
             <thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead>
             <tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody>
           </table></div>
-          <p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p>
+          <p className="text-xs text-gray-500 mt-3">※ 料金は税込（マンツーマン）です。出典：<a href={SRC_PRICE} target="_blank" rel="noopener nofollow" className="underline">fis.lady&apos;s公式 料金ページ</a>（公式{CHECKED}確認）。月額制の残った回数は翌月にくり越せません。</p>
         </section>
 
         <section className="mb-12">
@@ -186,7 +200,7 @@ export default function FisLadysReview() {
 
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">fis.lady&apos;sが気になった方へ</h2>
-          <p className="text-teal-100 text-sm mb-6">無料カウンセリングにて、目的に合ったプランをご相談いただけます。</p>
+          <p className="text-teal-100 text-sm mb-6">初回体験（3,000円・体験当日の入会で無料）で、目的に合ったプランをご相談いただけます。</p>
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングに戻る</Link>
         </section>
 

@@ -15,16 +15,16 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "LALA FIT 新宿店" },
-  { label: "住所", value: "東京都新宿区（※最新の住所は公式サイトでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
+  { label: "住所", value: "公式サイトに新宿店は掲載されていません（2026年12月5日確認）。公式に掲載されているスタジオは自由が丘・学芸大学の2か所です" },
+  { label: "営業時間", value: "※公式サイトでご確認ください（定休日：自由が丘は木曜・学芸大学は金曜）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
 const faqItems = [
-  { q: "LALA FIT新宿店の料金はいくらですか？", a: "コースや回数によって料金が異なります。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "LALA FIT新宿店の営業時間を教えてください。", a: "営業時間は変更になる場合があります。最新情報は公式サイトでご確認ください。" },
-  { q: "LALA FIT新宿店は初心者でも通えますか？", a: "はい、初心者の方でも安心して通えるよう、個々のレベルに合わせたトレーニングメニューを提供しています。" },
-  { q: "LALA FIT新宿店では無料体験はできますか？", a: "体験トレーニングの有無や料金については、公式サイトでご確認ください。" },
+  { q: "LALA FIT新宿店の料金はいくらですか？", a: "公式サイトに新宿店は掲載されていません。公式サイトのベーシックコースは月2回19,800円・月4回35,200円・月8回61,600円（税込）です（2026年12月5日確認）。" },
+  { q: "LALA FIT新宿店の営業時間を教えてください。", a: "公式サイトに新宿店は掲載されていません。自由が丘スタジオは毎週木曜、学芸大学スタジオは毎週金曜が定休日です。" },
+  { q: "LALA FIT新宿店は初心者でも通えますか？", a: "公式サイトに新宿店は掲載されていません。公式サイトでは、運動初心者から上級者まで対応すると案内されています。" },
+  { q: "LALA FIT新宿店では無料体験はできますか？", a: "公式サイトに新宿店は掲載されていません。自由が丘・学芸大学のスタジオでは、初回限定の体験トレーニングが3,300円（税込）と案内されています。" },
 ];
 
 const faqJsonLd = {
@@ -53,7 +53,12 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">LALA FIT 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月5日</p>
+        {/* 2026-12-05: 公式サイトに新宿店の掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：LALA FITの公式サイトに新宿店は掲載されていません（2026年12月5日確認）</p>
+          <p className="mt-1">当サイトでLALA FITの公式サイトを確認したところ、スタジオは自由が丘スタジオ（目黒区自由が丘）と学芸大学スタジオ（目黒区鷹番）の2か所で、新宿店はありませんでした。このページの情報は以前のものです。ご利用の前に、<a href="https://lalaaasha.jp/fit/" target="_blank" rel="noopener nofollow" className="underline">公式サイト</a>でスタジオをご確認ください。</p>
+        </div>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -86,7 +91,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            LALA FIT新宿店は、新宿エリアのパーソナルジムです。
+            公式サイトに新宿店は掲載されていません（2026年12月5日確認）。LALA FITは自由が丘・学芸大学の2スタジオで、パーソナルトレーニングとヨガ・ピラティスを併用できる女性専用のパーソナルトレーニングスタジオです（公式サイトの案内）。
           </p>
         </section>
 
