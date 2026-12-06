@@ -56,7 +56,7 @@ const merits = [
 const demerits = [
   {
     title: "店舗は用賀の1店舗のみ",
-    desc: "公式サイトで確認できる店舗は世田谷区用賀の1店舗のみです（2026年8月3日確認）。用賀駅周辺に通える方向けのジムです。",
+    desc: "公式サイトで確認できる店舗は世田谷区用賀の1店舗のみです（2026年12月6日確認）。用賀駅周辺に通える方向けのジムです。",
   },
   {
     title: "大手のような設備の充実度は期待しにくい",
@@ -75,14 +75,14 @@ const pricingPlans = [
   { name: "STANDARD", duration: "60分/回", price: "総額274,560円", note: "3ヶ月24回" },
   { name: "PREMIUM", duration: "60分/回", price: "総額348,480円", note: "4ヶ月32回" },
   { name: "COMPLETE", duration: "60分/回", price: "総額627,200円", note: "64回" },
-  { name: "MONTHLY 4", duration: "60分/回", price: "月額40,700円", note: "月4回・継続プラン" },
-  { name: "MONTHLY 8", duration: "60分/回", price: "月額76,450円", note: "月8回・継続プラン" },
+  { name: "MONTHLY 4", duration: "60分/回", price: "月額42,500円", note: "月4回・継続プラン" },
+  { name: "MONTHLY 8", duration: "60分/回", price: "月額79,600円", note: "月8回・継続プラン" },
 ];
 
 const reviewSummary = "4Fのパーソナルジムの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "4Fのパーソナルジムの入会金はいくらですか？", a: "公式サイトに入会金の記載はありません（2026年8月3日確認）。無料カウンセリングの際にご確認ください。" },
+  { q: "4Fのパーソナルジムの入会金はいくらですか？", a: "公式サイトに入会金の記載はありません（2026年12月6日確認）。無料カウンセリングの際にご確認ください。" },
   { q: "4Fのパーソナルジムはどこにありますか？", a: "東京都世田谷区用賀4丁目1-5 東京コーポレーション第10ビル4階の1店舗です。用賀駅から徒歩2分（公式サイト内に徒歩5分の表記もあり）とアクセス良好です。" },
   { q: "営業時間・定休日を教えてください。", a: "営業時間は7:00〜21:00で年中無休です。朝7時から営業しているため、出勤前のトレーニングにも利用しやすい環境です。" },
   { q: "初心者でも大丈夫ですか？", a: "はい、マンツーマン指導のため、初心者の方も始めやすい環境です。" },
@@ -119,7 +119,7 @@ export default function FourFGymReview() {
           <img src="/brand-ss/4f-gym.jpg" alt="4Fのパーソナルジム（用賀）の公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">4Fのパーソナルジム（用賀） 公式サイトのスクリーンショット(2026年9月16日取得)。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年8月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月</p>
         <GymCta slug="4f-gym" name="4Fのパーソナルジム" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -161,7 +161,7 @@ export default function FourFGymReview() {
         <section className="mb-12">
           <h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">4Fのパーソナルジムの料金</h2>
           <div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div>
-          <p className="text-xs text-gray-500 mt-3">※ 料金はすべて税込・公式サイト掲載の金額です（2026年8月3日確認）。25歳以下割引・モニター割引（いずれも20%オフ）があります。最新情報は公式サイトでご確認ください。</p>
+          <p className="text-xs text-gray-500 mt-3">※ 料金はすべて税込・公式サイト掲載の金額です（2026年12月6日確認）。25歳以下割引・モニター割引（いずれも20%オフ）があります。最新情報は公式サイトでご確認ください。</p>
         </section>
 
         <section className="mb-12">

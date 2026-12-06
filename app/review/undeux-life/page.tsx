@@ -8,77 +8,82 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "UNDEUX SUPERBODY LIFEの口コミ・評判｜料金・メリット・デメリットの解説",
   description:
-    "UNDEUX SUPERBODY LIFE（アンドゥスーパーボディライフ）の口コミ・評判をご紹介します。ライフスタイル重視の料金体系、メリット・デメリット、よくある質問について解説します。",
+    "UNDEUX SUPERBODY LIFE（アンドゥスーパーボディライフ）の現在の扱いと料金を公式サイトで確認しました。LIFEの公式ページは現在UNDEUX SUPERBODYのサイトに統合され、料金はスタンダードプラン月額18,200円〜・コミットプラン月額79,200円です。",
 };
+
+// 2026-12-06 公式サイト（www.diet-undeux.jp）で照合。
+// 公式の /life/・/life/price/ は UNDEUX SUPERBODY のトップ・料金ページへ転送され、料金ページは両者を分けていない。
+// 旧版の「ライト月4回20,000円〜・スタンダード月8回38,000円〜・プレミアム月12回55,000円〜の料金表」「入会金20,000〜30,000円程度」
+// 「東京・大阪を中心とした展開」「より手頃な料金設定」「退会は前月までに申告」は公式に根拠がないため削除・訂正した。
+const CHECKED = "2026年12月6日";
 
 const basicInfo = [
   { label: "ジム名", value: "UNDEUX SUPERBODY LIFE（アンドゥスーパーボディライフ）" },
-  { label: "タイプ", value: "ライフスタイル型パーソナルジム" },
-  { label: "料金帯", value: "月額18,200円〜" },
-  { label: "エリア", value: "全国40店舗以上" },
-  { label: "特徴", value: "UNDEUX派生 / ライフスタイル重視 / 長期継続型 / 食事管理付き" },
+  { label: "現在の扱い", value: "LIFEの公式ページ（/life/）は UNDEUX SUPERBODY の公式サイトへ転送されます。公式サイトでは「全店舗に『月額料金プラン』を導入しました」と告知しています" },
+  { label: "料金帯", value: "スタンダードプラン 月2〜8回 月額18,200円〜／コミットプラン 月6回 月額79,200円（全店舗共通）" },
+  { label: "入会金", value: "公式の料金ページに記載なし" },
+  { label: "エリア", value: "全国40店舗以上（宮城県から福岡県まで。公式サイトのスタジオ一覧）" },
+  { label: "体験", value: "体験トレーニング 0円" },
 ];
 
 const strengths = [
   {
-    title: "ライフスタイルに溶け込む長期継続型プログラム",
-    desc: "短期集中型ではなく、日常生活に無理なく運動を取り入れる長期継続型のアプローチを採用しています。生活習慣そのものを改善し、リバウンドしにくい体づくりを目指します。",
+    title: "月2回から選べる月額制",
+    desc: "スタンダードプランは月2〜8回から選べる月額制で、月ごとにプランを変更できると案内されています。",
   },
   {
-    title: "UNDEUXの品質を手頃な料金で",
-    desc: "UNDEUX SUPERBODYの指導ノウハウを活かしながら、より手頃な料金で利用できるライフスタイル向けのプランです。コストを抑えつつ質の高いトレーニングが受けられます。",
+    title: "短期集中のコミットプランも選べる",
+    desc: "コミットプランは月6回・月額79,200円の全店舗共通価格で、栄養士による毎日の食事管理が付きます。",
   },
   {
-    title: "食事・睡眠・運動のトータルサポート",
-    desc: "トレーニングだけでなく、食事習慣や睡眠の質など生活全体を見直すトータルサポートを提供しています。健康的なライフスタイルの構築をトレーナーと一緒に目指せます。",
+    title: "続けるほど月額が下がる継続割",
+    desc: "スタンダードプランには、継続期間に応じて月額料金が最大10%オフになる継続割があります。",
   },
 ];
 
 const merits = [
   {
-    title: "リーズナブルな料金で継続しやすい",
-    desc: "UNDEUX SUPERBODYの派生ブランドとして、品質を維持しながら手頃な価格設定を実現しています。長期的に通い続けやすい料金体系が特徴です。",
+    title: "体験トレーニングが0円",
+    desc: "公式の料金ページで、体験トレーニングは0円と案内されています。",
   },
   {
-    title: "生活習慣全体の改善をサポート",
-    desc: "運動だけでなく食事・睡眠・ストレス管理など、生活全体を総合的にケアします。根本的な体質改善につながります。",
+    title: "手ぶらで通える",
+    desc: "シューズ預かり、レンタルシューズ・ウェア・タオル、基礎化粧品・ヘアケア・ヘアアイロンが無料と案内されています。",
   },
   {
-    title: "UNDEUX品質のトレーニングノウハウ",
-    desc: "実績のあるUNDEUX SUPERBODYの指導メソッドをベースにしているため、トレーニングの質が担保されています。",
+    title: "店舗が全国にある",
+    desc: "公式サイトのスタジオ一覧では、宮城県から福岡県まで全国40店舗以上が掲載されています。",
   },
 ];
 
 const demerits = [
   {
-    title: "短期で結果を求める方には不向き",
-    desc: "ライフスタイル重視の長期型アプローチのため、2ヶ月で大幅減量したい方には不向きです。じっくり取り組みたい方向けのサービスです。",
+    title: "LIFE独自の料金ページはない",
+    desc: "公式の料金ページは UNDEUX SUPERBODY と LIFE を分けておらず、LIFE向けの独自プランは確認できません（公式2026年12月6日確認）。",
   },
   {
-    title: "展開エリアが限られている",
-    desc: "東京・大阪を中心とした展開で、地方には店舗が少ない状況です。",
+    title: "スタンダードプランは店舗・時間帯で料金が異なる",
+    desc: "月額は店舗のグレード・回数・時間帯（ALL／平日日中のDAY）で異なります。通う店舗の料金を公式の料金表でご確認ください。",
   },
   {
-    title: "トレーニング頻度が少なめのプランもある",
-    desc: "月額を抑えたプランでは月4回程度のため、頻繁に通いたい方は上位プランの検討が必要です。",
+    title: "女性専用",
+    desc: "公式サイトは女性専用パーソナルジムとして案内しています。",
   },
 ];
 
 const pricingPlans = [
-  { name: "ライトプラン（月4回）", duration: "50分/回", price: "月額20,000円〜", note: "週1回ペース" },
-  { name: "スタンダードプラン（月8回）", duration: "50分/回", price: "月額38,000円〜", note: "週2回ペース・人気プラン" },
-  { name: "プレミアムプラン（月12回）", duration: "50分/回", price: "月額55,000円〜", note: "週3回ペース" },
+  { name: "スタンダードプラン", duration: "月2〜8回", price: "月額18,200円〜", note: "店舗のグレード・回数・時間帯で異なる。例: グレードBの月2回は税込20,500円" },
+  { name: "コミットプラン", duration: "月6回", price: "月額79,200円", note: "全店舗共通。栄養士による毎日の食事管理つき" },
+  { name: "体験トレーニング", duration: "−", price: "0円", note: "" },
 ];
 
 const reviewSummary = "UNDEUX SUPERBODY LIFEの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "UNDEUX SUPERBODY LIFEの入会金はいくらですか？", a: "入会金は20,000円〜30,000円程度です。キャンペーン期間中は割引や無料になることがあります。最新情報は公式サイトでご確認ください。" },
-  { q: "UNDEUX SUPERBODYとの違いは何ですか？", a: "UNDEUX SUPERBODY LIFEはライフスタイル重視・長期継続型のプランが中心で、より手頃な料金設定になっています。指導ノウハウはUNDEUX SUPERBODYがベースです。" },
-  { q: "どのくらいで効果を実感できますか？", a: "効果の出方には個人差があります。長期継続型のため、焦らず取り組むことが推奨されています。" },
-  { q: "食事制限は厳しい内容ですか？", a: "極端な制限は行わず、日常に取り入れやすい食事改善を提案しています。無理のない範囲で生活習慣を見直します。" },
-  { q: "体験トレーニングはありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約できます。" },
-  { q: "退会に違約金はかかりますか？", a: "月額制のため、基本的に違約金はありません。退会を希望する場合は前月までに申告が必要です。" },
+  { q: "UNDEUX SUPERBODY LIFEの入会金はいくらですか？", a: `公式の料金ページには入会金の記載がありません（公式${CHECKED}確認）。体験時にご確認ください。` },
+  { q: "UNDEUX SUPERBODYとの違いは何ですか？", a: "現在、LIFEの公式ページは UNDEUX SUPERBODY の公式サイトへ転送され、料金ページも両者を分けていません。公式サイトでは全店舗に月額料金プランを導入したと告知しています。" },
+  { q: "料金はいくらですか？", a: "スタンダードプラン（月2〜8回）は月額18,200円〜で、店舗のグレード・回数・時間帯で異なります。コミットプラン（月6回）は全店舗共通の月額79,200円です。" },
+  { q: "体験トレーニングはありますか？", a: "体験トレーニングは0円です。公式サイトから予約できます。" },
 ];
 
 const faqJsonLd = {
@@ -112,7 +117,7 @@ export default function UndeuxLifeReview() {
           <img src="/brand-ss/undeux-life.jpg" alt="UNDEUX SUPERBODY LIFEの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">UNDEUX SUPERBODY LIFE 公式サイトのスクリーンショットです（2026年9月16日取得）。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月（料金・店舗は公式{CHECKED}確認）</p>
         <GymCta slug="undeux-life" name="UNDEUX SUPERBODY LIFE" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -133,7 +138,7 @@ export default function UndeuxLifeReview() {
         <ReviewSummary gymName="UNDEUX SUPERBODY LIFE" />
 
         <p className="text-gray-700 leading-relaxed mb-10">
-          UNDEUX SUPERBODY LIFE（アンドゥスーパーボディライフ）は、UNDEUX SUPERBODYから派生したライフスタイル重視のパーソナルジムです。短期集中ではなく長期継続型のアプローチで、日常生活に運動を取り入れながら健康的な体づくりを目指します。本記事では、UNDEUX SUPERBODY LIFEの料金体系、メリット・デメリットを詳しく解説します。
+          UNDEUX SUPERBODY LIFE（アンドゥスーパーボディライフ）は、UNDEUX SUPERBODY の姉妹店として案内されていた月額制のパーソナルジムです。現在、LIFEの公式ページは UNDEUX SUPERBODY の公式サイトへ転送され、料金ページも共通です。本記事では、公式サイトで確認した現在の料金・体験・店舗の情報をまとめています。
         </p>
 
         {/* 基本情報 */}
@@ -218,7 +223,7 @@ export default function UndeuxLifeReview() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p>
+          <p className="text-xs text-gray-500 mt-3">※ 公式サイトの料金ページ（{CHECKED}確認）の金額です。最新情報は公式サイトでご確認ください。</p>
         </section>
 
         {/* 口コミ概要 */}
@@ -250,7 +255,7 @@ export default function UndeuxLifeReview() {
         {/* CTA */}
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">UNDEUX SUPERBODY LIFEが気になった方へ</h2>
-          <p className="text-teal-100 text-sm mb-6">まずは無料カウンセリングで、ご自身のライフスタイルに合ったプランをご相談ください。</p>
+          <p className="text-teal-100 text-sm mb-6">体験トレーニング（0円）で、プランの内容をご確認ください。</p>
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">
             ランキングに戻る
           </Link>

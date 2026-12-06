@@ -12,16 +12,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "TRIPLE M 新宿店" },
-  { label: "エリア", value: "東京都新宿区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "エリア", value: "公式サイトに新宿店は掲載されていません（2026年12月6日確認）。公式サイトに掲載されているのは六本木店（港区六本木7-9-9）・表参道店（港区南青山5-9-1）の2店舗です" },
+  { label: "営業時間", value: "六本木店・表参道店は7:00〜23:00・不定休（公式サイト）" },
 ];
 
 const faqItems = [
-  { q: "TRIPLE M新宿店の料金はいくらですか？", a: "コースにより異なります。最新の料金は公式サイトでご確認ください。" },
-  { q: "TRIPLE M新宿店の営業時間を教えてください。", a: "営業時間は公式サイトでご確認ください。" },
-  { q: "TRIPLE M新宿店は体験トレーニングを受けられますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "TRIPLE M新宿店のアクセスを教えてください。", a: "新宿駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "TRIPLE M新宿店の料金はいくらですか？", a: "公式サイトに新宿店は掲載されていません。公式サイトの料金は、トレーニング集中60分 月3回33,000円・月4回39,600円（税込）などです（2026年12月6日確認）。" },
+  { q: "TRIPLE M新宿店の営業時間を教えてください。", a: "公式サイトに新宿店は掲載されていません。六本木店・表参道店の営業時間は7:00〜23:00（不定休）です。" },
+  { q: "TRIPLE M新宿店は体験トレーニングを受けられますか？", a: "公式サイトに新宿店は掲載されていません。六本木店・表参道店の体験は90分9,900円で、入会した場合は全額返金されます。" },
+  { q: "TRIPLE M新宿店のアクセスを教えてください。", a: "公式サイトに新宿店は掲載されていません。六本木店は都営大江戸線六本木駅から徒歩2分、表参道店は表参道駅から徒歩2分です。" },
 ];
 
 const faqJsonLd = {
@@ -56,7 +55,12 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">TRIPLE M 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月6日</p>
+        {/* 2026-12-06: 公式サイトに新宿店の掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：トリプルM（MMM）の公式サイトに新宿店は掲載されていません（2026年12月6日確認）</p>
+          <p className="mt-1">当サイトでトリプルM（MMM）の公式サイトを確認したところ、店舗は六本木店（港区六本木）と表参道店（港区南青山）の2店舗で、新宿店はありませんでした。このページの情報は以前のものです。ご利用の前に、<a href="https://www.triple-m.jp/" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">トリプルM（MMM）の公式サイト</a>で店舗をご確認ください。</p>
+        </div>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -89,7 +93,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            TRIPLE M新宿店は、新宿駅から徒歩圏内にあるパーソナルジムです。トレーナーの指導が熱心で、モチベーションを維持しやすい環境づくりに力を入れています。
+            公式サイトに新宿店は掲載されていません（2026年12月6日確認）。トリプルM（MMM）は、パーソナルトレーニングと整体・骨格調整を組み合わせたパーソナルジムで、店舗は六本木・表参道の2店舗です。
           </p>
         </section>
 

@@ -12,16 +12,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "PEACH GYM 新宿店" },
-  { label: "住所", value: "東京都新宿区（※最新の住所は公式サイトでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "住所", value: "公式サイトに新宿店は掲載されていません（2026年12月6日確認）。公式の店舗一覧に掲載されているのは秋葉原・神田店（東京都千代田区神田須田町1-18-31）の1店舗です" },
+  { label: "営業時間", value: "秋葉原・神田店は8:00〜22:00（公式の店舗一覧）" },
 ];
 
 const faqItems = [
-  { q: "PEACH GYM新宿店の料金はいくらですか？", a: "コースや回数によって料金が異なります。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "PEACH GYM新宿店の営業時間を教えてください。", a: "営業時間は変更になる場合があります。最新情報は公式サイトでご確認ください。" },
-  { q: "PEACH GYM新宿店は初心者でも通えますか？", a: "はい、初心者の方でも安心して通えるよう、個々のレベルに合わせたトレーニングメニューを提供しています。" },
-  { q: "PEACH GYM新宿店では無料体験はできますか？", a: "体験トレーニングの有無や料金については、公式サイトでご確認ください。" },
+  { q: "PEACH GYM新宿店の料金はいくらですか？", a: "公式サイトに新宿店は掲載されていません。公式サイトの月額プランは月2回27,500円・月4回55,000円・月8回88,000円（税込）です（2026年12月6日確認）。" },
+  { q: "PEACH GYM新宿店の営業時間を教えてください。", a: "公式サイトに新宿店は掲載されていません。秋葉原・神田店の営業時間は8:00〜22:00です。" },
+  { q: "PEACH GYM新宿店は初心者でも通えますか？", a: "公式サイトに新宿店は掲載されていません。公式のよくある質問では、運動初心者の方にも運動レベルに合わせたメニューを考えると回答しています。" },
+  { q: "PEACH GYM新宿店では無料体験はできますか？", a: "公式サイトに新宿店は掲載されていません。秋葉原・神田店の体験レッスンは1回55分・5,500円（税込）です。" },
 ];
 
 const faqJsonLd = {
@@ -49,7 +48,12 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">PEACH GYM 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月6日</p>
+        {/* 2026-12-06: 公式サイトに新宿店の掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：PEACH GYMの公式サイトに新宿店は掲載されていません（2026年12月6日確認）</p>
+          <p className="mt-1">当サイトでPEACH GYMの公式サイトを確認したところ、店舗は秋葉原・神田店（千代田区神田須田町）の1店舗で、新宿店はありませんでした。このページの情報は以前のものです。ご利用の前に、<a href="https://peach-gym.com/stores/" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">PEACH GYMの公式サイト</a>で店舗をご確認ください。</p>
+        </div>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -82,7 +86,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            PEACH GYM新宿店は女性向けのボディメイクに強みを持つパーソナルジムです。ヒップアップやくびれづくりなど、女性が気になる部位に特化したトレーニングメニューが充実しています。
+            公式サイトに新宿店は掲載されていません（2026年12月6日確認）。PEACH GYMは美尻・くびれ・美脚づくりに特化した女性専用のパーソナルジムで、公式の店舗一覧に掲載されているのは秋葉原・神田店です。
           </p>
         </section>
 

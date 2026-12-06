@@ -8,77 +8,86 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "PEACH GYMの口コミ・評判｜料金・メリット・デメリットの解説",
   description:
-    "PEACH GYM（ピーチジム）の口コミ・評判をご紹介します。女性向け・お尻（ピーチ）特化トレーニングの料金体系、メリット・デメリットについて解説します。",
+    "PEACH GYM（ピーチジム）の料金（月額 月2回27,500円〜）・入会金・体験（55分5,500円）・秋葉原・神田店の情報を公式サイトで確認し、美尻・くびれづくりに特化した女性専用ジムの特徴とあわせて解説しています。",
 };
+
+// 2026-12-06 公式サイト（peach-gym.com）で照合。
+// 旧版の「月4回35,000円〜・月8回60,000円〜・美尻集中コース120,000円〜（50分）の料金表」「入会金20,000〜40,000円程度」「無料体験」
+// 「生理周期に合わせたトレーニング調整」「男性は利用しにくい（女性向け）」は公式と異なるか根拠がないため削除・訂正した（公式は女性専用・体験55分5,500円）。
+const CHECKED = "2026年12月6日";
 
 const basicInfo = [
   { label: "ジム名", value: "PEACH GYM（ピーチジム）" },
-  { label: "タイプ", value: "女性向けヒップ特化パーソナルジム" },
-  { label: "料金帯", value: "月額27,500円〜" },
-  { label: "エリア", value: "秋葉原・神田（東京都千代田区）ほか" },
-  { label: "特徴", value: "女性向け / お尻（ヒップ）特化 / 美尻メイク / マンツーマン指導" },
+  { label: "タイプ", value: "美尻・くびれ・美脚づくりに特化した女性専用パーソナルジム（トレーナーは全員女性）" },
+  { label: "料金帯", value: "月額プラン 月2回27,500円〜（税込）" },
+  { label: "入会金", value: "33,000円（税込）。体験後すぐに入会した場合は無料と案内されています" },
+  { label: "店舗", value: "秋葉原・神田店（東京都千代田区神田須田町1-18-31 Bekka須田町702・営業時間 8:00〜22:00）。公式の店舗一覧に掲載されているのはこの1店舗です" },
+  { label: "体験", value: "1回55分 5,500円（税込）" },
 ];
 
 const strengths = [
   {
-    title: "お尻（ヒップ）トレーニングに特化",
-    desc: "「ピーチ」の名の通り、桃のような丸みのある美尻づくりに特化したプログラムを提供しています。ヒップアップに必要な筋肉を的確に鍛えるメソッドが特徴です。",
+    title: "女性トレーナーによる完全マンツーマン",
+    desc: "トレーナーは全員女性で、個室でのマンツーマン指導です。公式サイトでは、美ボディコンテストで優勝したトレーナーが所属していると紹介しています。",
   },
   {
-    title: "女性の体の特性を考慮したプログラム",
-    desc: "女性特有の体の仕組みやホルモンバランスを考慮したプログラムを設計しています。生理周期に合わせたトレーニング調整なども行っています。",
+    title: "お尻専用マシン「グルーツビルダー」",
+    desc: "ドイツ発のお尻専用マシン「グルーツビルダー」と、上半身も鍛えられるスミスマシンを設置しています。",
   },
   {
-    title: "下半身のラインを美しく整える",
-    desc: "ヒップだけでなく、太もも・ウエストとの比率を考慮した全体的な下半身のラインづくりを重視しています。脚長効果やくびれメイクにもつながるプログラムです。",
+    title: "食事「制限」ではなく食事「改善」",
+    desc: "極端な食事制限は勧めず、LINEで食事改善をサポートする方針です。食事指導コースには毎日の食事管理が含まれます。",
   },
 ];
 
 const merits = [
   {
-    title: "美尻に特化した専門知識",
-    desc: "ヒップアップに特化したノウハウを持つトレーナーが在籍しています。一般的なジムでは得られない専門的な指導が受けられます。",
+    title: "手ぶらで通える",
+    desc: "ウェア・レギンス・インナーブラ・靴下・シューズ・タオルは無料レンタルで、シャワーやアメニティも無料で利用できます。",
   },
   {
-    title: "女性が通いやすい環境",
-    desc: "女性のニーズを考慮した空間づくりやサービスが充実しています。更衣室やアメニティにもこだわりがあります。",
+    title: "月2回から始められる",
+    desc: "月額プランは月2回27,500円・月4回55,000円・月8回88,000円（税込）です。各コースでプロテインが毎回1杯無料です。",
   },
   {
-    title: "見た目の変化を実感しやすい",
-    desc: "ヒップに重点を置いたメニューのため、目標とする部位の変化を確認しながら進められます。",
+    title: "見学ができる",
+    desc: "公式のよくある質問では、見学はいつでも歓迎と案内されています。",
   },
 ];
 
 const demerits = [
   {
-    title: "全身トレーニングを求める方には物足りない",
-    desc: "ヒップ特化のため、上半身や全身をバランスよく鍛えたい方には物足りない場合があります。",
+    title: "女性専用のため男性は利用できない",
+    desc: "女性専用のパーソナルジムです。",
   },
   {
-    title: "店舗数が限られている",
-    desc: "特化型ジムのため店舗数が少なく、通える方が限定されます。",
+    title: "月額プランは継続必須期間が2ヶ月",
+    desc: "月額プランの継続必須期間は2ヶ月で、退会は希望月末の前月10日までに申請が必要です。",
   },
   {
-    title: "男性は利用しにくい",
-    desc: "女性向けに特化しているため、男性が利用しにくい雰囲気があります。",
+    title: "公式の店舗一覧は1店舗",
+    desc: "公式の店舗一覧に掲載されているのは秋葉原・神田店のみです。他の地域の方は通いにくい場合があります。",
   },
 ];
 
 const pricingPlans = [
-  { name: "月4回プラン", duration: "50分/回", price: "月額35,000円〜", note: "週1回ペース" },
-  { name: "月8回プラン", duration: "50分/回", price: "月額60,000円〜", note: "週2回ペース・おすすめ" },
-  { name: "美尻集中コース（2ヶ月）", duration: "50分/回", price: "総額120,000円〜", note: "16回・短期集中" },
+  { name: "月額 2回コース", duration: "月2回", price: "月額27,500円", note: "1回あたり13,750円" },
+  { name: "月額 4回コース", duration: "月4回", price: "月額55,000円", note: "1回あたり13,750円" },
+  { name: "月額 8回コース", duration: "月8回", price: "月額88,000円", note: "1回あたり11,000円" },
+  { name: "回数券", duration: "8回／16回／24回／32回／40回", price: "105,600円／176,000円／237,600円／288,000円／328,000円", note: "24回以上は36回払いの案内あり" },
+  { name: "食事指導コース", duration: "16回・2ヶ月／24回・3ヶ月／36回・3ヶ月", price: "272,580円／396,660円／558,690円", note: "48回・6ヶ月705,540円、72回・6ヶ月999,240円もあり。毎日の食事管理を含む" },
+  { name: "体験レッスン", duration: "55分", price: "5,500円", note: "1回のみ" },
 ];
 
 const reviewSummary = "PEACH GYMの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "PEACH GYMの入会金はいくらですか？", a: "入会金は20,000円〜40,000円程度です。キャンペーンで割引になることもあります。" },
-  { q: "ヒップアップ以外のトレーニングもできますか？", a: "ヒップ特化ですが、ウエストや太ももなど下半身全体のトレーニングも含まれています。上半身メニューの追加も相談可能です。" },
-  { q: "どのくらいで効果が出ますか？", a: "効果の出方には個人差があります。目標と期間は無料カウンセリングでご相談ください。" },
-  { q: "運動経験がなくても大丈夫ですか？", a: "はい、初心者向けのメニューも用意されています。マンツーマンで丁寧な指導を受けられます。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "食事指導はありますか？", a: "プランにより食事アドバイスが含まれています。ヒップアップに効果的な栄養摂取についてもアドバイスを受けられます。" },
+  { q: "PEACH GYMの入会金はいくらですか？", a: `入会金は33,000円（税込）です。公式サイトでは「今だけ限定」で0円と表示され、体験後すぐに入会した場合は無料と案内されています（公式${CHECKED}確認）。` },
+  { q: "お尻以外のトレーニングもできますか？", a: "公式のよくある質問では、全体のバランスを大切にしており、体やコンディションに合わせて全身のトレーニングを提供できると回答しています。" },
+  { q: "年齢制限はありますか？", a: "16歳以上から利用できます。未成年の場合は親の承諾書が必要です。" },
+  { q: "運動経験がなくても大丈夫ですか？", a: "公式のよくある質問では、運動初心者の方にも運動レベルに合わせたメニューを考えると回答しています。" },
+  { q: "体験はありますか？", a: "体験レッスンは1回55分・5,500円（税込）です。カウンセリング30分程度・体験トレーニング40分程度・フィードバック20分程度の流れです。" },
+  { q: "退会の手続きはいつまでに必要ですか？", a: "月額プランの継続必須期間は2ヶ月で、退会は希望月末の前月10日までに申請が必要です（例: 10月末退会は9月10日まで）。" },
 ];
 
 const faqJsonLd = {
@@ -110,7 +119,7 @@ export default function PeachGymReview() {
           <img src="/brand-ss/peach-gym.jpg" alt="PEACH GYMの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">PEACH GYM 公式サイトのスクリーンショットです（2026年9月16日取得）。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月（料金・店舗は公式{CHECKED}確認）</p>
         <GymCta slug="peach-gym" name="PEACH GYM" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -129,7 +138,7 @@ export default function PeachGymReview() {
           </ol>
         </nav>
         <ReviewSummary gymName="PEACH GYM" />
-        <p className="text-gray-700 leading-relaxed mb-10">PEACH GYM（ピーチジム）は、女性向けにお尻（ヒップ）トレーニングに特化したパーソナルジムです。桃のような美しいヒップラインを目指す専門プログラムと、女性が通いやすい環境づくりが特徴です。本記事では、PEACH GYMの料金体系、メリット・デメリットを詳しく解説します。</p>
+        <p className="text-gray-700 leading-relaxed mb-10">PEACH GYM（ピーチジム）は、美尻・くびれ・美脚づくりに特化した女性専用のパーソナルジムです。本記事では、公式サイトで確認した料金・入会金・体験・店舗の情報と、メリット・デメリットをまとめています。</p>
 
         <section className="mb-12"><h2 id="s2" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">PEACH GYMの基本情報</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>{basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}</tbody></table></div></section>
 
@@ -143,7 +152,7 @@ export default function PeachGymReview() {
           <div className="space-y-6">{demerits.map((d, i) => (<div key={i}><h4 className="font-bold text-gray-800 mb-2 flex items-start gap-2"><span className="text-red-500 shrink-0">[-]</span>{d.title}</h4><p className="text-sm text-gray-700 leading-relaxed pl-6">{d.desc}</p></div>))}</div>
         </section>
 
-        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">PEACH GYMの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p></section>
+        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">PEACH GYMの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 公式サイトの料金表（{CHECKED}確認）の税込金額です。最新情報は公式サイトでご確認ください。</p></section>
 
         <section className="mb-12"><h2 id="s6" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">PEACH GYMの口コミについて</h2><div className="bg-gray-50 rounded-lg p-5"><p className="text-sm text-gray-700 leading-relaxed">{reviewSummary}</p></div></section>
 
@@ -151,7 +160,7 @@ export default function PeachGymReview() {
 
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">PEACH GYMが気になった方へ</h2>
-          <p className="text-teal-100 text-sm mb-6">まずは無料カウンセリングで、プログラムの内容をご確認ください。</p>
+          <p className="text-teal-100 text-sm mb-6">体験レッスン（55分・5,500円）で、トレーニングの内容をご確認ください。</p>
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングに戻る</Link>
         </section>
 

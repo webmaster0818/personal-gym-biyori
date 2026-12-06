@@ -151,7 +151,8 @@ export const BRAND_PRICES: BrandPrice[] = [
     price: "スタンダードプラン 月2〜8回 月額18,200円〜／コミットプラン 月6回 79,200円（全国一律）",
     kind: "月額制", lowest: 18200, entry: "公式の料金ページに記載なし（初回体験0円）",
     officialUrl: "https://www.diet-undeux.jp/price/", area: "全国40店舗以上",
-    note: `公式料金ページ（${FEE_SURVEYED_AT}確認）は SUPERBODY と LIFE を分けておらず、上記の2プランのみ掲載されています。`,
+    note: "公式料金ページ（2026年12月6日確認）は SUPERBODY と LIFE を分けておらず、上記の2プランのみ掲載されています。LIFE の公式ページ（/life/・/life/price/）は UNDEUX SUPERBODY のトップ・料金ページへ転送されます。",
+    checkedOn: "2026年12月6日",
   },
   {
     slug: "undeux", name: "UNDEUX SUPERBODY",
@@ -181,18 +182,21 @@ export const BRAND_PRICES: BrandPrice[] = [
     price: "短期集中（食事サポート付き）2ヶ月16回149,800円・3ヶ月24回198,800円／月プラン 月4回29,800円・月8回54,800円（税込）／継続プラン（延長者限定）月4回26,800円・月8回49,800円",
     kind: "月額制", lowest: 29800, entry: "50,000円",
     officialUrl: "https://calorietradejapan.com/plan/", area: "全国（公式に「店舗により料金が異なる場合あり」の注記）",
+    checkedOn: "2026年12月6日",
   },
   {
     slug: "4f-gym", name: "4F",
     price: "QUICK DIET TRIAL4（月4回30分）26,620円・TRIAL8 51,040円／ダイエット・ボディメイク LIGHT16回202,400円・STANDARD24回274,560円・PREMIUM32回348,480円・COMPLETE64回627,200円／継続 MONTHLY4 42,500円・MONTHLY8 79,600円（すべて税込）",
     kind: "月額制", lowest: 26620, entry: "記載なし",
-    officialUrl: "https://4fgym.com/plan/", area: "用賀ほか（東京）",
+    officialUrl: "https://4fgym.com/plan/", area: "東京都世田谷区用賀（公式のアクセスページに掲載の1店舗）",
+    checkedOn: "2026年12月6日",
   },
   {
     slug: "peach-gym", name: "PEACH GYM",
     price: "月2回27,500円・月4回55,000円・月8回88,000円／回数券8回105,600円・16回176,000円・40回328,000円／集中コーチング16回（2ヶ月）272,580円・36回（3ヶ月）558,690円（すべて税込）",
     kind: "月額制", lowest: 27500, entry: "通常33,000円（税込）／現在0円",
-    officialUrl: "https://peach-gym.com/", area: "秋葉原・神田（東京都千代田区）ほか",
+    officialUrl: "https://peach-gym.com/", area: "秋葉原・神田（東京都千代田区・公式の店舗一覧に掲載の1店舗）",
+    checkedOn: "2026年12月6日",
   },
   {
     slug: "chicken-gym", name: "チキンジム",
@@ -230,6 +234,7 @@ export const BRAND_PRICES: BrandPrice[] = [
     price: "トレーニング集中60分 月3回33,000円・月4回39,600円／トレーニング＋整体120分 月3回61,710円・月4回74,800円／回数券 60分4回57,200円・120分4回88,000円（すべて税込）",
     kind: "月額制", lowest: 33000, entry: "なし",
     officialUrl: "https://www.triple-m.jp/", area: "六本木・表参道（東京都港区）",
+    checkedOn: "2026年12月6日",
   },
   {
     slug: "accept", name: "ACCEPT",
