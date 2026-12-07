@@ -34,10 +34,11 @@ const faqJsonLd = {
 };
 
 const relatedStores = [
-  { name: "スターライト 新宿店", href: "/review/starlight/shinjuku/" },
+  { name: "スターライトフィットネス", href: "/review/starlight/" },
   { name: "NINE 新宿店", href: "/review/nine/shinjuku/" },
   { name: "LEADING 新宿店", href: "/review/leading/shinjuku/" },
   { name: "リアルボディ（新宿で探す方へ）", href: "/review/real-body/shinjuku/" },
+  { name: "4Fのパーソナルジム（新宿で探す方へ）", href: "/review/4f-gym/shinjuku/" },
 ];
 
 export default function StorePage() {
