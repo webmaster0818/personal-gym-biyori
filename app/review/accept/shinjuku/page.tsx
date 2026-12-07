@@ -12,16 +12,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "ACCEPT 新宿店" },
-  { label: "エリア", value: "東京都新宿区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "所在地", value: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトに掲載されている店舗は、銀座の1店舗（東京都中央区銀座2丁目12-4 アジリア銀座 J’s402）です（2026年12月7日確認）。" },
+  { label: "営業時間", value: "銀座の店舗は8:00〜23:00です（公式サイト）" },
 ];
 
 const faqItems = [
-  { q: "ACCEPT新宿店の料金はいくらですか？", a: "コースにより異なります。最新の料金は公式サイトでご確認ください。" },
-  { q: "ACCEPT新宿店の営業時間を教えてください。", a: "営業時間は公式サイトでご確認ください。" },
-  { q: "ACCEPT新宿店は体験トレーニングを受けられますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "ACCEPT新宿店のトレーナーの特徴を教えてください。", a: "経験豊富なトレーナーが在籍しており、個々の目標に合わせた指導を行っています。詳しくは公式サイトでご確認ください。" },
+  { q: "ACCEPT新宿店の料金はいくらですか？", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトの料金は、有効期限のない回数券制で30分コース5回38,390円〜・60分コース5回76,780円〜（税込・栄養指導込み）、入会金33,000円です（2026年12月7日確認）。" },
+  { q: "ACCEPT新宿店の営業時間を教えてください。", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。銀座の店舗は8:00〜23:00です（公式サイト）。" },
+  { q: "ACCEPT新宿店では体験できますか？", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトでは、銀座の店舗での無料カウンセリング・無料体験を案内しています。" },
+  { q: "ACCEPT新宿店のアクセスを教えてください。", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトに掲載されている店舗は、銀座の1店舗（東京都中央区銀座2丁目12-4 アジリア銀座 J’s402）です（2026年12月7日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -53,7 +52,12 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">ACCEPT 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月7日</p>
+        {/* 2026-12-07: 公式サイトに新宿店の掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：ACCEPTの公式サイトに新宿店は掲載されていません（2026年12月7日確認）</p>
+          <p className="mt-1">当サイトでACCEPTの公式サイトを確認したところ、新宿店はありませんでした。公式サイトに掲載されている店舗は、銀座の1店舗（東京都中央区銀座2丁目12-4 アジリア銀座 J’s402）です（2026年12月7日確認）。このページの情報は以前のものです。ご利用の前に、<a href="https://www.accept-gym.jp/" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">ACCEPTの公式サイト</a>で店舗をご確認ください。</p>
+        </div>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -86,7 +90,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            ACCEPT新宿店は、新宿駅から徒歩圏内にあるパーソナルジムです。一人ひとりの体質や目標に合わせたオーダーメイドのトレーニングプログラムが特徴で、ダイエットだけでなく姿勢改善や体力向上にも対応しています。
+            公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトに掲載されている店舗は、銀座の1店舗（東京都中央区銀座2丁目12-4 アジリア銀座 J’s402）です（2026年12月7日確認）。
           </p>
         </section>
 

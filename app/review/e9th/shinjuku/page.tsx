@@ -12,16 +12,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "E9th PRIVATE GYM 新宿店" },
-  { label: "住所", value: "東京都新宿区（※最新の住所は公式サイトでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "所在地", value: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトに掲載されている店舗は、長野県長野市の長野駅前店・中御所店・青木島店の3店舗です（2026年12月7日確認）。" },
+  { label: "営業時間", value: "長野市の3店舗は8:30〜22:30・年中無休（年末年始を除く）です（公式サイト）" },
 ];
 
 const faqItems = [
-  { q: "E9th PRIVATE GYM新宿店の料金はいくらですか？", a: "コースや回数によって料金が異なります。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "E9th PRIVATE GYM新宿店の営業時間を教えてください。", a: "営業時間は変更になる場合があります。最新情報は公式サイトでご確認ください。" },
-  { q: "E9th PRIVATE GYM新宿店は初心者でも通えますか？", a: "はい、初心者の方でも安心して通えるよう、個々のレベルに合わせたトレーニングメニューを提供しています。" },
-  { q: "E9th PRIVATE GYM新宿店では無料体験はできますか？", a: "体験トレーニングの有無や料金については、公式サイトでご確認ください。" },
+  { q: "E9th PRIVATE GYM新宿店の料金はいくらですか？", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトの料金は、2ヵ月コース76,000円〜（全コース食事指導付き）、1回利用パーソナル60分7,700円（いずれも税込）です（2026年12月7日確認）。" },
+  { q: "E9th PRIVATE GYM新宿店の営業時間を教えてください。", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。長野市の3店舗は8:30〜22:30・年中無休（年末年始を除く）です（公式サイト）。" },
+  { q: "E9th PRIVATE GYM新宿店では体験できますか？", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトでは、初めての方向けの体験トレーニング（60分4,500円・税込）を案内しています。" },
+  { q: "E9th PRIVATE GYM新宿店のアクセスを教えてください。", a: "公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトに掲載されている店舗は、長野県長野市の長野駅前店・中御所店・青木島店の3店舗です（2026年12月7日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -49,7 +48,12 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">E9th PRIVATE GYM 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月7日</p>
+        {/* 2026-12-07: 公式サイトに新宿店の掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：E9th PRIVATE GYMの公式サイトに新宿店は掲載されていません（2026年12月7日確認）</p>
+          <p className="mt-1">当サイトでE9th PRIVATE GYMの公式サイトを確認したところ、新宿店はありませんでした。公式サイトに掲載されている店舗は、長野県長野市の長野駅前店・中御所店・青木島店の3店舗です（2026年12月7日確認）。このページの情報は以前のものです。ご利用の前に、<a href="https://e9thprivategym.work/" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">E9th PRIVATE GYMの公式サイト</a>で店舗をご確認ください。</p>
+        </div>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -82,7 +86,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            E9th PRIVATE GYM新宿店は完全プライベート空間でのトレーニングが特徴のパーソナルジムです。
+            公式サイトに新宿店は掲載されていません（2026年12月7日確認）。公式サイトに掲載されている店舗は、長野県長野市の長野駅前店・中御所店・青木島店の3店舗です（2026年12月7日確認）。
           </p>
         </section>
 

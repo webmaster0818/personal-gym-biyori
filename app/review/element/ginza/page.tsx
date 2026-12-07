@@ -12,16 +12,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "ELEMENT 銀座店" },
-  { label: "エリア", value: "東京都中央区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間（ブランド標準）", value: "10:00〜22:00（店舗により異なります。公式サイトでご確認ください）" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "所在地", value: "公式サイトに銀座店は掲載されていません（2026年12月7日確認）。公式サイトの店舗一覧に掲載されている中央区内の店舗は、人形町店・水天宮前店・月島店です（2026年12月7日確認）。" },
+  { label: "営業時間", value: "店舗一覧の各店舗の営業時間をご確認ください。料金プランの利用時間は全日10:00〜22:00（平日通い放題プランは平日10:00〜18:00）です" },
 ];
 
 const faqItems = [
-  { q: "ELEMENT銀座店の料金はいくらですか？", a: "ELEMENT銀座店の料金は、月額制で月額38,280円（税込）〜が目安です。通い放題プランが特徴です。最新の料金は公式サイトでご確認ください。" },
-  { q: "ELEMENT銀座店の営業時間を教えてください。", a: "10:00〜22:00です。※最新情報は公式サイトでご確認ください。" },
-  { q: "ELEMENT銀座店は無料カウンセリングを受けられますか？", a: "はい、無料カウンセリング（体験）が用意されています。公式サイトから予約可能です。" },
-  { q: "ELEMENT銀座店のアクセスを教えてください。", a: "銀座駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "ELEMENT銀座店の料金はいくらですか？", a: "公式サイトに銀座店は掲載されていません（2026年12月7日確認）。公式サイトの料金は、月8回プラン31,200円〜・平日通い放題プラン38,280円〜・全日通い放題プラン43,780円〜（いずれも月額・税込）、入会金33,000円です（2026年12月7日確認）。" },
+  { q: "ELEMENT銀座店の営業時間を教えてください。", a: "公式サイトに銀座店は掲載されていません（2026年12月7日確認）。店舗一覧の各店舗の営業時間をご確認ください。料金プランの利用時間は全日10:00〜22:00（平日通い放題プランは平日10:00〜18:00）です。" },
+  { q: "ELEMENT銀座店では体験できますか？", a: "公式サイトに銀座店は掲載されていません（2026年12月7日確認）。公式サイトでは無料体験を案内しており、フォームから店舗と日時を選んで予約します。" },
+  { q: "ELEMENT銀座店のアクセスを教えてください。", a: "公式サイトに銀座店は掲載されていません（2026年12月7日確認）。公式サイトの店舗一覧に掲載されている中央区内の店舗は、人形町店・水天宮前店・月島店です（2026年12月7日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -56,7 +55,12 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">ELEMENT 銀座店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月7日</p>
+        {/* 2026-12-07: 公式サイトに銀座店の掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：ELEMENTの公式サイトに銀座店は掲載されていません（2026年12月7日確認）</p>
+          <p className="mt-1">当サイトでELEMENTの公式サイトを確認したところ、銀座店はありませんでした。公式サイトの店舗一覧に掲載されている中央区内の店舗は、人形町店・水天宮前店・月島店です（2026年12月7日確認）。このページの情報は以前のものです。ご利用の前に、<a href="https://element-gym.com/" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">ELEMENTの公式サイト</a>で店舗をご確認ください。</p>
+        </div>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -89,7 +93,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            ELEMENT銀座店は、銀座駅から徒歩圏内にある通い放題型パーソナルジムです。
+            公式サイトに銀座店は掲載されていません（2026年12月7日確認）。公式サイトの店舗一覧に掲載されている中央区内の店舗は、人形町店・水天宮前店・月島店です（2026年12月7日確認）。
           </p>
         </section>
 
