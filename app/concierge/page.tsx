@@ -357,18 +357,18 @@ const stores: Store[] = [
   ]),
   /* ── EXE (affiliate, mid) ────────────────────────────── */
   ...mkStores('EXE', {
-    price: '月額4万円〜',
+    price: '60分単発11,000円・40分4回26,400円〜（税込・公式12/8確認）',
     priceCategory: 'mid',
-    hours: '10:00〜22:00',
+    hours: '月〜金10:00〜23:00・土日祝9:00〜17:00',
     lateNight: false,
     features: ['パーソナルトレーニング', '個別プログラム', '丁寧な指導'],
     purpose: ['ダイエット・減量', '筋肥大・ボディメイク', '健康維持・運動不足解消'],
     intensity: ['しっかり追い込みたい', '体験から始めたい'],
-    options: ['食事指導あり', '駅近(徒歩5分以内)'],
+    options: ['食事指導あり', '手ぶらで通える', '完全個室', '返金保証あり'],
     affiliateUrl: EXE_AFF,
   }, [
     ['東京', '駒沢大学', '/review/exe/komazawa/'],
-    ['神奈川', '藤沢', '/review/exe/fujisawa/'],
+    ['東京', '都立大学', '/review/exe/'],
   ]),
   /* ── VASE (affiliate, mid) ───────────────────────────── */
   ...mkStores('VASE', {
@@ -548,18 +548,17 @@ const stores: Store[] = [
   ]),
   /* ── リプレシャス (no affiliate, mid, women) ──────────── */
   ...mkStores('リプレシャス', {
-    price: '月額4万円〜',
+    price: 'クイックコース 50分8回87,120円〜（税込・公式12/8確認）',
     priceCategory: 'mid',
-    hours: '10:00〜22:00',
+    hours: '9:00〜23:00',
     lateNight: false,
-    features: ['女性向け', '埼玉中心', '完全個室', '女性トレーナー'],
+    features: ['女性専用', '埼玉中心', '完全個室', 'お子様連れOK'],
     purpose: ['ダイエット・減量', '姿勢改善・腰痛改善', 'ブライダル準備'],
     intensity: ['無理なく楽しく', 'しっかり追い込みたい'],
-    options: ['食事指導あり', '女性専用/女性トレーナー', '完全個室', '駅近(徒歩5分以内)'],
+    options: ['食事指導あり', '女性専用/女性トレーナー', '完全個室'],
   }, [
     ['埼玉', '大宮', '/review/reprecious/'],
     ['埼玉', '浦和', '/review/reprecious/'],
-    ['埼玉', '川口', '/review/reprecious/'],
   ]),
   /* ── Apple GYM (affiliate, mid) ─────────────────────── */
   ...mkStores('Apple GYM', {

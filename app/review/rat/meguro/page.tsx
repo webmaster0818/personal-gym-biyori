@@ -12,16 +12,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "RAT 目黒店" },
-  { label: "エリア", value: "東京都目黒区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "所在地", value: "公式サイトの店舗一覧に目黒店は掲載されていません（2026年12月8日確認）。公式サイトの店舗一覧は34店舗で、東京都内の店舗は中野店・町田店・府中店・八王子店・吉祥寺店・錦糸町店・新宿南口店・立川店・北千住店です（2026年12月8日確認）。" },
+  { label: "営業時間", value: "公式の各店舗ページでは9:00〜22:00・年中無休です" },
 ];
 
 const faqItems = [
-  { q: "RAT目黒店の料金はいくらですか？", a: "コースにより異なります。最新の料金は公式サイトでご確認ください。" },
-  { q: "RAT目黒店の営業時間を教えてください。", a: "営業時間は公式サイトでご確認ください。" },
-  { q: "RAT目黒店は体験トレーニングを受けられますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "RAT目黒店のアクセスを教えてください。", a: "目黒駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "RAT目黒店の料金はいくらですか？", a: "公式サイトの店舗一覧に目黒店は掲載されていません（2026年12月8日確認）。公式サイトの料金は、シェイプアップ・美ボディメイク8回131,150円、短期ダイエット集中8回147,780円（税込・1回50分）です。入会金29,800円は現在無料と案内されています（2026年12月8日確認）。" },
+  { q: "RAT目黒店の営業時間を教えてください。", a: "公式サイトの店舗一覧に目黒店は掲載されていません（2026年12月8日確認）。公式の各店舗ページでは、営業時間は9:00〜22:00・年中無休です。" },
+  { q: "RAT目黒店は体験トレーニングを受けられますか？", a: "公式サイトの店舗一覧に目黒店は掲載されていません（2026年12月8日確認）。公式のよくある質問では、体験トレーニングは目的別に実施しているものの、体験料金は店舗ごとに異なり、体験を実施していない店舗もあると案内しています。" },
+  { q: "RAT目黒店のアクセスを教えてください。", a: "公式サイトの店舗一覧に目黒店は掲載されていません（2026年12月8日確認）。公式サイトの店舗一覧は34店舗で、東京都内の店舗は中野店・町田店・府中店・八王子店・吉祥寺店・錦糸町店・新宿南口店・立川店・北千住店です（2026年12月8日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -35,7 +34,8 @@ const faqJsonLd = {
 };
 
 const relatedStores = [
-  { name: "RAT 中目黒店", href: "/review/rat/nakameguro/" },
+  { name: "RAT 北千住店", href: "/review/rat/kitasenju/" },
+  { name: "Ratの総合レビュー", href: "/review/rat/" },
 ];
 
 export default function StorePage() {
@@ -53,7 +53,12 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">RAT 目黒店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月8日</p>
+        {/* 2026-12-08: 公式サイトに掲載がないことを注記（削除・noindex変更・301・title変更はしない） */}
+        <div className="mb-6 rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm text-gray-800">
+          <p className="font-bold">ご注意：Ratの公式サイトの店舗一覧に目黒店は掲載されていません（2026年12月8日確認）</p>
+          <p className="mt-1">当サイトでRatの公式サイトの店舗一覧を確認したところ、目黒店はありませんでした。公式サイトの店舗一覧は34店舗で、東京都内の店舗は中野店・町田店・府中店・八王子店・吉祥寺店・錦糸町店・新宿南口店・立川店・北千住店です（2026年12月8日確認）。このページの情報は以前のものです。ご利用の前に、<a href="https://ratgym.jp/shop/" target="_blank" rel="noopener noreferrer" className="text-teal-700 underline">Ratの公式サイトの店舗一覧</a>で店舗をご確認ください。</p>
+        </div>
         <p className="text-sm mb-6">
           <a href="https://t.felmat.net/fmcl?ak=K7799I.1.V118185D.Q136169A" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">
             パーソナルジムRat の公式サイトはこちら
@@ -93,7 +98,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            RAT目黒店は、目黒駅から徒歩圏内にあるパーソナルジムです。
+            公式サイトの店舗一覧に目黒店は掲載されていません（2026年12月8日確認）。公式サイトの店舗一覧は34店舗で、東京都内の店舗は中野店・町田店・府中店・八王子店・吉祥寺店・錦糸町店・新宿南口店・立川店・北千住店です（2026年12月8日確認）。
           </p>
         </section>
 
