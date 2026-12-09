@@ -8,77 +8,79 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "ASmakeの口コミ・評判｜料金・メリット・デメリットの解説",
   description:
-    "ASmake（アズメイク）パーソナルジムの口コミ・評判をご紹介します。姿勢改善とボディメイクを組み合わせたジムの料金体系、メリット・デメリットを解説しています。",
+    "ASmake（アズメイク）の料金・店舗を公式サイトの記載をもとにまとめています。3か月・12回コースは150,000円（税込）で入会金・事務手数料は0円、店舗は東京都立川市の1店舗です（2026年12月9日確認）。",
 };
 
 const basicInfo = [
-  { label: "ジム名", value: "ASmake（アズメイク）" },
-  { label: "タイプ", value: "姿勢改善×ボディメイク特化パーソナルジム" },
-  { label: "料金帯", value: "コース総額150,000円〜" },
-  { label: "エリア", value: "立川・銀座ほか" },
-  { label: "特徴", value: "姿勢改善×ボディメイク / 根本原因へのアプローチ / マンツーマン / 食事指導付き" },
+  { label: "ジム名", value: "ASmake（アズメイク・運営: 株式会社L.I.B）" },
+  { label: "タイプ", value: "完全予約制のパーソナルトレーニングジム（1回約40分）" },
+  { label: "料金帯", value: "完全パーソナルトレーニング 3か月・12回コース150,000円（税込）" },
+  { label: "入会金", value: "入会金・事務手数料 0円（公式サイト）" },
+  { label: "店舗", value: "東京都立川市の1店舗（JR立川駅から徒歩7分・2026年12月9日確認）" },
+  { label: "営業時間", value: "平日9時〜21時、土曜・日曜・祝日9時〜18時、定休日は年末年始など（公式のよくある質問）" },
+  { label: "特徴", value: "代表が全12回を担当 / 完全予約制 / ペアトレーニング可 / LINE・メールでの食事相談 / 30日以内の返金保証 / オンライン指導あり" },
 ];
 
 const strengths = [
   {
-    title: "姿勢改善とボディメイクの同時実現",
-    desc: "体の歪みや姿勢の問題を根本から改善しながらボディメイクを行う独自のアプローチです。見た目の変化だけでなく、体の不調改善にもつながります。",
+    title: "代表トレーナーが全12回を担当",
+    desc: "公式の料金ページでは、3か月・12回コースは代表の山﨑氏が全12回を担当し、トレーニングだけでなく食事や生活習慣も一緒に考えると案内しています。",
   },
   {
-    title: "根本原因にアプローチする指導法",
-    desc: "太りやすい原因や体の不調の根本を分析し、そこにアプローチするプログラムを設計しています。一時的な変化ではなく、長期的な体質改善を目指します。",
+    title: "極端な食事制限を勧めない方針",
+    desc: "公式のよくある質問では、極端な糖質制限や負担の大きい食事制限を一律に勧めず、食事の写真管理も基本的に行わないと回答しています。入会者は食事の質問をメールやLINEで回数制限なく相談できます。",
   },
   {
-    title: "食事指導で体の内側から変える",
-    desc: "栄養学に基づいた食事指導で、体の内側からも変化を促します。無理な食事制限ではなく、体質に合った食事法を提案しています。",
+    title: "返金保証と振替の制度がある",
+    desc: "入会日から30日以内で効果や変化を全く感じない場合はコース料金を全額返金する保証、前日までの連絡での予約変更、翌月への振替が公式サイトに記載されています。",
   },
 ];
 
 const merits = [
   {
-    title: "姿勢が整うことで見た目が大きく変わる",
-    desc: "姿勢改善により、体重が変わらなくてもスタイルが良く見えるようになります。猫背や反り腰など姿勢の悩みにも同時に対応できます。",
+    title: "入会金・事務手数料がかからない",
+    desc: "公式の料金ページでは、入会金・事務手数料を0円としています（2026年12月9日確認）。",
   },
   {
-    title: "体の不調改善にも効果的",
-    desc: "姿勢の改善を通じて、肩こり・腰痛など姿勢に起因する不調へのアプローチを目指すプログラムです。",
+    title: "4か月目以降は通う頻度を選べる",
+    desc: "最初の3か月は週1回の3か月コースで、4か月目以降は月1回から頻度を選べると案内されています。プランの縛りはなく、変更は月ごとに相談できます。",
   },
   {
-    title: "リバウンドしにくい体づくり",
-    desc: "根本原因へのアプローチにより、一時的なダイエットではなく、太りにくい体質への改善を目指します。",
+    title: "他の利用者と時間が重ならない",
+    desc: "完全予約制のため、トレーニング中に他の利用者と顔を合わせることはないと公式サイトで案内しています。子ども連れ向けに布団などの設備も用意されています。",
   },
 ];
 
 const demerits = [
   {
-    title: "即効性を求める方には不向き",
-    desc: "姿勢改善には時間がかかるため、短期間での劇的な体重減少を求める方には期待と異なる場合があります。",
+    title: "店舗は立川の1店舗のみ",
+    desc: "公式サイトに掲載されている店舗は東京都立川市の1店舗です（2026年12月9日確認）。遠方の方向けにオンラインのパーソナルトレーニングも案内されています。",
   },
   {
-    title: "店舗が限られている",
-    desc: "特化型ジムのため店舗数が少なく、通える範囲に店舗がない場合があります。",
+    title: "最初の3か月は週1回のコースのみ掲載",
+    desc: "公式サイトに料金が掲載されているのは3か月・12回コース（週1回40分）です。週2回などで通いたい場合は、体験の際に相談する必要があります。",
   },
   {
-    title: "ハードなトレーニングが少ない場合がある",
-    desc: "姿勢改善を重視するため、強度の高いトレーニングを求める方には物足りない場合があります。",
+    title: "タオル・ウェアは持参が基本",
+    desc: "貸しウェアはありますが数が少ないため、着替えとタオルはなるべく持参するよう案内されています。",
   },
 ];
 
 const pricingPlans = [
-  { name: "月4回プラン", duration: "60分/回", price: "月額33,000円〜", note: "週1回ペース" },
-  { name: "月8回プラン", duration: "60分/回", price: "月額60,000円〜", note: "週2回ペース・おすすめ" },
-  { name: "集中コース（3ヶ月）", duration: "60分/回", price: "総額200,000円〜", note: "24回・体質改善" },
+  { name: "完全パーソナルトレーニング 3か月・12回コース", duration: "週1回40分・全12回", price: "150,000円（税込）", note: "食事サポート・無料LINE相談込み。4か月目以降は継続プランあり" },
+  { name: "入会金・事務手数料", duration: "-", price: "0円", note: "" },
+  { name: "体験トレーニング", duration: "初回カウンセリング＋トレーニング", price: "通常10,500円", note: "12月31日まで初回限定・先着5名は0円" },
 ];
 
 const reviewSummary = "ASmakeの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "ASmakeの入会金はいくらですか？", a: "入会金は30,000円程度です。キャンペーンで割引になることがあります。" },
-  { q: "姿勢改善だけでも通えますか？", a: "はい、ダイエット目的でなくても姿勢改善や体の不調改善を目的として通うことができます。" },
-  { q: "どのくらいで効果を実感できますか？", a: "効果の出方には個人差があります。目標と期間は無料カウンセリングでご相談ください。" },
-  { q: "運動経験がなくても大丈夫ですか？", a: "はい、姿勢改善から始めるため、運動が苦手な方も取り組みやすい内容です。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "オンライン指導はありますか？", a: "店舗によりオンライン対応している場合があります。詳細は各店舗にお問い合わせください。" },
+  { q: "ASmakeの入会金はいくらですか？", a: "公式の料金ページでは、入会金・事務手数料は0円と案内しています（2026年12月9日確認）。" },
+  { q: "1回のトレーニング時間はどのくらいですか？", a: "公式のよくある質問では、1回のトレーニングは約40分（着替えなどを含めて約60分）と回答しています。" },
+  { q: "食事の写真を毎回送る必要はありますか？", a: "公式のよくある質問では、基本的に食事の写真の管理はしていないと回答しています。入会者は食事の質問をメールやLINEで回数制限なく相談できます。" },
+  { q: "運動経験がなくても大丈夫ですか？", a: "公式のよくある質問では、運動経験が少ない方や初めてパーソナルトレーニングを受ける方も相談しており、体力や目的に合わせて無理のない範囲で進めると回答しています。" },
+  { q: "体験トレーニングはありますか？", a: "初回カウンセリングとトレーニングの体験は通常10,500円で、12月31日までは初回限定・先着5名で0円と案内されています（2026年12月9日確認）。" },
+  { q: "オンライン指導はありますか？", a: "公式サイトでは、オンラインでのパーソナルトレーニングも受け付けていると案内しています。" },
 ];
 
 const faqJsonLd = {
@@ -110,7 +112,7 @@ export default function AsmakeReview() {
           <img src="/brand-ss/asmake.jpg" alt="ASmakeの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">ASmake 公式サイトのスクリーンショット(2026年9月16日取得)。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月9日</p>
         <GymCta slug="asmake" name="ASmake" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -129,7 +131,7 @@ export default function AsmakeReview() {
           </ol>
         </nav>
         <ReviewSummary gymName="ASmake" />
-        <p className="text-gray-700 leading-relaxed mb-10">ASmake（アズメイク）は姿勢改善とボディメイクを同時に実現するパーソナルジムです。体の歪みや不調の根本原因にアプローチし、見た目だけでなく体の機能も改善する独自のプログラムが特徴です。本記事では、ASmakeの料金体系、メリット・デメリットを詳しく解説します。</p>
+        <p className="text-gray-700 leading-relaxed mb-10">ASmake（アズメイク）は、東京都立川市（JR立川駅から徒歩7分）にある完全予約制のパーソナルトレーニングジムです。公式サイトでは、これまでの運動や食事、立ち方・歩き方などを伺い、一人ひとりの目的や体の状態に合わせてトレーニングを調整すると案内しています。本記事では、公式サイトの料金・営業時間をもとに、ASmakeの料金体系とメリット・デメリットを解説します（公式2026年12月9日確認）。</p>
 
         <section className="mb-12"><h2 id="s2" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">ASmakeの基本情報</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>{basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}</tbody></table></div></section>
 
@@ -143,7 +145,7 @@ export default function AsmakeReview() {
           <div className="space-y-6">{demerits.map((d, i) => (<div key={i}><h4 className="font-bold text-gray-800 mb-2 flex items-start gap-2"><span className="text-red-500 shrink-0">[-]</span>{d.title}</h4><p className="text-sm text-gray-700 leading-relaxed pl-6">{d.desc}</p></div>))}</div>
         </section>
 
-        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">ASmakeの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p></section>
+        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">ASmakeの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 出典: <a href="https://asmake.jp/menu/" target="_blank" rel="nofollow noopener noreferrer" className="underline">ASmake 公式サイトの料金ページ</a>・よくある質問（公式2026年12月9日確認）。最新情報は公式サイトでご確認ください。</p></section>
 
         <section className="mb-12"><h2 id="s6" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">ASmakeの口コミについて</h2><div className="bg-gray-50 rounded-lg p-5"><p className="text-sm text-gray-700 leading-relaxed">{reviewSummary}</p></div></section>
 

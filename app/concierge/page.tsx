@@ -284,22 +284,23 @@ const stores: Store[] = [
     ['東京', '新宿', '/review/dr-training/shinjuku/'],
   ]),
   /* ── ASPI (no affiliate, budget) ─────────────────────── */
+  // 2026-12-09: 公式（aspirest.com/course・店舗ページ）で是正。月額6,600円〜→コース全7回109,000円〜、月額制の選択肢を外す、
+  // 営業時間を平日/土日に分けて記載、梅田は公式の店舗一覧で「調整中」のため外す。
   ...mkStores('ASPI', {
-    price: '月額6,600円〜',
+    price: 'コース 全7回109,000円〜（税込）',
     priceCategory: 'budget',
-    hours: '10:00〜22:00',
+    hours: '月〜金 10:00〜22:00／土日 9:00〜22:00',
     lateNight: false,
-    features: ['米国資格保有トレーナー', '科学的トレーニング', '手ぶらで通える', '完全予約制'],
+    features: ['米国資格保有トレーナー', 'オンライン食事指導', '手ぶらで通える', 'オンライン予約'],
     purpose: ['ダイエット・減量', '健康維持・運動不足解消', '姿勢改善・腰痛改善'],
     intensity: ['しっかり追い込みたい', '体験から始めたい'],
-    options: ['食事指導あり', '手ぶらで通える', '駅近(徒歩5分以内)', '月額制(解約しやすい)'],
+    options: ['食事指導あり', '手ぶらで通える', '駅近(徒歩5分以内)'],
   }, [
     ['東京', '新宿', '/review/aspi/shinjuku/'],
     ['東京', '渋谷', '/review/aspi/shibuya/'],
     ['東京', '恵比寿', '/review/aspi/ebisu/'],
     ['東京', '池袋', '/review/aspi/ikebukuro/'],
     ['神奈川', '横浜', '/review/aspi/yokohama/'],
-    ['大阪', '梅田', '/review/aspi/umeda/'],
   ]),
   /* ── b-concept (no affiliate, mid, women-only) ───────── */
   ...mkStores('b-concept', {

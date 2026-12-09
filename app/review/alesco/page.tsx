@@ -8,77 +8,80 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "Alescoの口コミ・評判｜料金・メリット・デメリットの解説",
   description:
-    "Alesco（アレスコ）パーソナルジムの口コミ・評判をご紹介します。パーソナルトレーニングの料金体系、メリット・デメリット、よくある質問を解説しています。",
+    "Alesco（アレスコ）の料金・店舗を公式サイトの記載をもとにまとめています。ボディメイク集中コース2ヶ月16回は税込176,000円〜（店舗により異なる）で入会金は0円、店舗は名古屋・一宮・四日市の5店舗です（2026年12月9日確認）。",
 };
 
 const basicInfo = [
-  { label: "ジム名", value: "Alesco（アレスコ）" },
-  { label: "タイプ", value: "パーソナルトレーニングジム" },
-  { label: "料金帯", value: "コース総額176,000円〜" },
-  { label: "エリア", value: "名古屋（名駅前・栄・金山・緑区）・一宮・四日市" },
-  { label: "特徴", value: "完全個室 / マンツーマン / リバウンド保証 / 食事指導付き" },
+  { label: "ジム名", value: "Alesco（アレスコ・運営: 株式会社Alesco）" },
+  { label: "タイプ", value: "完全個室のパーソナルトレーニングジム（ボディメイク集中コース 1回50分）" },
+  { label: "料金帯", value: "ボディメイク集中コース 2ヶ月16回 税込176,000円〜（店舗により異なる）" },
+  { label: "入会金", value: "0円（公式サイト）" },
+  { label: "店舗", value: "名古屋駅前店・金山店・緑区徳重店・一宮店・四日市店の5店舗（公式サイトの店舗ページ・2026年12月9日確認）" },
+  { label: "営業時間", value: "名古屋駅前店・金山店 7:00〜24:00／緑区徳重店 9:00〜22:30／一宮店 7:00〜22:00／四日市店 10:00〜22:00（公式の各店舗ページ）" },
+  { label: "特徴", value: "完全個室 / トレーナー選択制 / 店舗間の相互利用 / ウェア・タオル・ドリンク込み / 遺伝子検査 / コース終了後の無料食事サポート" },
 ];
 
 const strengths = [
   {
-    title: "リバウンド保証による安心感",
-    desc: "コース終了後にリバウンドした場合、無料でアフターサポートが受けられるリバウンド保証を用意しています。ダイエット後の不安を解消する手厚いサポート体制です。",
+    title: "炭水化物を食べながらの食事指導",
+    desc: "公式サイトでは、1日2食や糖質制限などの厳しい食事指導は行わず、炭水化物を食べながら体型を変える食事プログラムを提案すると案内しています。コンビニや外食の活用方法もサポートすると回答しています。",
   },
   {
-    title: "完全個室でのプライベート空間",
-    desc: "トレーニングルームは完全個室です。周囲の目を気にせず、自分のペースでトレーニングに集中できます。",
+    title: "遺伝子検査を使った体質分析",
+    desc: "ボディメイク集中コースとカスタマイズ24回コースには、遺伝子検査・チャット食事相談・リバウンドサポートが含まれると公式の料金ページに記載されています。",
   },
   {
-    title: "医学的根拠に基づいた食事指導",
-    desc: "単なるカロリー制限ではなく、医学的根拠に基づいた食事指導を提供しています。健康的に痩せることを重視したアプローチです。",
+    title: "トレーナー選択制と店舗間の相互利用",
+    desc: "相性の合うトレーナーを選べ、担当の変更も可能です。契約店舗以外の対象店舗も利用できると案内されています。",
   },
 ];
 
 const merits = [
   {
-    title: "リバウンド保証で安心",
-    desc: "コース終了後のリバウンドが心配な方にとって、保証があることは大きな安心材料です。長期的な体型維持のサポートを受けられます。",
+    title: "コース終了後も食事サポートが続く",
+    desc: "公式サイトでは、コース終了後も追加料金なしで食事アドバイスを受けられると案内しています。運動を続けたい方向けに、会員専用の月額定額制プランも用意されています。",
   },
   {
-    title: "完全個室で集中できる",
-    desc: "他の利用者と顔を合わせることがなく、初心者でも恥ずかしさを感じずにトレーニングに取り組めます。",
+    title: "手ぶらで通える",
+    desc: "トレーニングウェア・タオル・ドリンクはすべてコース料金に含まれると、公式サイトで案内されています。",
   },
   {
-    title: "名古屋エリアで通いやすい",
-    desc: "名古屋エリアに特化した展開で、地元の方にとって通いやすい立地に店舗があります。",
+    title: "予約の変更・キャンセル回数に制限がない",
+    desc: "完全予約制で、先々の予約が可能、予約の変更・キャンセルの回数に制限を設けていないと公式サイトに記載されています。",
   },
 ];
 
 const demerits = [
   {
-    title: "展開エリアが名古屋中心",
-    desc: "名古屋を中心とした展開のため、他の地域からは通えません。全国展開を希望する方には不向きです。",
+    title: "店舗は愛知県・三重県の5店舗",
+    desc: "公式サイトの店舗ページは、名古屋市内3店舗・一宮市・四日市市の5店舗です（2026年12月9日確認）。一宮店のページには「女性専門パーソナルジム」と記載されています。",
   },
   {
-    title: "コース料金はまとまった金額が必要",
-    desc: "コース制のため、初期にまとまった費用が必要です。分割払いの可否は事前にご確認ください。",
+    title: "新規入会の受付枠に上限がある",
+    desc: "公式の料金ページでは、新規入会を各店舗3名までとしています（12月の受付枠・2026年12月9日確認）。",
   },
   {
-    title: "口コミ情報が少ない",
-    desc: "地域密着型のため、ネット上の口コミ情報が大手と比べて少なく、判断材料が限られることがあります。",
+    title: "店舗によって料金が異なる",
+    desc: "2ヶ月16回は名古屋駅前店・金山店・四日市店で税込193,600円、緑区徳重店・一宮店で税込176,000円です。公式サイトの金額は税抜で表示されているため、比較の際はご注意ください。",
   },
 ];
 
 const pricingPlans = [
-  { name: "2ヶ月コース", duration: "60分/回", price: "総額198,000円〜", note: "16回・食事指導込み" },
-  { name: "3ヶ月コース", duration: "60分/回", price: "総額270,000円〜", note: "24回・じっくりプラン" },
-  { name: "メンテナンスプラン", duration: "60分/回", price: "月額20,000円〜", note: "月2回・卒業後用" },
+  { name: "ボディメイク集中コース 2ヶ月", duration: "50分/回・全16回", price: "税込193,600円（税抜176,000円）", note: "名古屋駅前・金山・四日市。緑区徳重・一宮は税込176,000円" },
+  { name: "ボディメイク集中コース 3ヶ月", duration: "50分/回・全24回", price: "税込290,400円（税抜264,000円）", note: "名古屋駅前・金山・四日市。緑区徳重・一宮は税込264,000円" },
+  { name: "ボディメイク集中コース 4ヶ月", duration: "50分/回・全32回", price: "税込387,200円（税抜352,000円）", note: "名古屋駅前・金山・四日市。緑区徳重・一宮は税込352,000円" },
+  { name: "カスタマイズ24回コース", duration: "75分/回・全24回（3〜6ヶ月）", price: "税込475,200円（税抜432,000円）", note: "名古屋駅前・金山・四日市の店舗ページに掲載" },
 ];
 
 const reviewSummary = "Alescoの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "Alescoの入会金はいくらですか？", a: "入会金は30,000円〜50,000円程度です。キャンペーンで割引になることがあります。" },
-  { q: "リバウンド保証の条件を教えてください。", a: "コースを修了した方が対象です。詳細な条件はカウンセリング時にご確認ください。" },
-  { q: "名古屋以外に店舗はありますか？", a: "現在は名古屋エリアを中心に展開しています。最新の店舗情報は公式サイトでご確認ください。" },
-  { q: "運動初心者でも大丈夫ですか？", a: "はい、マンツーマン指導のため、初心者の方も安心してトレーニングを始められます。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "分割払いは可能ですか？", a: "クレジットカードの分割払いに対応している場合があります。詳細はカウンセリング時にご確認ください。" },
+  { q: "Alescoの入会金はいくらですか？", a: "公式の料金ページでは、どちらのコースも入会金は0円と案内しています（2026年12月9日確認）。" },
+  { q: "リバウンド対策のサポートはありますか？", a: "公式サイトでは「リバウンドサポート」として、コース終了後も追加料金なしで食事アドバイスを受けられることと、会員専用の月額定額制プランを案内しています。返金などの保証制度としての記載はありません。" },
+  { q: "名古屋以外に店舗はありますか？", a: "公式サイトの店舗ページは、名古屋駅前店・金山店・緑区徳重店（名古屋市）、一宮店（愛知県一宮市）、四日市店（三重県四日市市）の5店舗です（2026年12月9日確認）。" },
+  { q: "運動初心者でも大丈夫ですか？", a: "公式サイトでは、完全個室で周囲を気にせず取り組めるため、運動に苦手意識のある方も通いやすいと案内しています。" },
+  { q: "無料体験はありますか？", a: "初めての方に限り無料カウンセリング（最大60分）があり、希望者には体験トレーニングを行うと案内されています。" },
+  { q: "分割払いは可能ですか？", a: "公式の料金ページでは、一括払いと分割払いを用意しており、詳細は無料カウンセリングで案内すると回答しています。" },
 ];
 
 const faqJsonLd = {
@@ -110,7 +113,7 @@ export default function AlescoReview() {
           <img src="/brand-ss/alesco.jpg" alt="Alescoの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">Alesco 公式サイトのスクリーンショット(2026年9月16日取得)。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月9日</p>
         <GymCta slug="alesco" name="Alesco" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -129,7 +132,7 @@ export default function AlescoReview() {
           </ol>
         </nav>
         <ReviewSummary gymName="Alesco" />
-        <p className="text-gray-700 leading-relaxed mb-10">Alesco（アレスコ）は名古屋を中心に展開するパーソナルトレーニングジムです。リバウンド保証付きのコースと<span className="font-bold bg-yellow-100 px-0.5">完全個室</span>での<span className="font-bold bg-yellow-100 px-0.5">マンツーマン指導</span>が特徴です。医学的根拠に基づいた<span className="font-bold bg-yellow-100 px-0.5">食事指導</span>で健康的なダイエットを目指します。本記事では、Alescoの料金体系、メリット・デメリットを詳しく解説します。</p>
+        <p className="text-gray-700 leading-relaxed mb-10">Alesco（アレスコ）は、名古屋市・一宮市・四日市市に5店舗（公式サイトの店舗ページ）を展開するパーソナルトレーニングジムです。<span className="font-bold bg-yellow-100 px-0.5">完全個室</span>での<span className="font-bold bg-yellow-100 px-0.5">マンツーマン指導</span>と、炭水化物を食べながら進める<span className="font-bold bg-yellow-100 px-0.5">食事指導</span>を公式サイトで案内しています。本記事では、公式サイトの料金・店舗情報をもとに、Alescoの料金体系とメリット・デメリットを解説します（公式2026年12月9日確認）。</p>
 
         <section className="mb-12"><h2 id="s2" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Alescoの基本情報</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>{basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}</tbody></table></div></section>
 
@@ -143,7 +146,7 @@ export default function AlescoReview() {
           <div className="space-y-6">{demerits.map((d, i) => (<div key={i}><h4 className="font-bold text-gray-800 mb-2 flex items-start gap-2"><span className="text-red-500 shrink-0">[-]</span>{d.title}</h4><p className="text-sm text-gray-700 leading-relaxed pl-6">{d.desc}</p></div>))}</div>
         </section>
 
-        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Alescoの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p></section>
+        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Alescoの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 出典: <a href="https://alesco.fit/plice/" target="_blank" rel="nofollow noopener noreferrer" className="underline">Alesco 公式サイトの料金ページ</a>・各店舗ページ（公式2026年12月9日確認）。公式サイトは税抜表示のため、税込額を併記しています。最新情報は公式サイトでご確認ください。</p></section>
 
         <section className="mb-12"><h2 id="s6" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Alescoの口コミについて</h2><div className="bg-gray-50 rounded-lg p-5"><p className="text-sm text-gray-700 leading-relaxed">{reviewSummary}</p></div></section>
 
