@@ -35,7 +35,7 @@ export const BRAND_FACTS: Record<string, BrandFacts> = {
       { label: "体験", value: "体験トレーニング 通常11,000円 → 初回無料（カウンセリング・体組成診断を含む）", src: "https://beyond-gym.com/price/" },
       { label: "マンスリー", value: "月額のマンスリーは、回数券またはライフプランニングコースの終了後の継続コース（2026年10月26日確認）", src: "https://beyond-gym.com/price/" },
       { label: "会員規約", value: "本文は公式サイトに掲載なし。2026年10月23日のお知らせで第18条「中途解約」第3項（4）の追加を告知", src: "https://beyond-gym.com/2026/10/23/20261023/" },
-      { label: "店舗数", value: "公式トップの店舗一覧に182店舗・39都道府県（2026年10月26日確認）。表記はトップ本文が「全国150店舗以上」、料金ページの比較表が「全国約180店舗」", src: "https://beyond-gym.com/" },
+      { label: "店舗数", value: "公式サイトの表記は「全国180店舗以上」（2026年12月10日確認）。店舗一覧は39都道府県", src: "https://beyond-gym.com/" },
       { label: "分割払い", value: "最大26回のカード分割（月々の目安は同じページ内に4,300円〜・4,700円〜の2通りの表記）", src: "https://beyond-gym.com/help/" },
     ],
     qa: [

@@ -11,7 +11,7 @@ import BrandStoreLinks from "@/components/BrandStoreLinks";
 export const metadata: Metadata = {
   title: "BEYOND（ビヨンド）の口コミ・評判｜悪い口コミ・料金・勧誘を公式情報で検証",
   description:
-    "BEYOND（ビヨンド）の口コミ・評判を、検索上位の記事が挙げる論点ごとに公式情報と照合しました。公式店舗一覧の182店舗・39都道府県の分布、回数券10回102,300円〜の料金と1回あたりの単価、勧誘・返金・解約に関する公式の記載をまとめています。",
+    "BEYOND（ビヨンド）の口コミ・評判を、検索上位の記事が挙げる論点ごとに公式情報と照合しました。全国180店舗以上・39都道府県の店舗分布、回数券10回102,300円〜の料金と1回あたりの単価、勧誘・返金・解約に関する公式の記載をまとめています。",
 };
 
 /*
@@ -41,7 +41,7 @@ function Src({ href, children }: { href: string; children: React.ReactNode }) {
 
 const summary = [
   { label: "どんなジムか", value: "株式会社ワールドフィット（東京都渋谷区・2017年設立）が運営するマンツーマンのパーソナルジムです。無理な糖質制限をせず、3食とる食事指導を公式に掲げています。" },
-  { label: "店舗", value: "公式トップの店舗一覧に182店舗・39都道府県が掲載されています。東京都53・神奈川県20・埼玉県16・千葉県12で、1都3県が全体の約55%です。" },
+  { label: "店舗", value: "公式サイトの表記は「全国180店舗以上」で、39都道府県に店舗があります。2026年10月26日時点の店舗一覧では東京都53・神奈川県20・埼玉県16・千葉県12で、1都3県が全体の約55%です。" },
   { label: "料金", value: "入会金は全コース無料です。初めての方は回数券（10回102,300円〜）か、食事管理付きのライフプランニングコース（2ヶ月16回290,400円）から選びます。月額のマンスリー（月2回17,600円〜）はコース終了後の継続プランです。" },
   { label: "体験", value: "通常11,000円の体験トレーニング（50分）が初回無料です。カウンセリングのみの利用もできます。" },
   { label: "口コミ", value: "当サイトが収録したGoogleマップの55店舗は平均評点4.93です。検索上位の記事では「料金が高い」「勧誘」「返金保証がない」が論点に挙がっており、公式の記載との照合結果を下にまとめています。" },
@@ -50,7 +50,7 @@ const summary = [
 /* ---------- 基本情報 ---------- */
 const basicInfo = [
   { label: "運営会社", value: "株式会社ワールドフィット（東京都渋谷区富ヶ谷・2017年4月20日設立・資本金2,000万円）" },
-  { label: "店舗数", value: "公式トップの店舗一覧に182店舗・39都道府県（2026年10月26日確認）。本文の表記は「全国150店舗以上」、料金ページの比較表は「全国約180店舗」" },
+  { label: "店舗数", value: "公式サイトの表記は「全国180店舗以上」（2026年12月10日確認）。店舗一覧は39都道府県" },
   { label: "営業時間", value: "店舗により異なる（土日祝も営業）" },
   { label: "1回の時間", value: "約50分（回数券・ライフプランニング・体験トレーニングとも）" },
   { label: "設備・レンタル", value: "全店にシャワー・更衣室。ウェア・タオルは無料レンタル。靴の貸し出しはなく、屋内用シューズの持参が必要" },
@@ -61,7 +61,7 @@ const basicInfo = [
 const merits = [
   {
     title: "入会金が全コース無料で、店舗数が多い",
-    desc: "公式料金ページには「全コースにて入会金無料」と記載されています。公式トップの店舗一覧には182店舗が掲載され、北海道から沖縄まで39都道府県に店舗があります。転勤や引っ越しがあっても通える店舗を見つけやすい規模です。",
+    desc: "公式料金ページには「全コースにて入会金無料」と記載されています。公式サイトでは「全国180店舗以上」と案内されており、北海道から沖縄まで39都道府県に店舗があります。転勤や引っ越しがあっても通える店舗を見つけやすい規模です。",
   },
   {
     title: "無理な糖質制限をしない食事方針",
@@ -167,7 +167,7 @@ const faqJsonLd = {
   })),
 };
 
-/* ---------- 店舗一覧（公式トップの店舗一覧・2026-10-26確認・182店舗。リンクは当サイトの店舗ページがある店舗のみ） ---------- */
+/* ---------- 店舗一覧（公式トップの店舗一覧・2026-10-26確認・公式表記は全国180店舗以上（12/10確認）。リンクは当サイトの店舗ページがある店舗のみ） ---------- */
 type StoreItem = { name: string; href?: string };
 const storesByRegion: { region: string; stores: StoreItem[] }[] = [
   { region: "東京都", stores: [{ name: "秋葉原店", href: "/review/beyond/akihabara/" }, { name: "四ツ谷麹町店" }, { name: "銀座店", href: "/review/beyond/ginza/" }, { name: "人形町店" }, { name: "麻布十番店" }, { name: "六本木店", href: "/review/beyond/roppongi/" }, { name: "田町・三田店" }, { name: "大門・浜松町店" }, { name: "新宿店", href: "/review/beyond/shinjuku/" }, { name: "四谷三丁目新宿御苑店" }, { name: "飯田橋神楽坂店" }, { name: "高田馬場店" }, { name: "春日後楽園店" }, { name: "錦糸町店", href: "/review/beyond/kinshicho/" }, { name: "錦糸町ANNEX店" }, { name: "木場店" }, { name: "五反田店" }, { name: "大井町店", href: "/review/beyond/oimachi/" }, { name: "大井町ANNEX店" }, { name: "大森海岸店" }, { name: "西小山店" }, { name: "自由が丘店", href: "/review/beyond/jiyugaoka/" }, { name: "学芸大学店" }, { name: "蒲田店", href: "/review/beyond/kamata/" }, { name: "二子玉川店", href: "/review/beyond/futakotamagawa/" }, { name: "下北沢店", href: "/review/beyond/shimokitazawa/" }, { name: "経堂店" }, { name: "千歳烏山店" }, { name: "渋谷表参道店", href: "/review/beyond/shibuya-omotesando/" }, { name: "恵比寿店", href: "/review/beyond/ebisu/" }, { name: "中野店" }, { name: "阿佐ヶ谷店" }, { name: "池袋店", href: "/review/beyond/ikebukuro/" }, { name: "池袋ANNEX店" }, { name: "巣鴨店" }, { name: "赤羽店", href: "/review/beyond/akabane/" }, { name: "板橋店" }, { name: "大泉学園店" }, { name: "練馬江古田店" }, { name: "新小岩店" }, { name: "北千住店", href: "/review/beyond/kitasenju/" }, { name: "葛西店" }, { name: "八王子店", href: "/review/beyond/hachioji/" }, { name: "立川店", href: "/review/beyond/tachikawa/" }, { name: "立川ANNEX店" }, { name: "吉祥寺店", href: "/review/beyond/kichijoji/" }, { name: "吉祥寺ANNEX店" }, { name: "調布店", href: "/review/beyond/chofu/" }, { name: "町田店", href: "/review/beyond/machida/" }, { name: "国分寺店" }, { name: "聖蹟桜ヶ丘店" }, { name: "多摩センター店" }, { name: "中野ANNEX店" }] },
@@ -177,7 +177,7 @@ const storesByRegion: { region: string; stores: StoreItem[] }[] = [
   { region: "大阪府", stores: [{ name: "心斎橋店", href: "/review/beyond/shinsaibashi/" }, { name: "梅田店", href: "/review/beyond/umeda/" }, { name: "梅田ANNEX店" }, { name: "天王寺店", href: "/review/beyond/tennoji/" }, { name: "谷町四丁目店" }, { name: "堺東店" }, { name: "江坂店" }, { name: "高槻店" }, { name: "枚方店" }] },
   { region: "愛知県", stores: [{ name: "名古屋駅前店" }, { name: "名古屋栄店" }, { name: "金山店", href: "/review/beyond/kanayama/" }, { name: "豊橋店" }, { name: "岡崎店" }, { name: "春日井店" }, { name: "刈谷店" }, { name: "豊田店" }] },
   { region: "静岡県", stores: [{ name: "静岡店" }, { name: "清水店" }, { name: "浜松店" }, { name: "富士店" }, { name: "沼津店" }, { name: "掛川店" }, { name: "藤枝店" }] },
-  { region: "北海道道", stores: [{ name: "札幌駅前店" }, { name: "札幌ANNEX店" }, { name: "札幌大通店" }, { name: "札幌円山店" }, { name: "豊平店" }, { name: "函館店" }] },
+  { region: "北海道道", stores: [{ name: "札幌駅前店" }, { name: "札幌西11丁目店" }, { name: "札幌大通店" }, { name: "札幌円山店" }, { name: "豊平店" }, { name: "函館店" }] },
   { region: "兵庫県", stores: [{ name: "神戸元町店" }, { name: "姫路店" }, { name: "西明石店" }, { name: "加古川店" }, { name: "西宮店" }] },
   { region: "福岡県", stores: [{ name: "小倉店" }, { name: "博多店", href: "/review/beyond/hakata/" }, { name: "香椎駅前店" }, { name: "福岡天神店", href: "/review/beyond/fukuoka/" }, { name: "久留米店" }] },
   { region: "茨城県", stores: [{ name: "水戸店" }, { name: "つくば研究学園前店" }, { name: "神栖店" }, { name: "守谷店" }] },
@@ -297,7 +297,7 @@ export default function BeyondReview() {
             <li><a href="#s8" className="text-teal-600 hover:underline">他のジムと比較</a></li>
             <li><a href="#s9" className="text-teal-600 hover:underline">BEYONDの口コミの傾向（実際の口コミを編集部が読んで要約・2026年9月6日取得）</a></li>
             <li><a href="#s10" className="text-teal-600 hover:underline">BEYONDのよくある質問</a></li>
-            <li><a href="#s11" className="text-teal-600 hover:underline">BEYONDの店舗一覧（公式掲載の182店舗）</a></li>
+            <li><a href="#s11" className="text-teal-600 hover:underline">BEYONDの店舗一覧（全国180店舗以上）</a></li>
             <li><a href="#s12" className="text-teal-600 hover:underline">BEYONDが気になった方へ</a></li>
             <li><a href="#s13" className="text-teal-600 hover:underline">他のパーソナルジムも見る</a></li>
           </ol>
@@ -318,7 +318,7 @@ export default function BeyondReview() {
         </div>
 
         <p className="text-gray-700 leading-relaxed mb-10">
-          BEYONDは、株式会社ワールドフィットが運営するマンツーマンのパーソナルジムです。公式トップの店舗一覧には{CHECKED}時点で182店舗が掲載されています。当ページでは、公式サイトの料金・よくある質問の記載と、検索上位の口コミ記事が挙げる論点を照合し、契約前に確認しておきたい点をまとめています。
+          BEYONDは、株式会社ワールドフィットが運営するマンツーマンのパーソナルジムです。公式サイトでは全国180店舗以上と案内されています（2026年12月10日確認）。当ページでは、公式サイトの料金・よくある質問の記載と、検索上位の口コミ記事が挙げる論点を照合し、契約前に確認しておきたい点をまとめています。
         </p>
 
         {/* ---------- 目次 ---------- */}
@@ -492,7 +492,7 @@ export default function BeyondReview() {
         <div className="mb-12">
           <div className="mb-4">
             <h3 className="font-bold text-sm text-gray-800 mb-2">北海道</h3>
-            <div><a key="0" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌大通店</a> <a key="1" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌ANNEX店</a> <a key="2" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌円山店</a> <a key="3" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌駅前店</a> <a key="4" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND豊平店</a></div>
+            <div><a key="0" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌大通店</a> <a key="1" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌西11丁目店</a> <a key="2" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌円山店</a> <a key="3" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND札幌駅前店</a> <a key="4" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND豊平店</a></div>
           </div>
           <div className="mb-4">
             <h3 className="font-bold text-sm text-gray-800 mb-2">岩手県</h3>
@@ -532,7 +532,7 @@ export default function BeyondReview() {
           </div>
           <div className="mb-4">
             <h3 className="font-bold text-sm text-gray-800 mb-2">東京都</h3>
-            <div><a key="0" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 渋谷宮益坂店</a> <a key="1" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 新宿店</a> <a key="2" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 池袋店</a> <a key="3" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 池袋ANNEX店</a></div>
+            <div><a key="0" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 渋谷表参道店</a> <a key="1" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 新宿店</a> <a key="2" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 池袋店</a> <a key="3" href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="sponsored nofollow noopener" className="inline-block rounded-full border border-orange-200 px-3 py-1 text-sm text-orange-600 hover:bg-orange-50 mr-2 mb-2">BEYOND 池袋ANNEX店</a></div>
           </div>
           <div className="mb-4">
             <h3 className="font-bold text-sm text-gray-800 mb-2">神奈川県</h3>
@@ -716,11 +716,11 @@ export default function BeyondReview() {
           </div>
         </section>
 
-        {/* ---------- 店舗一覧（公式トップの店舗一覧・2026-10-26確認・182店舗。リンクは当サイトの店舗ページがある店舗のみ） ---------- */}
+        {/* ---------- 店舗一覧（公式トップの店舗一覧・2026-10-26確認・公式表記は全国180店舗以上（12/10確認）。リンクは当サイトの店舗ページがある店舗のみ） ---------- */}
         <section id="stores" className="mb-12">
-          <h2 id="s11" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">BEYONDの店舗一覧（公式掲載の182店舗）</h2>
+          <h2 id="s11" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">BEYONDの店舗一覧（全国180店舗以上）</h2>
           <p className="text-sm text-gray-700 mb-4 leading-relaxed">
-            公式トップの店舗一覧には、{CHECKED}時点で182店舗・39都道府県が掲載されています。当サイトで都道府県別に数えると、東京都53・神奈川県20・埼玉県16・千葉県12の1都3県で101店舗（約55%）、次いで大阪府9・愛知県8・静岡県7・北海道6です。20県は1店舗のみです。公式サイト内の表記は「全国150店舗以上」（トップ本文）と「全国約180店舗」（料金ページの比較表）の2通りがあります。
+            公式サイトの表記は「全国180店舗以上」です（2026年12月10日確認）。{CHECKED}時点の店舗一覧を当サイトで都道府県別に数えると、東京都53・神奈川県20・埼玉県16・千葉県12の1都3県で101店舗（約55%）、次いで大阪府9・愛知県8・静岡県7・北海道6です。20県は1店舗のみです。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden">

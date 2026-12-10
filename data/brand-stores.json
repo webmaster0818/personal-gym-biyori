@@ -1,10 +1,4 @@
 {
- "1to1": [
-  {
-   "href": "/review/1to1/shinjuku/",
-   "name": "新宿店"
-  }
- ],
  "247workout": [
   {
    "href": "/review/247workout/chiba/",
@@ -725,10 +719,6 @@
  ],
  "exe": [
   {
-   "href": "/review/exe/fujisawa/",
-   "name": "藤沢店"
-  },
-  {
    "href": "/review/exe/komazawa/",
    "name": "駒沢大学店"
   }
@@ -1389,14 +1379,6 @@
   {
    "href": "/review/rat/kobe-sannomiya/",
    "name": "神戸三宮元町店"
-  },
-  {
-   "href": "/review/rat/meguro/",
-   "name": "目黒店"
-  },
-  {
-   "href": "/review/rat/nakameguro/",
-   "name": "中目黒店"
   },
   {
    "href": "/review/rat/nishi-funabashi/",

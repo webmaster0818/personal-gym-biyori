@@ -39,6 +39,7 @@ const faqJsonLd = {
 const relatedStores = [
   { name: "24/7ワークアウト 渋谷店", href: "/review/247workout/shibuya/" },
   { name: "24/7ワークアウト 二子玉川店", href: "/review/247workout/futakotamagawa/" },
+  { name: "EXE 駒沢大学店", href: "/review/exe/komazawa/" },
 ];
 
 export default function StorePage() {

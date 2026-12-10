@@ -84,7 +84,7 @@ export default function SapporoAreaPage() {
 
         <AreaTopSummary slug="sapporo" areaName="札幌" />
         <p className="-mt-8 mb-10 text-xs text-gray-600 leading-relaxed">
-          ※ BEYOND の札幌の店舗ページは、「アクセス情報」欄とページ下部のよくある質問で最寄駅の表記が異なる店舗があります（札幌大通店：アクセス情報は「東西線 大通駅から徒歩3分」、よくある質問は「東豊線 大通駅から徒歩約1分」。豊平店：アクセス情報は「東豊線 豊平公園駅から徒歩4分」、よくある質問は「東西線 西28丁目駅から徒歩3分」。札幌ANNEX店：アクセス情報は「西11丁目駅出口から徒歩5分」、よくある質問は「西11丁目駅3番出口から徒歩約3分」）。当サイトでは各店舗のアクセス情報欄の表記を掲載しています。なお、豊平店の所在地は札幌市豊平区美園7条で、よくある質問にある西28丁目駅（中央区）とは別の地域です（2026年11月12日確認・出典：<a href="https://beyond-gym.com/gym/gym-sapporo-oodouri/" target="_blank" rel="noopener" className="underline">札幌大通店</a>／<a href="https://beyond-gym.com/gym/gym-toyohira/" target="_blank" rel="noopener" className="underline">豊平店</a>／<a href="https://beyond-gym.com/gym/gym-sapporoannex/" target="_blank" rel="noopener" className="underline">札幌ANNEX店</a>）。
+          ※ BEYOND の札幌の店舗ページは、「アクセス情報」欄とページ下部のよくある質問で最寄駅の表記が異なる店舗があります（札幌大通店：アクセス情報は「東西線 大通駅から徒歩3分」、よくある質問は「東豊線 大通駅から徒歩約1分」。豊平店：アクセス情報は「東豊線 豊平公園駅から徒歩4分」、よくある質問は「東西線 西28丁目駅から徒歩3分」。札幌西11丁目店（旧 札幌ANNEX店）：アクセス情報は「西11丁目駅出口から徒歩5分」、よくある質問は「西11丁目駅3番出口から徒歩約3分」）。当サイトでは各店舗のアクセス情報欄の表記を掲載しています。なお、豊平店の所在地は札幌市豊平区美園7条で、よくある質問にある西28丁目駅（中央区）とは別の地域です（2026年11月12日確認・出典：<a href="https://beyond-gym.com/gym/gym-sapporo-oodouri/" target="_blank" rel="noopener" className="underline">札幌大通店</a>／<a href="https://beyond-gym.com/gym/gym-toyohira/" target="_blank" rel="noopener" className="underline">豊平店</a>／<a href="https://beyond-gym.com/gym/gym-sapporo-nishi-11chome/" target="_blank" rel="noopener" className="underline">札幌西11丁目店</a>）。
         </p>
 
         <AreaPerSessionTable areaName={areaName} rows={perSession} checkedOn="2026年11月12日" footnote="1回のトレーニング時間は、24/7ワークアウト・ASPIが50分と公式サイトに記載されています。" />

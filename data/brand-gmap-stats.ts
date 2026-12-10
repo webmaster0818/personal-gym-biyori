@@ -21,8 +21,8 @@ export const GMAP_STATS: Record<string, GmapBrandStat> = {
   "beyond": {
     stores: 55, rated: 55, avg: 4.93, wavg: 4.93, reviews: 8922,
     min: 4.8, max: 5, ge45: 55, lt40: 0,
-    top: [{ name: "BEYOND 渋谷宮益坂店", rating: 5, reviews: 293, maps: "https://maps.google.com/?cid=8568892783634316118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }, { name: "BEYOND広島店", rating: 5, reviews: 272, maps: "https://maps.google.com/?cid=15480333922272850010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }, { name: "BEYOND 池袋店", rating: 5, reviews: 241, maps: "https://maps.google.com/?cid=6726699655741174866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }],
-    bottom: [{ name: "パーソナルジム BEYOND 甲府国母店", rating: 4.8, reviews: 161, maps: "https://maps.google.com/?cid=9921670773216178459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }, { name: "BEYOND札幌ANNEX店", rating: 4.8, reviews: 131, maps: "https://maps.google.com/?cid=4811060708473683130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }],
+    top: [{ name: "BEYOND 渋谷表参道店", rating: 5, reviews: 293, maps: "https://maps.google.com/?cid=8568892783634316118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }, { name: "BEYOND広島店", rating: 5, reviews: 272, maps: "https://maps.google.com/?cid=15480333922272850010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }, { name: "BEYOND 池袋店", rating: 5, reviews: 241, maps: "https://maps.google.com/?cid=6726699655741174866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }],
+    bottom: [{ name: "パーソナルジム BEYOND 甲府国母店", rating: 4.8, reviews: 161, maps: "https://maps.google.com/?cid=9921670773216178459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }, { name: "BEYOND札幌西11丁目店", rating: 4.8, reviews: 131, maps: "https://maps.google.com/?cid=4811060708473683130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }],
   },
   "chicken-gym": {
     stores: 1, rated: 1, avg: 4.6, wavg: 4.6, reviews: 191,

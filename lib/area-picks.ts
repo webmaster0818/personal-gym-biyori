@@ -343,7 +343,7 @@ export const AREA_PICKS: Record<string, Pick[]> = {
     { brand: "rizap", stores: ["札幌店"] },
     { brand: "w247", stores: ["札幌店"] },
     // 2026-11-11 追加: BEYOND 公式の店舗一覧（北海道）のうち札幌市内の5店舗（函館店は除外）。札幌の各店舗ページには月額プランも掲載
-    { brand: "beyond", stores: ["札幌駅前店", "札幌ANNEX店", "札幌大通店", "札幌円山店", "豊平店"], storeCheckedOn: D1111, priceUrl: "https://beyond-gym.com/gym/gym-sapporoekimae/", priceNote: "札幌の各店舗ページには、回数券（STANDARD 10：10回102,300円・税込）のほか、月4回の月額プラン（マンスリー4：35,200円・税込）も掲載されています。" },
+    { brand: "beyond", stores: ["札幌駅前店", "札幌西11丁目店", "札幌大通店", "札幌円山店", "豊平店"], storeCheckedOn: D1111, priceUrl: "https://beyond-gym.com/gym/gym-sapporoekimae/", priceNote: "札幌の各店舗ページには、回数券（STANDARD 10：10回102,300円・税込）のほか、月4回の月額プラン（マンスリー4：35,200円・税込）も掲載されています。" },
     { brand: "aspi", stores: ["札幌", "円山"], storeCheckedOn: D1111, priceUrl: "https://aspirest.com/access/hokkaido/sapporo/", priceNote: "90食分のオンライン食事指導が含まれます。札幌・円山の店舗ページには月4回17,680円（税込）の月額プランも掲載されています（2026年11月12日確認）。" },
   ],
   sendai: [

@@ -38,7 +38,6 @@ const faqJsonLd = {
 const relatedStores = [
   { name: "RAT 北千住店", href: "/review/rat/kitasenju/" },
   { name: "RAT 西船橋店", href: "/review/rat/nishi-funabashi/" },
-  { name: "RAT 目黒店", href: "/review/rat/meguro/" },
 ];
 
 export default function StorePage() {

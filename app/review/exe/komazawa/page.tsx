@@ -41,7 +41,7 @@ const faqJsonLd = {
 
 /* ---------- 関連店舗 ---------- */
 const relatedStores = [
-  { name: "EXE 藤沢店", href: "/review/exe/fujisawa/" },
+  { name: "EXE（エグゼ）", href: "/review/exe/" },
 ];
 
 export default function StorePage() {

@@ -38,7 +38,7 @@ const relatedStores = [
   { name: "ACCEPT 新宿店", href: "/review/accept/shinjuku/" },
   { name: "NINE 新宿店", href: "/review/nine/shinjuku/" },
   { name: "スターライトフィットネス", href: "/review/starlight/" },
-  { name: "1to1 新宿店", href: "/review/1to1/shinjuku/" },
+  { name: "ピラティス&ジム1to1", href: "/review/1to1/" },
 ];
 
 export default function StorePage() {

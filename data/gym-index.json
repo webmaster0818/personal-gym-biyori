@@ -498,7 +498,7 @@
   },
   {
    "slug": "BEYOND-渋谷宮益坂店-bb0e",
-   "name": "BEYOND 渋谷宮益坂店",
+   "name": "BEYOND 渋谷表参道店",
    "rating": 5,
    "reviews": 293,
    "address": "日本、〒150-0002 東京都渋谷区渋谷２丁目１０−９ B1F",
@@ -1022,17 +1022,6 @@
    "maps": "https://maps.google.com/?cid=8509641458036799582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "area": "okayama",
    "areaName": "okayama",
-   "fetchedAt": "2026-08-29"
-  },
-  {
-   "slug": "パーソナルジムRat心斎橋店-1a5f",
-   "name": "パーソナルジムRat心斎橋店",
-   "rating": 4.9,
-   "reviews": 215,
-   "address": "日本、〒542-0083 大阪府大阪市中央区東心斎橋１丁目１０−１ 401",
-   "maps": "https://maps.google.com/?cid=5481253811859844190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "area": "osaka",
-   "areaName": "大阪",
    "fetchedAt": "2026-08-29"
   },
   {
@@ -2434,7 +2423,7 @@
   },
   {
    "slug": "BEYOND札幌ANNEX店-0907",
-   "name": "BEYOND札幌ANNEX店",
+   "name": "BEYOND札幌西11丁目店",
    "rating": 4.8,
    "reviews": 131,
    "address": "日本、〒060-0062 北海道札幌市中央区南２条西１０丁目7−１ BUDDYビル 2F",
@@ -8333,7 +8322,7 @@
    "name": "ライザップ(RIZAP)金沢店",
    "rating": 4.9,
    "reviews": 45,
-   "address": "日本、〒920-0981 石川県金沢市片町１丁目１−３０ 金沢朝日ビル",
+   "address": "日本、〒920-0997 石川県金沢市竪町45-2 CoCoTTo KANAZAWA 2階",
    "maps": "https://maps.google.com/?cid=3338010261278156061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "area": "kanazawa",
    "areaName": "金沢",
