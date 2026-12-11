@@ -12,16 +12,17 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "Bellpha 新宿店" },
-  { label: "住所", value: "東京都新宿区（※最新の住所は公式サイトでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "住所", value: "〒162-0063 東京都新宿区市谷薬王寺町78 KY薬王寺ビルB1（公式サイトのスタジオ案内）" },
+  { label: "アクセス", value: "都営大江戸線 牛込柳町駅 東南口から徒歩3〜5分" },
+  { label: "営業時間", value: "公式サイトに記載なし" },
+  { label: "電話番号", value: "03-3267-3266" },
+  { label: "確認日", value: "2026年12月11日" },
 ];
 
 const faqItems = [
-  { q: "Bellpha新宿店の料金はいくらですか？", a: "コースや回数によって料金が異なります。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "Bellpha新宿店の営業時間を教えてください。", a: "営業時間は変更になる場合があります。最新情報は公式サイトでご確認ください。" },
-  { q: "Bellpha新宿店は初心者でも通えますか？", a: "はい、初心者の方でも安心して通えるよう、個々のレベルに合わせたトレーニングメニューを提供しています。" },
-  { q: "Bellpha新宿店では無料体験はできますか？", a: "体験トレーニングの有無や料金については、公式サイトでご確認ください。" },
+  { q: "Bellphaの料金はいくらですか？", a: "公式の料金表はコース料金を公表しておらず、カウンセリングの結果で決まる方式です。掲載されているのは会員登録費30,000円とお試しトレーニング10,000円（税込）です（2026年12月11日確認）。" },
+  { q: "スタジオに通って受けられますか？", a: "トータルダイエットプログラムは出張型で、ジムでの受講は相談となっています。" },
+  { q: "無料カウンセリングはありますか？", a: "カウンセリング・ご相談は初回無料です。場所は自宅、近くのカフェ、オンライン、BELLPHAの事務所から選べると案内しています。" },
 ];
 
 const faqJsonLd = {
@@ -49,7 +50,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">Bellpha 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月11日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -82,7 +83,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            Bellpha新宿店は美容とフィットネスを融合させたパーソナルジムです。
+            BELLPHA（ベルファ）は、東京都新宿区市谷薬王寺町にスタジオを置く出張・オンライン型のパーソナルトレーニングです。公式サイトでは、牛込柳町駅の東南口から徒歩3〜5分の地下にスタジオがあると案内しています。
           </p>
         </section>
 

@@ -14,16 +14,18 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "STUDIO KOMPAS 渋谷店" },
-  { label: "エリア", value: "東京都渋谷区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "住所", value: "東京都渋谷区南平台町13-11 南平台WEST 地下102" },
+  { label: "アクセス", value: "渋谷駅から徒歩7分" },
+  { label: "営業時間", value: "毎日6:00〜23:00（完全個室・予約制）" },
+  { label: "電話番号", value: "03-6316-6665（運営会社 Train M株式会社）" },
+  { label: "確認日", value: "2026年12月11日（公式の料金ページ・運営会社ページ）" },
 ];
 
 const faqItems = [
-  { q: "STUDIO KOMPAS渋谷店の料金はいくらですか？", a: "コースにより異なります。最新の料金は公式サイトでご確認ください。" },
-  { q: "STUDIO KOMPAS渋谷店の営業時間を教えてください。", a: "営業時間は公式サイトでご確認ください。" },
-  { q: "STUDIO KOMPAS渋谷店は体験トレーニングを受けられますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "STUDIO KOMPAS渋谷店のアクセスを教えてください。", a: "渋谷駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "STUDIO KOMPAS渋谷店の料金はいくらですか？", a: "通常のセッションは1回60分9,000円（税込）の都度払いで、入会金・月会費はかかりません（公式の料金ページ・2026年12月11日確認）。" },
+  { q: "STUDIO KOMPAS渋谷店の営業時間を教えてください。", a: "公式の料金ページでは、営業時間は毎日6:00〜23:00と案内しています。" },
+  { q: "STUDIO KOMPAS渋谷店は体験トレーニングを受けられますか？", a: "初回は2回に分けた体験があり、2回目を初回から2週間以内に受ける場合は各4,500円（税込）です。月1回の利用を希望する方は割引の対象外です。" },
+  { q: "STUDIO KOMPAS渋谷店のアクセスを教えてください。", a: "所在地は東京都渋谷区南平台町13-11 南平台WEST 地下102で、渋谷駅から徒歩7分です。" },
 ];
 
 const faqJsonLd = {
@@ -57,7 +59,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">STUDIO KOMPAS 渋谷店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月11日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -90,7 +92,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            STUDIO KOMPAS渋谷店は、渋谷駅から徒歩圏内にあるパーソナルジムです。
+            STUDIO KOMPAS渋谷店は、渋谷駅から徒歩7分の南平台町にある完全個室・予約制のパーソナルジムです。料金は1回60分9,000円（税込）の都度払いで、入会金・月会費はかかりません。
           </p>
         </section>
 

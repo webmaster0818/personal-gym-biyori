@@ -8,77 +8,78 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "Bellphaの口コミ・評判｜料金・メリット・デメリットの解説",
   description:
-    "Bellpha（ベルファ）パーソナルジムの口コミ・評判をご紹介します。パーソナルトレーニングの料金体系、メリット・デメリット、よくある質問を解説しています。",
+    "BELLPHA（ベルファ）の料金と特徴を公式サイトの記載をもとにまとめています。コース料金はカウンセリング後に決まる方式で、公表されているのは会員登録費30,000円とお試しトレーニング10,000円（税込）です。出張・オンライン型のプログラムと東京都新宿区のスタジオについても掲載しています。",
 };
 
 const basicInfo = [
-  { label: "ジム名", value: "Bellpha（ベルファ）" },
-  { label: "タイプ", value: "パーソナルトレーニングジム" },
-  { label: "料金帯", value: "公式サイトで料金を公表していません" },
-  { label: "エリア", value: "東京都新宿区" },
-  { label: "特徴", value: "マンツーマン / ボディメイク / 食事指導 / カスタマイズプログラム" },
+  { label: "ジム名", value: "BELLPHA（ベルファ）" },
+  { label: "タイプ", value: "出張・オンライン型のパーソナルトレーニング（新宿区にスタジオあり）" },
+  { label: "料金帯", value: "コース料金は公表なし（カウンセリング後に決定）。会員登録費30,000円・お試しトレーニング10,000円（税込）" },
+  { label: "スタジオ", value: "〒162-0063 東京都新宿区市谷薬王寺町78 KY薬王寺ビルB1（都営大江戸線 牛込柳町駅 東南口から徒歩3〜5分）" },
+  { label: "特徴", value: "お客様ごとのオリジナルプログラム / 食品制限・糖質制限を行わない方針 / 卒業型 / 年間50名限定" },
 ];
 
 const strengths = [
   {
-    title: "美しいボディラインを重視した指導",
-    desc: "単純な体重減少ではなく、美しいボディラインの形成を重視したトレーニングプログラムを提供しています。女性のボディメイクにも定評があります。",
+    title: "食品制限・糖質制限を行わない方針",
+    desc: "公式サイトの「BELLPHAの特徴」では、食品制限・糖質制限は行わず、太りやすい生活習慣を太らない生活習慣に変えていく方針と説明しています。",
   },
   {
-    title: "経験豊富なトレーナーによる指導",
-    desc: "ボディメイクの実績が豊富なトレーナーが在籍しています。利用者の目標に合わせた的確なアドバイスと指導で、効率的な変化を実現します。",
+    title: "代表トレーナーによるプログラム",
+    desc: "トータルダイエットプログラムは代表の大澤和正氏が考案したもので、公式サイトでは同氏をプロのアスリートで20年以上の指導キャリアを持つトレーナーと紹介しています。",
   },
   {
-    title: "食事指導で内側からもサポート",
-    desc: "トレーニングに合わせた食事指導を提供しています。栄養バランスを考慮した食事法で、健康的なボディメイクをサポートします。",
+    title: "年間50名限定の「卒業型」",
+    desc: "公式サイトでは、受講者を年間50名に限定し、プログラム終了後は自分で体型を管理できる状態を目指す「卒業型」と説明しています。",
   },
 ];
 
 const merits = [
   {
-    title: "ボディラインの変化を実感しやすい",
-    desc: "見た目の美しさを重視したプログラムで、体重だけでなくボディラインの変化を目標にできます。",
+    title: "カウンセリングの場所を選べる",
+    desc: "公式サイトでは、カウンセリングは自宅、近くのカフェ、オンライン、BELLPHAの事務所から選べると案内しています。初回のカウンセリングは無料です。",
   },
   {
-    title: "マンツーマンで丁寧な指導",
-    desc: "一人ひとりに合わせた丁寧な指導で、運動初心者でも安心してトレーニングを進められます。",
+    title: "会員登録費に年会費・更新費がかからない",
+    desc: "料金表では、会員登録費30,000円は年会費・更新費がかからないと記載されています（税込）。",
   },
   {
-    title: "モチベーション管理もサポート",
-    desc: "トレーナーがメンタル面もサポートし、途中で挫折しないように寄り添った指導を行います。",
+    title: "年齢制限がない",
+    desc: "トータルダイエットプログラムのページでは、年齢制限はないと記載されています。",
   },
 ];
 
 const demerits = [
   {
-    title: "店舗数が限られている",
-    desc: "大手チェーンと比較すると店舗数が少なく、通える方が限定される場合があります。",
+    title: "コース料金が事前に分からない",
+    desc: "公式の料金表は「カウンセリングの結果、内容、値段は変わります」としており、コースの金額は掲載していません。総額はカウンセリングで確認する必要があります。",
   },
   {
-    title: "知名度が低い",
-    desc: "大手と比較すると知名度が低いため、口コミ情報が少なく事前の情報収集がしにくいことがあります。",
+    title: "プログラムは出張型が基本",
+    desc: "トータルダイエットプログラムは出張型で、ジムでの受講を希望する場合は相談となっています。スタジオに通う形を前提にしている方は事前にご確認ください。",
   },
   {
-    title: "料金は標準的なパーソナルジム水準",
-    desc: "セルフ型ジムと比較すると料金は高めですが、パーソナルジムとしては標準的な価格帯です。",
+    title: "受講人数に上限がある",
+    desc: "公式サイトでは年間50名限定としているため、希望の時期に始められない可能性があります。",
   },
 ];
 
 const pricingPlans = [
-  { name: "月4回プラン", duration: "50分/回", price: "月額35,000円〜", note: "週1回ペース" },
-  { name: "月8回プラン", duration: "50分/回", price: "月額60,000円〜", note: "週2回ペース・おすすめ" },
-  { name: "集中コース（2ヶ月）", duration: "50分/回", price: "総額120,000円〜", note: "16回" },
+  { name: "無料カウンセリング・ご相談", duration: "—", price: "初回無料", note: "カウンセリング時に会員登録を促すことはないと記載" },
+  { name: "会員登録費", duration: "—", price: "30,000円", note: "年会費・更新費なし" },
+  { name: "お試しトレーニング", duration: "カウンセリングあり・1回限り", price: "10,000円", note: "" },
+  { name: "トータルダイエットプログラム", duration: "回数はお客様ごとに設定", price: "公表なし", note: "カウンセリングの結果で決定" },
 ];
 
 const reviewSummary = "Bellphaの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "Bellphaの入会金はいくらですか？", a: "入会金は20,000円〜40,000円程度です。キャンペーンで割引になることがあります。" },
-  { q: "女性でも通えますか？", a: "はい、男女ともに利用可能です。女性のボディメイクにも対応しています。" },
-  { q: "運動経験がなくても大丈夫ですか？", a: "はい、マンツーマン指導のため初心者の方も安心して始められます。" },
-  { q: "食事指導は厳しい内容ですか？", a: "極端な制限ではなく、継続しやすい食事改善を提案しています。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "退会に違約金はかかりますか？", a: "プランにより異なります。詳細は入会時にご確認ください。" },
+  { q: "BELLPHAの入会金はいくらですか？", a: "公式サイトに入会金の表記はなく、会員登録費30,000円（税込・年会費や更新費はなし）が掲載されています（2026年12月11日確認）。" },
+  { q: "体験トレーニングはありますか？", a: "お試しトレーニング（カウンセリングあり・1回限り）が10,000円（税込）です。カウンセリング・ご相談は初回無料です。" },
+  { q: "カウンセリングはどこで受けられますか？", a: "公式サイトでは、自宅、近くのカフェ、オンライン、BELLPHAの事務所から選べると案内しています。" },
+  { q: "スタジオに通って受けられますか？", a: "トータルダイエットプログラムは出張型で、ジムでの受講は相談となっています。スタジオの所在地は東京都新宿区市谷薬王寺町78 KY薬王寺ビルB1です。" },
+  { q: "食事制限はありますか？", a: "公式サイトでは、食品制限・糖質制限は行わないと説明しています。" },
+  { q: "年齢制限はありますか？", a: "トータルダイエットプログラムのページでは、年齢制限はないと記載されています。" },
 ];
 
 const faqJsonLd = {
@@ -110,7 +111,7 @@ export default function BellphaReview() {
           <img src="/brand-ss/bellpha.jpg" alt="Bellphaの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">Bellpha 公式サイトのスクリーンショット(2026年9月16日取得)。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月11日</p>
         <GymCta slug="bellpha" name="Bellpha" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -129,7 +130,7 @@ export default function BellphaReview() {
           </ol>
         </nav>
         <ReviewSummary gymName="Bellpha" />
-        <p className="text-gray-700 leading-relaxed mb-10">Bellpha（ベルファ）は美しいボディラインの形成を重視したパーソナルトレーニングジムです。経験豊富なトレーナーによる<span className="font-bold bg-yellow-100 px-0.5">マンツーマン指導</span>と食事サポートで、見た目の変化を実感できるボディメイクを提供しています。本記事では、Bellphaの料金体系、メリット・デメリットを詳しく解説します。</p>
+        <p className="text-gray-700 leading-relaxed mb-10">BELLPHA（ベルファ）は、東京都新宿区にスタジオを置く<span className="font-bold bg-yellow-100 px-0.5">出張・オンライン型</span>のパーソナルトレーニングです。コース料金はカウンセリング後に決まる方式で、公式サイトに掲載されている金額は会員登録費30,000円とお試しトレーニング10,000円（税込）です。本記事では、公式サイトの記載（2026年12月11日確認）をもとに料金と特徴をまとめています。</p>
 
         <section className="mb-12"><h2 id="s2" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Bellphaの基本情報</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>{basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}</tbody></table></div></section>
 
@@ -143,7 +144,7 @@ export default function BellphaReview() {
           <div className="space-y-6">{demerits.map((d, i) => (<div key={i}><h4 className="font-bold text-gray-800 mb-2 flex items-start gap-2"><span className="text-red-500 shrink-0">[-]</span>{d.title}</h4><p className="text-sm text-gray-700 leading-relaxed pl-6">{d.desc}</p></div>))}</div>
         </section>
 
-        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Bellphaの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p></section>
+        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Bellphaの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 料金は税込です。出典：<a href="https://www.bellpha.com/price/" target="_blank" rel="nofollow noopener noreferrer" className="underline">BELLPHA 公式 料金表</a>（2026年12月11日確認）。</p></section>
 
         <section className="mb-12"><h2 id="s6" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Bellphaの口コミについて</h2><div className="bg-gray-50 rounded-lg p-5"><p className="text-sm text-gray-700 leading-relaxed">{reviewSummary}</p></div></section>
 

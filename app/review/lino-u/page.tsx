@@ -9,77 +9,78 @@ import BrandStoreLinks from "@/components/BrandStoreLinks";
 export const metadata: Metadata = {
   title: "Lino Uの口コミ・評判｜料金・メリット・デメリットの解説",
   description:
-    "Lino U（リノユー）パーソナルジムの口コミ・評判をご紹介します。パーソナルトレーニングの料金体系、メリット・デメリット、よくある質問について解説します。",
+    "LinoU（リノユー）の料金と特徴を公式サイトの記載をもとにまとめています。大阪府吹田市（江坂駅徒歩3分）の完全個室パーソナルジムで、公表されている料金は1回あたり9,000円〜、入会金は通常33,000円（キャンペーンで0円）です。設備・プログラム・よくある質問も掲載しています。",
 };
 
 const basicInfo = [
-  { label: "ジム名", value: "Lino U（リノユー）" },
-  { label: "タイプ", value: "パーソナルトレーニングジム" },
-  { label: "料金帯", value: "公式サイトで料金を公表していません" },
-  { label: "エリア", value: "大阪府吹田市（江坂駅 徒歩3分）" },
-  { label: "特徴", value: "マンツーマン / ライフスタイル重視 / 食事指導 / 長期サポート" },
+  { label: "ジム名", value: "LinoU（リノユー）" },
+  { label: "タイプ", value: "完全個室のパーソナルトレーニングジム（1回50分）" },
+  { label: "料金帯", value: "1回あたり9,000円〜（コース別の金額は公表なし）" },
+  { label: "店舗", value: "大阪府吹田市江の木町3-11 第3ロンヂェビル5階（大阪メトロ御堂筋線 江坂駅8番出口から徒歩3分）" },
+  { label: "営業時間", value: "10:00〜22:00" },
+  { label: "電話番号", value: "06-6318-6666" },
+  { label: "特徴", value: "完全個室のロッカー・シャワー・パウダールーム / コラーゲンマシン / 食事管理 / 手ぶらで利用可" },
 ];
 
 const strengths = [
   {
-    title: "ライフスタイルに寄り添ったプログラム",
-    desc: "一人ひとりのライフスタイルに合わせたトレーニングプログラムを設計しています。無理なく日常生活に運動を取り入れられるよう配慮された指導が特徴です。",
+    title: "トレーニング・食事管理・コラーゲンマシンを組み合わせる",
+    desc: "公式サイトでは、パーソナルトレーニングに食事管理とコラーゲンマシンを組み合わせて身体の悩みに対応すると説明しています。トレーニング後はコラーゲンマシンまたは整体を利用できると案内しています。",
   },
   {
-    title: "長期的な健康を見据えた指導",
-    desc: "短期的なダイエットだけでなく、長期的な健康維持を見据えたプログラムを提供しています。一時的な変化ではなく、一生続けられる運動習慣の構築を目指します。",
+    title: "着替えから終了まで個室で過ごせる",
+    desc: "公式サイトでは、完全個室のロッカー、シャワー、パウダールーム、トレーニングルームを備えていると案内しています。",
   },
   {
-    title: "丁寧なコミュニケーション",
-    desc: "トレーナーとの密なコミュニケーションを重視しています。体調や気分に合わせてメニューを柔軟に調整し、無理なく続けられる環境を提供しています。",
+    title: "目的別のプログラム",
+    desc: "一人ひとりに合わせた「LinoUプログラム」のほか、美尻・美脚を目指す「B.H＆Lプログラム」、筋肉量を増やす「BULK UPプログラム」が用意されています。",
   },
 ];
 
 const merits = [
   {
-    title: "無理のないペースで続けられる",
-    desc: "ライフスタイルに合わせたプログラムのため、仕事や家事との両立がしやすく、長期的に通い続けられます。",
+    title: "手ぶらで通える",
+    desc: "トレーニングウェア、タオル、ミネラルウォーター、プロテイン、ドライヤー、ヘアアイロンなどを無料で用意していると案内しています。",
   },
   {
-    title: "運動習慣の定着に効果的",
-    desc: "一時的なダイエットではなく、運動を生活の一部にすることを目標としているため、コース終了後も自主的に運動を続けやすくなります。",
+    title: "過度な食事制限をしない方針",
+    desc: "公式サイトでは、食べない制限ではなく、糖質やカロリーのコントロールによってボディメイクを行うと説明しています。",
   },
   {
-    title: "トレーナーとの信頼関係を築きやすい",
-    desc: "丁寧なコミュニケーションにより、トレーナーとの信頼関係が構築されやすく、何でも相談しやすい環境です。",
+    title: "体組成データを受け取れる",
+    desc: "6つの周波数を用いて体脂肪率や筋肉量を算出した体組成データを、解説付きで受け取れると案内しています。",
   },
 ];
 
 const demerits = [
   {
-    title: "短期間での劇的な変化は期待しにくい",
-    desc: "長期的な健康を重視するため、短期間でのドラスティックな体重変化を求める方には物足りない場合があります。",
+    title: "コース料金が公表されていない",
+    desc: "公式サイトの料金欄は「1回あたり9,000円〜」のみで、回数別・期間別の金額は掲載していません。トレーニングプログラムはカウンセリング後に提案する方式です。",
   },
   {
-    title: "店舗数が限られている",
-    desc: "小規模展開のため店舗数が少なく、通える方が限定される場合があります。",
+    title: "店舗は江坂の1店舗",
+    desc: "公式サイトに掲載されている店舗は、大阪府吹田市江の木町の1店舗です（2026年12月11日確認）。",
   },
   {
-    title: "口コミ情報が少ない",
-    desc: "知名度が大手と比較して低いため、事前の情報収集がしにくいことがあります。体験で実際の雰囲気を確認するのがおすすめです。",
+    title: "入会金0円は期限付きのキャンペーン",
+    desc: "入会金0円・体験料0円は「今月末までのキャンペーン」として掲載されています。通常は入会金33,000円・体験料3,300円です。",
   },
 ];
 
 const pricingPlans = [
-  { name: "月4回プラン", duration: "60分/回", price: "月額32,000円〜", note: "週1回ペース" },
-  { name: "月8回プラン", duration: "60分/回", price: "月額58,000円〜", note: "週2回ペース・おすすめ" },
-  { name: "ライフスタイルコース", duration: "60分/回", price: "月額45,000円〜", note: "月6回・柔軟スケジュール" },
+  { name: "入会金", duration: "—", price: "33,000円", note: "キャンペーンで0円（初回入会者に限る）" },
+  { name: "体験トレーニング", duration: "—", price: "3,300円", note: "当日入会者はキャンペーンで0円" },
+  { name: "パーソナルトレーニング", duration: "50分", price: "1回あたり9,000円〜", note: "コース別の金額は公表なし" },
 ];
 
 const reviewSummary = "Lino Uの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "Lino Uの入会金はいくらですか？", a: "入会金は20,000円〜30,000円程度です。キャンペーンで割引になることがあります。" },
-  { q: "運動経験がなくても大丈夫ですか？", a: "はい、運動初心者の方こそ歓迎です。ライフスタイルに合わせた無理のないメニューから始められます。" },
-  { q: "食事指導はありますか？", a: "プランにより食事アドバイスが含まれています。無理な食事制限ではなく、続けやすい食生活の改善を提案します。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "退会に違約金はかかりますか？", a: "月額制の場合、基本的に違約金はありません。前月までに退会の申告が必要です。" },
-  { q: "オンライン対応はありますか？", a: "店舗によりオンライントレーニングに対応している場合があります。詳細はお問い合わせください。" },
+  { q: "LinoUの入会金はいくらですか？", a: "通常は33,000円で、公式サイトでは今月末までのキャンペーンとして0円と掲載しています（2026年12月11日確認）。" },
+  { q: "体験トレーニングはありますか？", a: "あります。体験料は通常3,300円で、当日入会した方はキャンペーンで0円です。" },
+  { q: "無料カウンセリングでは何をしますか？", a: "公式のよくある質問では、館内案内とシステム・サービスの説明、タニタの体組成計での測定を行い、一人ひとりに合ったプログラムを提案すると回答しています。" },
+  { q: "営業時間と場所を教えてください。", a: "営業時間は10:00〜22:00です。所在地は大阪府吹田市江の木町3-11 第3ロンヂェビル5階で、大阪メトロ御堂筋線 江坂駅8番出口から徒歩3分です。" },
+  { q: "持ち物は必要ですか？", a: "公式サイトでは完全手ぶらで利用できると案内しており、ウェアやタオルを無料で用意しています。" },
 ];
 
 const faqJsonLd = {
@@ -111,7 +112,7 @@ export default function LinoUReview() {
           <img src="/brand-ss/lino-u.jpg" alt="Lino Uの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">Lino U 公式サイトのスクリーンショットです（2026年9月16日取得）。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月11日</p>
         <GymCta slug="lino-u" name="Lino U" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -130,7 +131,7 @@ export default function LinoUReview() {
           </ol>
         </nav>
         <ReviewSummary gymName="Lino U" />
-        <p className="text-gray-700 leading-relaxed mb-10">Lino U（リノユー）はライフスタイルに寄り添ったパーソナルトレーニングジムです。短期的なダイエットではなく、長期的な健康維持と運動習慣の定着を目指したプログラムが特徴です。無理なく続けられるトレーニングにより、長く続けられる運動習慣を身につけることを目指します。本記事では、Lino Uの料金体系、メリット・デメリットを詳しく解説します。</p>
+        <p className="text-gray-700 leading-relaxed mb-10">LinoU（リノユー）は、大阪府吹田市（江坂駅から徒歩3分）にある完全個室のパーソナルトレーニングジムです。トレーニング・食事管理・コラーゲンマシンを組み合わせる方式で、公表されている料金は1回あたり9,000円〜です。本記事では、公式サイトの記載（2026年12月11日確認）をもとに料金と特徴をまとめています。</p>
 
         <section className="mb-12"><h2 id="s2" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Lino Uの基本情報</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>{basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}</tbody></table></div></section>
 
@@ -144,7 +145,7 @@ export default function LinoUReview() {
           <div className="space-y-6">{demerits.map((d, i) => (<div key={i}><h4 className="font-bold text-gray-800 mb-2 flex items-start gap-2"><span className="text-red-500 shrink-0">[-]</span>{d.title}</h4><p className="text-sm text-gray-700 leading-relaxed pl-6">{d.desc}</p></div>))}</div>
         </section>
 
-        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Lino Uの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p></section>
+        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Lino Uの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 出典：<a href="https://linou.jp/" target="_blank" rel="nofollow noopener noreferrer" className="underline">LinoU 公式サイト</a>の料金プラン（2026年12月11日確認）。税込・税抜の表記はありません。</p></section>
 
         <section className="mb-12"><h2 id="s6" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Lino Uの口コミについて</h2><div className="bg-gray-50 rounded-lg p-5"><p className="text-sm text-gray-700 leading-relaxed">{reviewSummary}</p></div></section>
 
