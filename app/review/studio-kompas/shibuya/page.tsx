@@ -39,7 +39,7 @@ const faqJsonLd = {
 };
 
 const relatedStores = [
-  { name: "リノユー 渋谷店", href: "/review/lino-u/shibuya/" },
+  { name: "LinoU（大阪・江坂）", href: "/review/lino-u/" },
   { name: "ELEMENT 渋谷店", href: "/review/element/shibuya/" },
 ];
 

@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
-import StoreGmapBox from "@/components/StoreGmapBox";
 import StorePrice from "@/components/StorePrice";
-import StoreJsonLd from "@/components/StoreJsonLd";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -14,17 +12,13 @@ export const metadata: Metadata = {
 };
 
 const basicInfo = [
-  { label: "店舗名", value: "リノユー 渋谷店" },
-  { label: "エリア", value: "東京都渋谷区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "公式の店舗一覧（2026年12月11日確認）に渋谷店の掲載はありません。営業店舗は江坂店のみです。" },
+  { label: "江坂店の所在地", value: "大阪府吹田市江の木町3-11 第3ロンヂェビル5階（大阪メトロ御堂筋線 江坂駅8番出口から徒歩3分）" },
+  { label: "確認先", value: "LinoU 公式サイト https://linou.jp/（2026年12月11日確認）" },
 ];
 
 const faqItems = [
-  { q: "リノユー渋谷店の料金はいくらですか？", a: "コースにより異なります。最新の料金は公式サイトでご確認ください。" },
-  { q: "リノユー渋谷店の営業時間を教えてください。", a: "営業時間は公式サイトでご確認ください。" },
-  { q: "リノユー渋谷店は体験トレーニングを受けられますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "リノユー渋谷店のアクセスを教えてください。", a: "渋谷駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "リノユー（LinoU）に渋谷店はありますか？", a: "公式の店舗一覧（2026年12月11日確認）に渋谷店の掲載はありません。営業店舗は江坂店のみです。" },
 ];
 
 const faqJsonLd = {
@@ -46,7 +40,6 @@ export default function StorePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <StoreJsonLd k="lino-u/shibuya" storeName="リノユー 渋谷店" brandSlug="lino-u" brandName="リノユー" pageUrl="https://personal-gym-biyori.com/review/lino-u/shibuya/" mapsSearchUrl="https://www.google.com/maps/search/リノユー+渋谷店" />
       <Breadcrumb
         items={[
           { name: "口コミ・レビュー", href: "/#ranking" },
@@ -58,7 +51,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">リノユー 渋谷店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月11日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -80,25 +73,17 @@ export default function StorePage() {
           <Link href="/review/lino-u/" className="inline-block bg-teal-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-teal-700 transition-colors text-sm">総合レビューを見る</Link>
         </div>
 
-        <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">アクセス・地図</h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">リノユー 渋谷店の所在地をGoogleマップで確認できます。</p>
-            <a href="https://www.google.com/maps/search/リノユー+渋谷店" target="_blank" rel="noopener noreferrer" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Googleマップで見る</a>
-          </div>
-        </section>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            リノユー渋谷店は、渋谷駅から徒歩圏内にあるパーソナルジムです。「リニューアル・ユー」のコンセプト通り、体だけでなくライフスタイル全体の改善を目指すプログラムが特徴です。
+            公式の店舗一覧（2026年12月11日確認）に渋谷店の掲載はありません。営業店舗は江坂店のみです。
           </p>
         </section>
 
         
         
         <StorePrice brandSlug="lino-u" brandName="リノユー" />
-<StoreGmapBox k="lino-u/shibuya" storeName="リノユー 渋谷店" brandSlug="lino-u" brandName="リノユー" mapsSearchUrl="https://www.google.com/maps/search/リノユー+渋谷店" />
 <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">よくある質問</h2>
           <div className="space-y-4">
