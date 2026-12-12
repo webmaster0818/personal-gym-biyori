@@ -10,7 +10,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 export const metadata: Metadata = {
   title: `パーソナルジムの料金を60ブランド実査【${FEE_SURVEYED_MONTH}】公式サイトの掲載額一覧`,
   description:
-    `パーソナルジム60ブランドの公式サイトを1件ずつ確認し、掲載されている金額のみを転記しています（${FEE_SURVEYED_AT}実査）。月額制・コース制・都度払いに分けて安い順に掲載し、入会金と公式ページのリンクも併記しています。金額が公表されていない8ブランドは、推定せず「公表していない」と記載しています。`,
+    `パーソナルジム60ブランドの公式サイトを1件ずつ確認し、掲載されている金額のみを転記しています（${FEE_SURVEYED_AT}実査）。月額制・コース制・都度払いに分けて安い順に掲載し、入会金と公式ページのリンクも併記しています。金額を公式サイトで確認できない${BRAND_PRICES.filter((b) => b.kind === "未公表").length}ブランドは、推定せず「公表していない」と記載しています。`,
   alternates: { canonical: "/price/" },
 };
 

@@ -2,26 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
+import StorePrice from "@/components/StorePrice";
 
 export const metadata: Metadata = {
-  robots: { index: false, follow: true }, // 品質ゲート: 実データ薄のためnoindex(データ拡充後に解除)
+  robots: { index: false, follow: true },
   title: "BELION 新宿店の口コミ・評判",
   description:
     "BELION 新宿店の口コミ・評判をご紹介します。住所・アクセス・営業時間などの基本情報と、利用者の評価の傾向をご説明します。",
 };
 
 const basicInfo = [
-  { label: "店舗名", value: "BELION 新宿店" },
-  { label: "住所", value: "東京都新宿区（※最新の住所は公式サイトでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "当サイトは2026年12月12日に旧公式ドメイン（belion.jp）を確認しましたが、BELIONとは別のジム検索サイトが表示され、公式の店舗一覧を確認できませんでした。新宿店の存在は確認できていません。" },
+  { label: "確認先", value: "旧公式ドメイン belion.jp（2026年12月12日確認・別サイトが表示）" },
 ];
 
 const faqItems = [
-  { q: "BELION新宿店の料金はいくらですか？", a: "コースや回数によって料金が異なります。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "BELION新宿店の営業時間を教えてください。", a: "営業時間は変更になる場合があります。最新情報は公式サイトでご確認ください。" },
-  { q: "BELION新宿店は初心者でも通えますか？", a: "はい、初心者の方でも安心して通えるよう、個々のレベルに合わせたトレーニングメニューを提供しています。" },
-  { q: "BELION新宿店では無料体験はできますか？", a: "体験トレーニングの有無や料金については、公式サイトでご確認ください。" },
+  { q: "BELIONに新宿店はありますか？", a: "当サイトは2026年12月12日に旧公式ドメイン（belion.jp）を確認しましたが、BELIONとは別のジム検索サイトが表示され、公式の店舗一覧を確認できませんでした。新宿店の存在は確認できていません。" },
 ];
 
 const faqJsonLd = {
@@ -49,7 +45,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">BELION 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月12日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -72,19 +68,13 @@ export default function StorePage() {
         </div>
 
         <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">アクセス・地図</h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">BELION 新宿店の所在地をGoogleマップで確認できます。</p>
-            <a href="https://www.google.com/maps/search/BELION+新宿店" target="_blank" rel="noopener noreferrer" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Googleマップで見る</a>
-          </div>
-        </section>
-
-        <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            BELION新宿店は、新宿エリアのパーソナルジムです。
+            当サイトは2026年12月12日に旧公式ドメイン（belion.jp）を確認しましたが、BELIONとは別のジム検索サイトが表示され、公式の店舗一覧を確認できませんでした。新宿店の存在は確認できていません。
           </p>
         </section>
+
+        <StorePrice brandSlug="belion" brandName="BELION" />
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">よくある質問</h2>
@@ -103,9 +93,9 @@ export default function StorePage() {
 
         <section className="mb-10">
           <div className="bg-teal-50 rounded-lg p-6 text-center space-y-4">
-            <p className="font-bold text-gray-800">BELIONの詳しい口コミ・料金情報はこちら</p>
+            <p className="font-bold text-gray-800">BELIONの詳しい料金情報はこちら</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <Link href="/review/belion/" className="inline-block border border-teal-600 text-teal-600 px-6 py-3 rounded-lg hover:bg-teal-50 transition-colors">BELIONの総合レビューを見る</Link>
+              <Link href="/review/belion/" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">BELIONの総合レビューを見る</Link>
             </div>
           </div>
         </section>

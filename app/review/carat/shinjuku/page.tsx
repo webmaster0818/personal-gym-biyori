@@ -2,26 +2,23 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
+import StorePrice from "@/components/StorePrice";
 
 export const metadata: Metadata = {
-  robots: { index: false, follow: true }, // 品質ゲート: 実データ薄のためnoindex(データ拡充後に解除)
+  robots: { index: false, follow: true },
   title: "Carat 新宿店の口コミ・評判",
   description:
     "Carat 新宿店の口コミ・評判をご紹介します。住所・アクセス・営業時間などの基本情報と、利用者の評価の傾向をご説明します。",
 };
 
 const basicInfo = [
-  { label: "店舗名", value: "Carat 新宿店" },
-  { label: "住所", value: "東京都新宿区（※最新の住所は公式サイトでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "公式の店舗一覧（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は茨城県つくば市の1店舗のみです。" },
+  { label: "つくば店の所在地", value: "茨城県つくば市竹園2-8-12 伊東ビル12 202（つくば駅から徒歩15分）" },
+  { label: "確認先", value: "Carat 公式サイト https://personalgymcarat.com/（2026年12月12日確認）" },
 ];
 
 const faqItems = [
-  { q: "Carat新宿店の料金はいくらですか？", a: "コースや回数によって料金が異なります。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "Carat新宿店の営業時間を教えてください。", a: "営業時間は変更になる場合があります。最新情報は公式サイトでご確認ください。" },
-  { q: "Carat新宿店は初心者でも通えますか？", a: "はい、初心者の方でも安心して通えるよう、個々のレベルに合わせたトレーニングメニューを提供しています。" },
-  { q: "Carat新宿店では無料体験はできますか？", a: "体験トレーニングの有無や料金については、公式サイトでご確認ください。" },
+  { q: "Caratに新宿店はありますか？", a: "公式の店舗一覧（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は茨城県つくば市の1店舗のみです。" },
 ];
 
 const faqJsonLd = {
@@ -49,7 +46,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">Carat 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月12日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -72,19 +69,13 @@ export default function StorePage() {
         </div>
 
         <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">アクセス・地図</h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">Carat 新宿店の所在地をGoogleマップで確認できます。</p>
-            <a href="https://www.google.com/maps/search/Carat+パーソナルジム+新宿店" target="_blank" rel="noopener noreferrer" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Googleマップで見る</a>
-          </div>
-        </section>
-
-        <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            Carat新宿店はコストパフォーマンスの高さが特徴のパーソナルジムです。食事指導もセットで受けられるため、総合的なダイエットサポートが期待できます。
+            公式の店舗一覧（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は茨城県つくば市の1店舗のみです。
           </p>
         </section>
+
+        <StorePrice brandSlug="carat" brandName="Carat" />
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">よくある質問</h2>
@@ -103,9 +94,9 @@ export default function StorePage() {
 
         <section className="mb-10">
           <div className="bg-teal-50 rounded-lg p-6 text-center space-y-4">
-            <p className="font-bold text-gray-800">Caratの詳しい口コミ・料金情報はこちら</p>
+            <p className="font-bold text-gray-800">Caratの詳しい料金情報はこちら</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <Link href="/review/carat/" className="inline-block border border-teal-600 text-teal-600 px-6 py-3 rounded-lg hover:bg-teal-50 transition-colors">Caratの総合レビューを見る</Link>
+              <Link href="/review/carat/" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Caratの総合レビューを見る</Link>
             </div>
           </div>
         </section>

@@ -8,77 +8,83 @@ import GymCta from "@/components/GymCta";
 export const metadata: Metadata = {
   title: "Caratの口コミ・評判｜料金・メリット・デメリットを解説",
   description:
-    "Carat（カラット）パーソナルジムの口コミ・評判を解説します。都内を中心に展開するパーソナルトレーニングの料金体系とメリット・デメリットをまとめています。",
+    "Carat（カラット）の料金と特徴を公式サイトの記載をもとにまとめています。茨城県つくば市竹園の1店舗のパーソナルジムで、通常コースは月4回×2ヶ月99,000円（税込）から、入会金は50,000円（体験当日の入会で無料）です。",
 };
 
 const basicInfo = [
   { label: "ジム名", value: "Carat（カラット）" },
-  { label: "タイプ", value: "パーソナルトレーニングジム" },
-  { label: "料金帯", value: "公式サイトで料金を公表していません" },
-  { label: "エリア", value: "茨城県つくば市" },
-  { label: "特徴", value: "マンツーマン / オーダーメイドプログラム / 都内アクセス良好 / 食事指導対応" },
+  { label: "タイプ", value: "マンツーマンのパーソナルトレーニングジム（1回50分）" },
+  { label: "料金帯", value: "通常コース 月4回×2ヶ月99,000円〜（税込）" },
+  { label: "店舗", value: "茨城県つくば市竹園2-8-12 伊東ビル12 202（つくば駅から徒歩15分）" },
+  { label: "営業時間", value: "9:00〜23:00（年中無休）" },
+  { label: "特徴", value: "美尻・美脚向けのマシン / 食事管理込みコース / プロテイン・ミネラルウォーター / 駐車場あり（事前に相談）" },
 ];
 
 const strengths = [
   {
-    title: "都内の駅に近い立地",
-    desc: "東京都内の駅近に店舗を展開しています。通勤・通学の途中に立ち寄りやすい立地で、継続しやすい環境を提供しています。",
+    title: "美尻・美脚・くびれ向けのマシン",
+    desc: "公式サイトでは、美尻・美脚・くびれの育成に特化したマシンをそろえ、つくばで同店にしか設置されていないマシンがあると案内しています。",
   },
   {
-    title: "完全オーダーメイドのトレーニング",
-    desc: "一人ひとりの体型・目標・運動経験に合わせた完全オーダーメイドのプログラムを設計します。効率的にボディメイクを進められます。",
+    title: "食事管理込みのコースを選べる",
+    desc: "食事管理込みコースでは、トレーナーと毎日LINEでやり取りし、栄養アドバイザーによる食事管理を受けられると案内しています。通常コースでも、来店時にトレーナーが食事のアドバイスを行うとしています。",
   },
   {
-    title: "質の高いトレーナー陣",
-    desc: "厳選されたトレーナーが在籍し、専門的な知識と経験に基づいた指導を提供しています。利用者のモチベーション維持にも配慮しています。",
+    title: "コンテスト出場経験のあるトレーナー",
+    desc: "公式サイトでは、トレーナーを有資格者でボディメイクコンテストの優勝者と紹介しています。",
   },
 ];
 
 const merits = [
   {
-    title: "駅近で通いやすい",
-    desc: "都内の主要駅近くに位置しているため、仕事帰りや休日でも気軽に通えます。継続の大きなポイントになるアクセスの良さです。",
+    title: "料金を公式サイトで公表している",
+    desc: "通常コース・食事管理込みコース・継続プランの金額を、税込で公式サイトに掲載しています。",
   },
   {
-    title: "個々のペースに合わせた指導",
-    desc: "無理のないペースでトレーニングを進められるため、運動が苦手な方や久しぶりに体を動かす方にも安心です。",
+    title: "分割払いに対応している",
+    desc: "最大24回のクレジットカード分割払いに対応しており、99,000円のコースを24回払いにした場合で月々4,130円から（別途手数料）と案内しています。",
   },
   {
-    title: "食事面のサポートも充実",
-    desc: "トレーニングと並行して食事指導も受けられるため、トータルでのボディメイクが可能です。",
+    title: "子ども連れで通える",
+    desc: "公式サイトのよくある質問で、子ども連れでの来店が可能と案内しています。",
   },
 ];
 
 const demerits = [
   {
-    title: "店舗が都内に限定",
-    desc: "東京都内中心の展開のため、都外にお住まいの方は通いにくい場合があります。",
+    title: "店舗はつくば市の1店舗",
+    desc: "公式サイトに掲載されている店舗は、茨城県つくば市竹園の1店舗です（2026年12月12日確認）。つくば駅からは徒歩15分です。",
   },
   {
-    title: "知名度が大手に比べて低い",
-    desc: "大手チェーンと比較すると知名度が低く、口コミ情報が限られています。",
+    title: "体験は有料",
+    desc: "カウンセリングと体験トレーニングは3,000円（税込）です。体験当日に入会した場合は無料になります。",
   },
   {
-    title: "料金は標準的〜やや高め",
-    desc: "マンツーマン指導のため、セルフ型ジムと比較すると料金は高めです。ただし、指導内容を踏まえると妥当な水準と考えられます。",
+    title: "入会金は通常50,000円",
+    desc: "入会金が無料になるのは体験当日に入会した場合です。後日入会する場合は入会金がかかります。",
   },
 ];
 
 const pricingPlans = [
-  { name: "月4回プラン", duration: "60分/回", price: "月額38,000円〜", note: "週1回ペース" },
-  { name: "月8回プラン", duration: "60分/回", price: "月額68,000円〜", note: "週2回ペース・人気" },
-  { name: "集中コース（2ヶ月）", duration: "60分/回", price: "総額150,000円〜", note: "16回" },
+  { name: "通常コース 月4回×2ヶ月", duration: "50分/回", price: "99,000円（税込）", note: "食事管理なし" },
+  { name: "通常コース 月8回×2ヶ月", duration: "50分/回", price: "179,000円（税込）", note: "食事管理なし" },
+  { name: "食事管理込みコース 月4回×2ヶ月", duration: "50分/回", price: "119,000円（税込）", note: "毎日LINEで食事管理" },
+  { name: "食事管理込みコース 月8回×2ヶ月", duration: "50分/回", price: "199,000円（税込）", note: "毎日LINEで食事管理" },
+  { name: "継続プラン", duration: "—", price: "8回80,000円・16回152,000円・24回216,000円・32回272,000円（税込）", note: "コース終了後に利用可・有効期限2〜8ヶ月" },
+  { name: "入会金", duration: "—", price: "50,000円", note: "体験当日の入会で無料" },
+  { name: "体験", duration: "—", price: "3,000円（税込）", note: "当日入会で無料" },
+  { name: "オンラインパーソナル", duration: "—", price: "ボディメイクプラン 月30,000円・コンテスト選手サポートプラン 月50,000円", note: "税込・税抜の表記なし" },
 ];
 
 const reviewSummary = "Caratの口コミについて、当サイトでは掲載先のURLと取得日を示せる形で集計していないため、口コミの傾向の要約は掲載していません。実際の口コミは、ページ上部の「Googleマップで最新の口コミを見る」からご確認ください。";
 
 const faqItems = [
-  { q: "Caratの入会金はいくらですか？", a: "入会金は30,000円〜50,000円程度です。キャンペーンで割引になることがあります。" },
-  { q: "初心者でも大丈夫ですか？", a: "はい、マンツーマン指導のため初心者でも安心して始められます。" },
-  { q: "食事指導はありますか？", a: "プランにより食事指導が含まれています。LINEでの相談対応もあります。" },
-  { q: "無料体験はありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "退会に違約金はかかりますか？", a: "月額制の場合、基本的に違約金はありません。コース制の場合は入会時にご確認ください。" },
-  { q: "ウェアのレンタルはありますか？", a: "ウェア・タオルのレンタルサービスがあります。手ぶらで通えます。" },
+  { q: "Caratの入会金はいくらですか？", a: "50,000円です。体験当日に入会した場合は無料になります（公式サイト・2026年12月12日確認）。" },
+  { q: "体験はありますか？", a: "カウンセリングと体験トレーニングを3,000円（税込）で受け付けています。当日入会の場合は無料です。" },
+  { q: "食事指導はありますか？", a: "食事管理込みコースでは、トレーナーと毎日LINEでやり取りして食事のアドバイスを受けられます。通常コースでは、来店時にトレーナーが食事のアドバイスを行うと案内しています。" },
+  { q: "分割払いはできますか？", a: "最大24回のクレジットカード分割払いに対応しています。99,000円のコースを24回払いにした場合で月々4,130円からです（別途手数料）。" },
+  { q: "店舗はどこにありますか？", a: "茨城県つくば市竹園2-8-12 伊東ビル12 202 の1店舗です。営業時間は9:00〜23:00で年中無休、駐車場は事前に相談するよう案内しています。" },
+  { q: "東京都内に店舗はありますか？", a: "公式サイトに掲載されている店舗はつくば市の1店舗のみで、東京都内の店舗の掲載はありません（2026年12月12日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -110,7 +116,7 @@ export default function CaratReview() {
           <img src="/brand-ss/carat.jpg" alt="Caratの公式サイト(スクリーンショット)" className="w-full h-auto" loading="lazy" />
         </figure>
         <p className="text-xs text-gray-400 mb-6">Carat 公式サイトのスクリーンショット(2026年9月16日取得)。最新の料金・キャンペーンは公式サイトをご確認ください。</p>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月12日</p>
         <GymCta slug="carat" name="Carat" variant="top" />
         <h2 id="s1" className="text-xl font-bold mb-4 pb-2 border-b border-gray-200">この記事を書いた人</h2>
         <AuthorBox />
@@ -129,7 +135,7 @@ export default function CaratReview() {
           </ol>
         </nav>
         <ReviewSummary gymName="Carat" />
-        <p className="text-gray-700 leading-relaxed mb-10">Carat（カラット）は東京都内を中心に展開するパーソナルトレーニングジムです。駅近のアクセス良好な立地と、完全オーダーメイドのプログラムで効率的なボディメイクを提供しています。本記事では、Caratの料金体系、メリット・デメリットを詳しく解説します。</p>
+        <p className="text-gray-700 leading-relaxed mb-10">Carat（カラット）は、茨城県つくば市竹園にあるマンツーマンのパーソナルトレーニングジムです。公式サイトの料金表では、通常コース（1回50分）が月4回×2ヶ月99,000円（税込）から、食事管理込みコースが119,000円（税込）からです。本記事では、公式サイトの記載（2026年12月12日確認）をもとに、料金・設備・注意点をまとめています。</p>
 
         <section className="mb-12"><h2 id="s2" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Caratの基本情報</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>{basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}</tbody></table></div></section>
 
@@ -143,7 +149,7 @@ export default function CaratReview() {
           <div className="space-y-6">{demerits.map((d, i) => (<div key={i}><h4 className="font-bold text-gray-800 mb-2 flex items-start gap-2"><span className="text-red-500 shrink-0">[-]</span>{d.title}</h4><p className="text-sm text-gray-700 leading-relaxed pl-6">{d.desc}</p></div>))}</div>
         </section>
 
-        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Caratの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 料金は税込の目安です。最新情報は公式サイトでご確認ください。</p></section>
+        <section className="mb-12"><h2 id="s5" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Caratの料金</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><thead><tr className="bg-teal-500 text-white"><th className="px-4 py-3 text-left font-medium">プラン名</th><th className="px-4 py-3 text-left font-medium">時間</th><th className="px-4 py-3 text-left font-medium">料金</th><th className="px-4 py-3 text-left font-medium">備考</th></tr></thead><tbody>{pricingPlans.map((plan) => (<tr key={plan.name} className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">{plan.name}</td><td className="px-4 py-3 text-gray-700">{plan.duration}</td><td className="px-4 py-3 text-gray-700">{plan.price}</td><td className="px-4 py-3 text-gray-500 text-xs">{plan.note}</td></tr>))}</tbody></table></div><p className="text-xs text-gray-500 mt-3">※ 公式サイトの料金表（2026年12月12日確認）の掲載値です。入会金とオンラインパーソナルの金額には、税込・税抜の表記がありません。最新情報は公式サイトでご確認ください。</p></section>
 
         <section className="mb-12"><h2 id="s6" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">Caratの口コミについて</h2><div className="bg-gray-50 rounded-lg p-5"><p className="text-sm text-gray-700 leading-relaxed">{reviewSummary}</p></div></section>
 
@@ -151,7 +157,7 @@ export default function CaratReview() {
 
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">Caratが気になった方へ</h2>
-          <p className="text-teal-100 text-sm mb-6">無料カウンセリングにて、目的に合ったプランをご相談いただけます。</p>
+          <p className="text-teal-100 text-sm mb-6">体験（3,000円・税込、当日入会で無料）で、目的に合ったプランを相談できます。</p>
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングに戻る</Link>
         </section>
 

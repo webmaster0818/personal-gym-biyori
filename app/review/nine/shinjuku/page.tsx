@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
-import StoreGmapBox from "@/components/StoreGmapBox";
 import StorePrice from "@/components/StorePrice";
-import StoreJsonLd from "@/components/StoreJsonLd";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -14,17 +12,13 @@ export const metadata: Metadata = {
 };
 
 const basicInfo = [
-  { label: "店舗名", value: "NINE 新宿店" },
-  { label: "エリア", value: "東京都新宿区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "横浜・元町の Personal Gym NINE の公式サイト（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は横浜市中区石川町の1店舗です。なお、「NINE」という名前のジムは別経営のものが複数あります。" },
+  { label: "横浜・元町の店舗", value: "神奈川県横浜市中区石川町3-104-1 ライオンズマンション元町 B101（JR石川町駅 元町口から徒歩2分）" },
+  { label: "確認先", value: "Personal Gym NINE 公式サイト https://nine-gym.com/（2026年12月12日確認）" },
 ];
 
 const faqItems = [
-  { q: "NINE新宿店の料金はいくらですか？", a: "コースにより異なります。最新の料金は公式サイトでご確認ください。" },
-  { q: "NINE新宿店の営業時間を教えてください。", a: "営業時間は公式サイトでご確認ください。" },
-  { q: "NINE新宿店は体験トレーニングを受けられますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "NINE新宿店のアクセスを教えてください。", a: "新宿駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "NINEに新宿店はありますか？", a: "横浜・元町の Personal Gym NINE の公式サイト（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は横浜市中区石川町の1店舗です。なお、「NINE」という名前のジムは別経営のものが複数あります。" },
 ];
 
 const faqJsonLd = {
@@ -37,17 +31,10 @@ const faqJsonLd = {
   })),
 };
 
-const relatedStores = [
-  { name: "トキエル 新宿店", href: "/review/tokiel/shinjuku/" },
-  { name: "TRIPLE M 新宿店", href: "/review/triple-m/shinjuku/" },
-  { name: "LEADING 新宿店", href: "/review/leading/shinjuku/" },
-];
-
 export default function StorePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <StoreJsonLd k="nine/shinjuku" storeName="NINE 新宿店" brandSlug="nine" brandName="NINE" pageUrl="https://personal-gym-biyori.com/review/nine/shinjuku/" mapsSearchUrl="https://www.google.com/maps/search/NINE+パーソナルジム+新宿店" />
       <Breadcrumb
         items={[
           { name: "口コミ・レビュー", href: "/#ranking" },
@@ -59,7 +46,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">NINE 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月12日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -82,25 +69,15 @@ export default function StorePage() {
         </div>
 
         <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">アクセス・地図</h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">NINE 新宿店の所在地をGoogleマップで確認できます。</p>
-            <a href="https://www.google.com/maps/search/NINE+パーソナルジム+新宿店" target="_blank" rel="noopener noreferrer" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Googleマップで見る</a>
-          </div>
-        </section>
-
-        <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            NINE新宿店は、新宿駅から徒歩圏内にあるパーソナルジムです。コンパクトながら設備が整っており、完全マンツーマンで集中したトレーニングが可能です。
+            横浜・元町の Personal Gym NINE の公式サイト（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は横浜市中区石川町の1店舗です。なお、「NINE」という名前のジムは別経営のものが複数あります。
           </p>
         </section>
 
-        
-        
         <StorePrice brandSlug="nine" brandName="NINE" />
-<StoreGmapBox k="nine/shinjuku" storeName="NINE 新宿店" brandSlug="nine" brandName="NINE" mapsSearchUrl="https://www.google.com/maps/search/NINE+パーソナルジム+新宿店" />
-<section className="mb-10">
+
+        <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">よくある質問</h2>
           <div className="space-y-4">
             {faqItems.map((item, i) => (
@@ -117,19 +94,10 @@ export default function StorePage() {
 
         <section className="mb-10">
           <div className="bg-teal-50 rounded-lg p-6 text-center space-y-4">
-            <p className="font-bold text-gray-800">NINEの詳しい口コミ・料金情報はこちら</p>
+            <p className="font-bold text-gray-800">NINEの詳しい料金情報はこちら</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/review/nine/" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">NINEの総合レビューを見る</Link>
             </div>
-          </div>
-        </section>
-
-        <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">新宿エリアの他のジム</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {relatedStores.map((store) => (
-              <Link key={store.href} href={store.href} className="block bg-gray-50 rounded-lg px-4 py-3 text-sm text-teal-700 hover:bg-teal-50 hover:text-teal-800 transition-colors text-center">{store.name}</Link>
-            ))}
           </div>
         </section>
       </div>

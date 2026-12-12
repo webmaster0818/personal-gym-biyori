@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
+import StorePrice from "@/components/StorePrice";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -11,17 +12,14 @@ export const metadata: Metadata = {
 };
 
 const basicInfo = [
-  { label: "店舗名", value: "LEADING 新宿店" },
-  { label: "エリア", value: "東京都新宿区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "公式の店舗一覧（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は東京都練馬区の大泉学園店・石神井公園店の2店舗です。" },
+  { label: "大泉学園店", value: "東京都練馬区東大泉2-7-4（大泉学園駅北口から徒歩9分）" },
+  { label: "石神井公園店", value: "東京都練馬区石神井町2-15-8 町田ビル202（石神井公園駅北口から徒歩1〜2分）" },
+  { label: "確認先", value: "LEADING 公式サイト https://leading-tbc.com/（2026年12月12日確認）" },
 ];
 
 const faqItems = [
-  { q: "LEADING新宿店の料金はいくらですか？", a: "コースにより異なります。最新の料金は公式サイトでご確認ください。" },
-  { q: "LEADING新宿店の営業時間を教えてください。", a: "営業時間は公式サイトでご確認ください。" },
-  { q: "LEADING新宿店は体験トレーニングを受けられますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約可能です。" },
-  { q: "LEADING新宿店のアクセスを教えてください。", a: "新宿駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "LEADINGに新宿店はありますか？", a: "公式の店舗一覧（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は東京都練馬区の大泉学園店・石神井公園店の2店舗です。" },
 ];
 
 const faqJsonLd = {
@@ -33,13 +31,6 @@ const faqJsonLd = {
     acceptedAnswer: { "@type": "Answer", text: item.a },
   })),
 };
-
-const relatedStores = [
-  { name: "ACCEPT 新宿店", href: "/review/accept/shinjuku/" },
-  { name: "NINE 新宿店", href: "/review/nine/shinjuku/" },
-  { name: "スターライトフィットネス", href: "/review/starlight/" },
-  { name: "ピラティス&ジム1to1", href: "/review/1to1/" },
-];
 
 export default function StorePage() {
   return (
@@ -56,7 +47,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">LEADING 新宿店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月12日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -79,19 +70,13 @@ export default function StorePage() {
         </div>
 
         <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">アクセス・地図</h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">LEADING 新宿店の所在地をGoogleマップで確認できます。</p>
-            <a href="https://www.google.com/maps/search/LEADING+パーソナルジム+新宿店" target="_blank" rel="noopener noreferrer" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Googleマップで見る</a>
-          </div>
-        </section>
-
-        <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            LEADING新宿店は、新宿駅から徒歩圏内にあるパーソナルジムです。
+            公式の店舗一覧（2026年12月12日確認）に新宿店の掲載はありません。営業店舗は東京都練馬区の大泉学園店・石神井公園店の2店舗です。
           </p>
         </section>
+
+        <StorePrice brandSlug="leading" brandName="LEADING" />
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">よくある質問</h2>
@@ -110,19 +95,10 @@ export default function StorePage() {
 
         <section className="mb-10">
           <div className="bg-teal-50 rounded-lg p-6 text-center space-y-4">
-            <p className="font-bold text-gray-800">LEADINGの詳しい口コミ・料金情報はこちら</p>
+            <p className="font-bold text-gray-800">LEADINGの詳しい料金情報はこちら</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/review/leading/" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">LEADINGの総合レビューを見る</Link>
             </div>
-          </div>
-        </section>
-
-        <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">新宿エリアの他のジム</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {relatedStores.map((store) => (
-              <Link key={store.href} href={store.href} className="block bg-gray-50 rounded-lg px-4 py-3 text-sm text-teal-700 hover:bg-teal-50 hover:text-teal-800 transition-colors text-center">{store.name}</Link>
-            ))}
           </div>
         </section>
       </div>
