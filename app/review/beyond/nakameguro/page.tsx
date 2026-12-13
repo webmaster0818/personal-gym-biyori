@@ -2,31 +2,25 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
-import StoreGmapBox from "@/components/StoreGmapBox";
 import StorePrice from "@/components/StorePrice";
-import StoreJsonLd from "@/components/StoreJsonLd";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
   title: "BEYOND 中目黒店の口コミ・評判",
   description:
-    "BEYOND 中目黒店の口コミ・評判をご紹介します。住所・アクセス・営業時間などの基本情報と、利用者の評価の傾向をご説明します。",
+    "BEYOND 中目黒店について、公式の店舗一覧に掲載がないこと（2026年12月13日確認）と、BEYONDの公式サイトに掲載されている料金をまとめています。",
 };
 
 /* ---------- 基本情報 ---------- */
 const basicInfo = [
-  { label: "店舗名", value: "BEYOND 中目黒店" },
-  { label: "エリア", value: "東京都目黒区上目黒（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間（ブランド標準）", value: "10:00〜22:00（店舗により異なります。公式サイトでご確認ください）" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "公式の店舗一覧（2026年12月13日確認）に中目黒店の掲載はありません。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。" },
+  { label: "確認先", value: "BEYOND 公式サイト https://beyond-gym.com/（トップの店舗一覧）（2026年12月13日確認）" },
 ];
 
 /* ---------- FAQ ---------- */
 const faqItems = [
-  { q: "BEYOND中目黒店の料金はいくらですか？", a: "回数券制で、STANDARD 10プラン（10回）が96,800円（税込）が目安です。入会金は無料です。最新の料金は公式サイトでご確認ください。" },
-  { q: "BEYOND中目黒店の営業時間を教えてください。", a: "10:00〜22:00です。最新情報は公式サイトでご確認ください。" },
-  { q: "BEYOND中目黒店のトレーナーの特徴を教えてください。", a: "ボディメイクコンテストの入賞経験者や有資格者のトレーナーが在籍しています。目標達成に向けた丁寧なサポートが特徴です。" },
-  { q: "BEYOND中目黒店は入会金がかかりますか？", a: "いいえ、BEYONDは全店舗入会金無料です。コース料金のみでパーソナルトレーニングを始められます。" },
+  { q: "BEYONDに中目黒店はありますか？", a: "公式の店舗一覧（2026年12月13日確認）に中目黒店の掲載はありません。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。" },
+  { q: "BEYONDの料金はいくらですか？", a: "回数券はSTANDARD 10（10回）102,300円・ACHIEVE 20（20回）187,000円・BEYOND 30（30回）264,000円、食事管理付きのライフプランニングコースは16回290,400円・24回435,600円です（いずれも税込）。月額のマンスリー（月2回17,600円〜）は、これらのコース終了後の継続プランです。入会金は全コース無料です（公式料金ページ・2026年12月13日確認。北海道の店舗は一部料金形態が異なると記載されています）。" },
 ];
 
 const faqJsonLd = {
@@ -50,7 +44,6 @@ export default function StorePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <StoreJsonLd k="beyond/nakameguro" storeName="BEYOND 中目黒店" brandSlug="beyond" brandName="BEYOND" pageUrl="https://personal-gym-biyori.com/review/beyond/nakameguro/" mapsSearchUrl="https://www.google.com/maps/search/BEYOND+中目黒店" />
       <Breadcrumb
         items={[
           { name: "口コミ・レビュー", href: "/#ranking" },
@@ -65,7 +58,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           BEYOND 中目黒店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
         <p className="text-sm mb-6">
           <a href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">
             BEYOND の公式サイトはこちら
@@ -97,38 +90,17 @@ export default function StorePage() {
           <a href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="noopener noreferrer nofollow" className="inline-block bg-orange-500 text-white font-bold py-3 px-8 rounded-lg hover:bg-orange-600 transition-colors text-sm">無料カウンセリングを予約する</a>
         </div>
 
-        {/* ---------- Google Map エリア ---------- */}
-        <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">
-            アクセス・地図
-          </h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">
-              BEYOND 中目黒店の所在地をGoogleマップで確認できます。
-            </p>
-            <a
-              href="https://www.google.com/maps/search/BEYOND+中目黒店"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors"
-            >
-              Googleマップで見る
-            </a>
-          </div>
-        </section>
-
         {/* ---------- 口コミ概要 ---------- */}
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">
             店舗の概要
           </h2>
           <p className="text-gray-700 leading-relaxed">
-            BEYOND中目黒店は中目黒駅から徒歩5分の場所にある店舗です。目黒区の落ち着いたエリアで、プライベート感のあるトレーニング環境が特徴です。食事指導の質も高く、総合的な体づくりが可能です。
+            公式の店舗一覧（2026年12月13日確認）に中目黒店の掲載はありません。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。
           </p>
         </section>
                 
         <StorePrice brandSlug="beyond" brandName="BEYOND" />
-<StoreGmapBox k="beyond/nakameguro" storeName="BEYOND 中目黒店" brandSlug="beyond" brandName="BEYOND" mapsSearchUrl="https://www.google.com/maps/search/BEYOND+中目黒店" />
 
 
         {/* ---------- FAQ ---------- */}

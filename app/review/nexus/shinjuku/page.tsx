@@ -2,31 +2,25 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
-import StoreGmapBox from "@/components/StoreGmapBox";
 import StorePrice from "@/components/StorePrice";
-import StoreJsonLd from "@/components/StoreJsonLd";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
   title: "Nexusジム 新宿店の口コミ・評判",
   description:
-    "Nexusジム 新宿店の口コミ・評判をご紹介します。住所・アクセス・営業時間などの基本情報と、利用者の評価の傾向をご説明します。",
+    "Nexusジム 新宿店について、公式の店舗一覧に掲載がないこと（2026年12月13日確認）と、Nexusジムの公式サイトに掲載されている料金をまとめています。",
 };
 
 /* ---------- 基本情報 ---------- */
 const basicInfo = [
-  { label: "店舗名", value: "Nexusジム 新宿店" },
-  { label: "エリア", value: "東京都新宿区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "公式の店舗一覧（2026年12月13日確認）に新宿店の掲載はありません。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。" },
+  { label: "確認先", value: "Nexusジム 公式サイト https://nexus-gym.com/（店舗一覧）（2026年12月13日確認）" },
 ];
 
 /* ---------- FAQ ---------- */
 const faqItems = [
-  { q: "Nexusジム新宿店の料金はいくらですか？", a: "Nexusジムはコースにより料金が異なります。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "Nexusジム新宿店の最寄駅はどこですか？", a: "新宿駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
-  { q: "Nexusジム新宿店のトレーナーの特徴を教えてください。", a: "資格を持つ専門トレーナーがマンツーマンで指導します。目標に合わせた個別プログラムの作成が特徴です。" },
-  { q: "Nexusジム新宿店は体験トレーニングがありますか？", a: "はい、体験トレーニングを実施しています。詳細や予約は公式サイトでご確認ください。" },
+  { q: "Nexusジムに新宿店はありますか？", a: "公式の店舗一覧（2026年12月13日確認）に新宿店の掲載はありません。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。" },
+  { q: "Nexusジムの料金はいくらですか？", a: "マンツーマンはライトコース（30分）月4回18,000円〜、ベーシックコース（60分）月4回34,000円〜、セミパーソナルコース（60分）は1人あたり月2回11,000円〜です（いずれも税込）。入会金は東日本55,000円・西日本33,000円（税込）で、無料体験当日の入会で東日本15,000円・西日本10,000円（西日本のライトコースは15,000円）です。各コースとも原則2ヶ月の継続が必要です（公式料金表・2026年12月13日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -49,7 +43,6 @@ export default function StorePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <StoreJsonLd k="nexus/shinjuku" storeName="Nexusジム 新宿店" brandSlug="nexus" brandName="Nexusジム" pageUrl="https://personal-gym-biyori.com/review/nexus/shinjuku/" mapsSearchUrl="https://www.google.com/maps/search/Nexus+ジム+新宿店" />
       <Breadcrumb
         items={[
           { name: "口コミ・レビュー", href: "/#ranking" },
@@ -63,7 +56,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           Nexusジム 新宿店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
         <p className="text-sm mb-6">
           <a href="https://t.felmat.net/fmcl?ak=S7941C.1.L119607K.A132329L" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">
             Nexusジム の公式サイトはこちら
@@ -94,35 +87,15 @@ export default function StorePage() {
           <a href="https://t.felmat.net/fmcl?ak=S7941C.1.L119607K.A132329L" target="_blank" rel="noopener noreferrer nofollow" className="inline-block bg-orange-500 text-white font-bold py-3 px-8 rounded-lg hover:bg-orange-600 transition-colors text-sm">無料カウンセリングを予約する</a>
         </div>
 
-        <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">
-            アクセス・地図
-          </h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">
-              Nexusジム 新宿店の所在地をGoogleマップで確認できます。
-            </p>
-            <a
-              href="https://www.google.com/maps/search/Nexus+ジム+新宿店"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors"
-            >
-              Googleマップで見る
-            </a>
-          </div>
-        </section>
-
 
                 
         <StorePrice brandSlug="nexus" brandName="Nexusジム" />
-<StoreGmapBox k="nexus/shinjuku" storeName="Nexusジム 新宿店" brandSlug="nexus" brandName="Nexusジム" mapsSearchUrl="https://www.google.com/maps/search/Nexus+ジム+新宿店" />
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">
             店舗の概要
           </h2>
           <p className="text-gray-700 leading-relaxed">
-            Nexusジム新宿店は新宿駅から徒歩5分というアクセスの良さが特徴のパーソナルジムです。
+            公式の店舗一覧（2026年12月13日確認）に新宿店の掲載はありません。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。
           </p>
         </section>
 

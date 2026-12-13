@@ -2,29 +2,23 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import ReviewSummary from "@/components/ReviewSummary";
-import StoreGmapBox from "@/components/StoreGmapBox";
 import StorePrice from "@/components/StorePrice";
-import StoreJsonLd from "@/components/StoreJsonLd";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
   title: "VASE 目黒店の口コミ・評判",
   description:
-    "VASE 目黒店の口コミ・評判をご紹介します。住所・アクセス・営業時間などの基本情報と、利用者の評価の傾向をご説明します。",
+    "VASE 目黒店について、公式の店舗一覧に掲載がないこと（2026年12月13日確認）と、VASEの公式サイトに掲載されている料金をまとめています。",
 };
 
 const basicInfo = [
-  { label: "店舗名", value: "VASE 目黒店" },
-  { label: "エリア", value: "東京都目黒区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "公式の掲載状況", value: "公式の店舗一覧（2026年12月13日確認）に目黒店の掲載はありません。公式の店舗一覧に掲載されているのは、藤沢店・八王子店・亀戸店の3店舗です。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。" },
+  { label: "確認先", value: "VASE 公式サイト https://personal-gym-vase.com/（店舗一覧）（2026年12月13日確認）" },
 ];
 
 const faqItems = [
-  { q: "VASE目黒店の料金はいくらですか？", a: "VASEはコースにより料金が異なります。月額30,000円〜が目安です。最新の料金プランは公式サイトでご確認ください。" },
-  { q: "VASE目黒店の最寄駅はどこですか？", a: "目黒駅から徒歩約5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
-  { q: "VASE目黒店は初心者でも大丈夫ですか？", a: "はい、初心者の方も利用できます。フォームの基礎から丁寧に指導するため、運動経験がなくても安心して始められます。" },
-  { q: "VASE目黒店は体験トレーニングがありますか？", a: "はい、無料カウンセリング・体験トレーニングが用意されています。公式サイトから予約できます。" },
+  { q: "VASEに目黒店はありますか？", a: "公式の店舗一覧（2026年12月13日確認）に目黒店の掲載はありません。公式の店舗一覧に掲載されているのは、藤沢店・八王子店・亀戸店の3店舗です。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。" },
+  { q: "VASEの料金はいくらですか？", a: "月額制は月4回32,000円・月6回45,000円・月8回56,000円、回数券は5回45,000円・10回85,000円・15回120,000円です（いずれも税込・1回60分）。月額制の最低契約期間は3ヶ月です。入会金は20,000円（税込）で、無料体験の当日に入会する場合は無料です（公式サイト・2026年12月13日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -45,7 +39,6 @@ export default function StorePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <StoreJsonLd k="vase/meguro" storeName="VASE 目黒店" brandSlug="vase" brandName="VASE" pageUrl="https://personal-gym-biyori.com/review/vase/meguro/" mapsSearchUrl="https://www.google.com/maps/search/VASE+目黒店" />
       <Breadcrumb
         items={[
           { name: "口コミ・レビュー", href: "/#ranking" },
@@ -57,7 +50,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">VASE 目黒店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
         <p className="text-sm mb-6">
           <a href="https://t.felmat.net/fmcl?ak=I94614.1.91387816.Q136169A" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">VASE の公式サイトはこちら</a>
         </p>
@@ -83,24 +76,15 @@ export default function StorePage() {
         </div>
 
         <section className="mb-10">
-          <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">アクセス・地図</h2>
-          <div className="bg-gray-100 rounded-lg p-8 text-center">
-            <p className="text-gray-600 mb-4">VASE 目黒店の所在地をGoogleマップで確認できます。</p>
-            <a href="https://www.google.com/maps/search/VASE+目黒店" target="_blank" rel="noopener noreferrer" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Googleマップで見る</a>
-          </div>
-        </section>
-
-        <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            VASE目黒店は目黒駅から徒歩圏内にあるパーソナルジムです。
+            公式の店舗一覧（2026年12月13日確認）に目黒店の掲載はありません。公式の店舗一覧に掲載されているのは、藤沢店・八王子店・亀戸店の3店舗です。当サイトでは、この店舗の所在地・営業時間・アクセスを公式サイトで確認できていないため掲載していません。
           </p>
         </section>
 
 
                 
         <StorePrice brandSlug="vase" brandName="VASE" />
-<StoreGmapBox k="vase/meguro" storeName="VASE 目黒店" brandSlug="vase" brandName="VASE" mapsSearchUrl="https://www.google.com/maps/search/VASE+目黒店" />
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">よくある質問</h2>
           <div className="space-y-4">
