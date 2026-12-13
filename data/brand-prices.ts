@@ -143,8 +143,8 @@ export const BRAND_PRICES: BrandPrice[] = [
     price: "マンスリー 月2回17,600円・月4回35,200円・月8回69,300円／回数券10回102,300円・20回187,000円・30回264,000円／ライフプランニング16回290,400円・24回435,600円（すべて税込）",
     kind: "月額制", lowest: 17600, entry: "全コース0円",
     officialUrl: "https://beyond-gym.com/price/", area: "全国（公式に「北海道の店舗は一部料金形態が異なります」の注記）",
-    note: "マンスリーは、回数券またはライフプランニングコースの終了後に申し込む継続コースです（公式料金ページ・2026年10月26日確認）。",
-    checkedOn: "2026年10月26日",
+    note: "マンスリーは、回数券またはライフプランニングコースの終了後に申し込む継続コースです（公式料金ページ・2026年12月13日確認）。",
+    checkedOn: "2026年12月13日",
   },
   {
     slug: "undeux-life", name: "UNDEUX SUPERBODY LIFE",
@@ -218,9 +218,9 @@ export const BRAND_PRICES: BrandPrice[] = [
     slug: "vase", name: "VASE（ベイス）パーソナルジム",
     price: "月額 月4回32,000円・月6回45,000円・月8回56,000円／回数券5回45,000円・10回85,000円・15回120,000円（すべて税込・60分）",
     kind: "月額制", lowest: 32000, entry: "20,000円（税込）／体験当日入会で0円",
-    officialUrl: "https://personal-gym-vase.com/", area: "藤沢・八王子・亀戸（公式の店舗一覧・2026年10月26日確認）",
+    officialUrl: "https://personal-gym-vase.com/", area: "藤沢・八王子・亀戸（公式の店舗一覧・2026年12月13日確認）",
     note: "月額制の最低契約期間は3ヶ月です。月額の有効期限は1ヶ月で、繰り越しはできません。",
-    checkedOn: "2026年10月26日",
+    checkedOn: "2026年12月13日",
   },
   {
     slug: "katagiri", name: "かたぎり塾",
@@ -333,7 +333,7 @@ export const BRAND_PRICES: BrandPrice[] = [
     kind: "コース制", lowest: 211200, entry: "通常50,000円（税抜）／キャンペーンで25,000円（税抜・税込27,500円）",
     officialUrl: "https://www.last-style.com/ikebukuro/", area: "池袋東口（東京）・新宿代々木店ページあり",
     note: "料金は池袋東口本店・新宿代々木店ページの料金表（画像）の掲載値です。16回の総額は1回単価から当サイトで計算しました。8回コースは料金の記載がありません。以前掲載していた12回・20回コースは公式に記載がないため削除しました（2026年10月27日確認）。",
-    checkedOn: "2026年10月27日",
+    checkedOn: "2026年12月13日",
   },
   {
     slug: "fis-ladys-dummy", name: "", price: "", kind: "未公表", lowest: null, entry: "", officialUrl: null, area: "",
@@ -382,8 +382,8 @@ export const BRAND_PRICES: BrandPrice[] = [
     slug: "rita-style", name: "RITA STYLE",
     price: "週1回 1ヶ月4回97,680円・2ヶ月8回151,580円・3ヶ月12回205,480円／週2回 2ヶ月16回259,380円・3ヶ月24回345,290円・6ヶ月48回646,800円（いずれも入会金込みの総額・税込）／卒業後 メンテナンス月21,560〜64,680円・平日通い放題29,800円",
     kind: "コース制", lowest: 97680, entry: "43,780円（コースにより0円。上記総額に含む）",
-    officialUrl: "https://rita-style.co.jp/price/", area: "福岡・熊本・鹿児島・長崎・岡山（公式トップ・特定商取引法の表記は7店舗、店舗一覧の掲載は4店舗・2026年11月12日確認）",
-    checkedOn: "2026年10月27日",
+    officialUrl: "https://rita-style.co.jp/price/", area: "福岡・熊本・鹿児島・長崎・岡山（特定商取引法の表記〈2026年11月12日確認〉と公式トップの表記は7店舗、店舗一覧の掲載は4店舗〈博多・熊本上通・天神大名・小倉魚町〉・2026年12月13日確認）",
+    checkedOn: "2026年12月13日",
   },
   {
     slug: "outline", name: "OUTLINE",
@@ -478,7 +478,7 @@ export const BRAND_PRICES: BrandPrice[] = [
     kind: "月額制", lowest: 18000, lowestLabel: "マンツーマン", entry: "東日本55,000円・西日本33,000円（税込）／無料体験当日の入会で東日本15,000円・西日本10,000円（西日本のライトコースは15,000円）",
     officialUrl: "https://nexus-gym.com/new_lp/include-parts/price.html", area: "東京都・神奈川県・大阪府・愛知県・福岡県・埼玉県・群馬県・栃木県（公式の店舗一覧）",
     note: "最安プランの集計には、マンツーマンのライトコース（30分・月4回18,000円）を使っています。月額だけで見ると、公式料金表ではセミパーソナル（60分・月2回11,000円・1人分）がもっとも低い金額です（2026年11月2日確認）。各コースとも原則2ヶ月の継続が必要です。特定商取引法の表記には「入会金15,000円・60分月4回コース29,800円」と記載されており、料金表の金額と異なります（公式料金表・2026年10月29日確認）。",
-    checkedOn: "2026年11月2日",
+    checkedOn: "2026年12月13日",
   },
   {
     slug: "carat", name: "Carat",

@@ -22,7 +22,7 @@ const basicInfo = [
 
 /* ---------- FAQ ---------- */
 const faqItems = [
-  { q: "BEYOND梅田店の料金はいくらですか？", a: "回数券制で、STANDARD 10プラン（10回）が96,800円（税込）が目安です。入会金は無料です。最新の料金は公式サイトでご確認ください。" },
+  { q: "BEYOND梅田店の料金はいくらですか？", a: "回数券はSTANDARD 10（10回）102,300円・ACHIEVE 20（20回）187,000円・BEYOND 30（30回）264,000円、食事管理付きのライフプランニングコースは16回290,400円・24回435,600円です（いずれも税込）。月額のマンスリー（月2回17,600円〜）は、これらのコース終了後の継続プランです。入会金は全コース無料です（公式料金ページ・2026年12月13日確認。北海道の店舗は一部料金形態が異なると記載されています）。" },
   { q: "BEYOND梅田店の営業時間を教えてください。", a: "10:00〜22:00です。最新情報は公式サイトでご確認ください。" },
   { q: "BEYOND梅田店へのアクセスを教えてください。", a: "JR大阪駅・各線梅田駅から徒歩約5分です。地下街を利用すれば雨の日でも通いやすい立地です。" },
   { q: "BEYOND梅田店は初心者でも大丈夫ですか？", a: "はい、初心者の方も利用できます。トレーナーが個々のレベルに合わせてメニューを組むため、運動経験がなくても安心して始められます。" },
@@ -64,7 +64,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           BEYOND 梅田店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
         <p className="text-sm mb-6">
           <a href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">
             BEYOND の公式サイトはこちら

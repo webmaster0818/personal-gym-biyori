@@ -22,7 +22,7 @@ const basicInfo = [
 
 /* ---------- FAQ ---------- */
 const faqItems = [
-  { q: "BEYOND横浜店の料金はいくらですか？", a: "回数券制で、STANDARD 10プラン（10回）が96,800円（税込）が目安です。入会金は無料です。最新の料金は公式サイトでご確認ください。" },
+  { q: "BEYOND横浜店の料金はいくらですか？", a: "回数券はSTANDARD 10（10回）102,300円・ACHIEVE 20（20回）187,000円・BEYOND 30（30回）264,000円、食事管理付きのライフプランニングコースは16回290,400円・24回435,600円です（いずれも税込）。月額のマンスリー（月2回17,600円〜）は、これらのコース終了後の継続プランです。入会金は全コース無料です（公式料金ページ・2026年12月13日確認。北海道の店舗は一部料金形態が異なると記載されています）。" },
   { q: "BEYOND横浜店の営業時間を教えてください。", a: "10:00〜22:00です。最新情報は公式サイトでご確認ください。" },
   { q: "BEYOND横浜店へのアクセスを教えてください。", a: "JR横浜駅から徒歩約5分です。東急東横線・みなとみらい線からもアクセス可能です。" },
   { q: "BEYOND横浜店で食事指導は受けられますか？", a: "はい、ライフプランニングコースでは食事指導が含まれています。回数券プランでもトレーニング時に食事アドバイスを受けられます。" },
@@ -64,7 +64,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           BEYOND 横浜店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年4月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
         <p className="text-sm mb-6">
           <a href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">
             BEYOND の公式サイトはこちら

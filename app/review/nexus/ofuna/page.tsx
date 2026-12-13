@@ -18,7 +18,7 @@ const basicInfo = [
   { label: "住所", value: "〒247-0006 神奈川県横浜市栄区笠間2丁目20-7 K.C笠間1階" },
   { label: "営業時間", value: "8:00〜22:00" },
   { label: "電話番号", value: "050-1790-8499" },
-  { label: "料金帯", value: "月額19,800円〜（目安・最新情報は公式サイトでご確認ください）" },
+  { label: "料金帯", value: "ライトコース（30分）月4回18,000円〜（税込・2026年12月13日 公式料金表で確認）" },
 ];
 
 // 目的・悩み別の向き不向き（公開情報にもとづく一般的な整理）
@@ -51,13 +51,13 @@ const goalGuide = [
 ];
 
 const faqItems = [
-  { q: "Nexusジム大船店の料金はいくらですか？", a: "Nexusジムは月額19,800円〜の格安パーソナルとされています。プランや入会金、大船店のキャンペーンの有無を含む最新の料金は公式サイトでご確認ください。" },
+  { q: "Nexusジム大船店の料金はいくらですか？", a: "マンツーマンはライトコース（30分）月4回18,000円〜、ベーシックコース（60分）月4回34,000円〜、セミパーソナルコース（60分）は1人あたり月2回11,000円〜です（いずれも税込）。入会金は東日本55,000円・西日本33,000円（税込）で、無料体験当日の入会で東日本15,000円・西日本10,000円（西日本のライトコースは15,000円）です。各コースとも原則2ヶ月の継続が必要です（公式料金表・2026年12月13日確認）。" },
   { q: "Nexusジム大船店の場所・アクセスを教えてください。", a: "神奈川県横浜市栄区笠間2丁目20-7 K.C笠間1階にあり、JR大船駅から徒歩約5分です。詳しい行き方はGoogleマップでご確認ください。" },
   { q: "Nexusジム大船店の営業時間を教えてください。", a: "8:00〜22:00です。朝から夜まで幅広い時間帯でトレーニングが可能です。最新の営業時間・定休日は公式サイトでご確認ください。" },
   { q: "Nexusジム大船店は初心者でも大丈夫ですか？", a: "はい。初心者の方も利用できます。指導内容は無料カウンセリング・体験で確認できます。" },
   { q: "Nexusジム大船店の体験・カウンセリングはありますか？", a: "無料カウンセリング・体験トレーニングが用意されています。実際の指導内容やジムの雰囲気を確認してから入会を検討できます。予約は公式サイトから可能です。" },
   { q: "Nexusジム大船店は女性も通えますか？", a: "はい。Nexusジムは完全個室でのマンツーマン指導のため、他の会員と顔を合わせにくい環境です。詳しい設備は公式サイトでご確認ください。" },
-  { q: "Nexusジム大船店の退会に違約金はかかりますか？", a: "Nexusジムは月額制のため、基本的に違約金はないとされています。退会の申告時期など詳細は入会時・公式サイトでご確認ください。" },
+  { q: "Nexusジム大船店の退会に違約金はかかりますか？", a: "公式料金表には、各コースとも原則2ヶ月の継続が必要と記載されています。途中退会時の扱いは、入会前に特定商取引法に基づく表記と契約書面でご確認ください（2026年12月13日確認）。" },
   { q: "Nexusジム大船店の口コミ・評判を教えてください。", a: "最新の口コミや評点はGoogleマップでご確認いただけます。当サイトでは、出典を確認できない口コミの要約は掲載していません。" },
 ];
 
@@ -113,17 +113,17 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">Nexusジム 大船店の口コミ・評判｜料金・アクセスの解説</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年7月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
 
         <p className="text-gray-700 leading-relaxed mb-6">
-          Nexusジム大船店は、<span className="font-bold bg-yellow-100 px-0.5">JR大船駅から徒歩約5分</span>（神奈川県横浜市栄区笠間）にある<span className="font-bold bg-yellow-100 px-0.5">格安・月額制</span>のパーソナルジムです。<span className="font-bold bg-yellow-100 px-0.5">月額19,800円〜</span>の料金目安と、8:00〜22:00の通いやすい営業時間が特徴です。本記事では、大船店の基本情報・料金目安・向いている人をご説明します。
+          Nexusジム大船店は、<span className="font-bold bg-yellow-100 px-0.5">JR大船駅から徒歩約5分</span>（神奈川県横浜市栄区笠間）にある<span className="font-bold bg-yellow-100 px-0.5">格安・月額制</span>のパーソナルジムです。<span className="font-bold bg-yellow-100 px-0.5">ライトコース（30分）月4回18,000円（税込）〜</span>の料金目安と、8:00〜22:00の通いやすい営業時間が特徴です。本記事では、大船店の基本情報・料金目安・向いている人をご説明します。
         </p>
 
         <div className="rounded-xl border border-teal-200 bg-teal-50/60 p-5 mb-10">
           <h2 className="font-bold text-gray-900 mb-3">Nexusジム大船店が適している方</h2>
           <ul className="space-y-1.5 text-sm text-gray-700">
             <li>・<strong>大船・栄区で駅近</strong>のパーソナルジムを探している方に向いています（JR大船駅 徒歩約5分）</li>
-            <li>・<strong>費用を抑えて</strong>パーソナル指導を試したい方に向いています（月額19,800円〜の目安・月額制）</li>
+            <li>・<strong>費用を抑えて</strong>パーソナル指導を試したい方に向いています（ライトコース30分 月4回18,000円〜・税込・月額制）</li>
             <li>・<strong>朝や夜</strong>にも通いたい方に向いています（営業8:00〜22:00）</li>
             <li>・本格的な筋肥大や充実した設備を重視する方は、目的に合うかどうかをカウンセリングでご確認ください</li>
             <li>・料金・入会金・キャンペーンは変動するため、<strong>公式サイトでご確認ください</strong></li>
@@ -136,7 +136,7 @@ export default function StorePage() {
           <dl className="divide-y divide-gray-100 border border-gray-200 rounded-lg overflow-hidden text-sm">
             <div className="px-4 py-3">
               <dt className="font-bold text-gray-800">Q. 料金を教えてください。</dt>
-              <dd className="text-gray-700 mt-1 leading-relaxed">Nexusジムは月額19,800円〜の格安パーソナルとされています。プラン・入会金の詳細は<a href="#pricing" className="text-teal-600 underline">料金の目安</a>でご説明しています（最新情報は公式サイトでご確認ください）。</dd>
+              <dd className="text-gray-700 mt-1 leading-relaxed">Nexusジムはライトコース（30分）月4回18,000円（税込）から通える月額制のパーソナルジムです。プラン・入会金の詳細は<a href="#pricing" className="text-teal-600 underline">料金の目安</a>でご説明しています（最新情報は公式サイトでご確認ください）。</dd>
             </div>
             <div className="px-4 py-3">
               <dt className="font-bold text-gray-800">Q. 場所・アクセスを教えてください。</dt>
@@ -184,7 +184,7 @@ export default function StorePage() {
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">月4回プラン</td><td className="px-4 py-3 text-gray-700">週1回ペース</td><td className="px-4 py-3 text-gray-700">月額19,800円〜</td></tr>
+                <tr className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">月4回プラン</td><td className="px-4 py-3 text-gray-700">週1回ペース</td><td className="px-4 py-3 text-gray-700">ライトコース（30分）月4回18,000円（税込）〜</td></tr>
                 <tr className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">月8回プラン</td><td className="px-4 py-3 text-gray-700">週2回ペース</td><td className="px-4 py-3 text-gray-700">月額34,800円前後</td></tr>
                 <tr className="border-b border-gray-100"><td className="px-4 py-3 font-medium text-gray-800">入会金</td><td className="px-4 py-3 text-gray-700">-</td><td className="px-4 py-3 text-gray-700">要確認（キャンペーンで変動）</td></tr>
               </tbody>

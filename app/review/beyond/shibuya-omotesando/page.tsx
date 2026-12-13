@@ -28,7 +28,7 @@ const basicInfo = [
 /* ---------- FAQ ---------- */
 const faqItems = [
   { q: "BEYOND渋谷表参道店はどこにありますか？", a: "公式サイトの店舗ページでは、所在地は東京都渋谷区渋谷2丁目10-9 210野村ビル B1F、アクセスは「渋谷駅B5出口から徒歩5分／表参道駅から徒歩8分」と案内されています（2026年11月5日確認）。" },
-  { q: "BEYOND渋谷表参道店の料金はいくらですか？", a: "公式サイトの店舗ページでは、回数券のSTANDARD 10（10回）が102,300円（税込）と案内されています（2026年11月5日確認）。入会金は全コース無料です。最新の料金は公式サイトでご確認ください。" },
+  { q: "BEYOND渋谷表参道店の料金はいくらですか？", a: "回数券はSTANDARD 10（10回）102,300円・ACHIEVE 20（20回）187,000円・BEYOND 30（30回）264,000円、食事管理付きのライフプランニングコースは16回290,400円・24回435,600円です（いずれも税込）。月額のマンスリー（月2回17,600円〜）は、これらのコース終了後の継続プランです。入会金は全コース無料です（公式料金ページ・2026年12月13日確認。北海道の店舗は一部料金形態が異なると記載されています）。" },
   { q: "BEYOND渋谷表参道店の営業時間を教えてください。", a: "公式サイトの店舗ページでは、営業時間は10:00〜22:00、定休日はなしと案内されています（2026年11月5日確認）。" },
   { q: "BEYOND渋谷表参道店は入会金がかかりますか？", a: "いいえ、BEYONDの公式料金ページでは全コース入会金無料と案内されています。" },
 ];
@@ -67,7 +67,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           BEYOND 渋谷表参道店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年11月5日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
         <p className="text-sm mb-6">
           <a href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">
             BEYOND の公式サイトはこちら
