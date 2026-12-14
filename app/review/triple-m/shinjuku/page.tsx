@@ -35,8 +35,8 @@ const faqJsonLd = {
 
 const relatedStores = [
   { name: "スターライトフィットネス", href: "/review/starlight/" },
-  { name: "NINE 新宿店", href: "/review/nine/shinjuku/" },
-  { name: "LEADING 新宿店", href: "/review/leading/shinjuku/" },
+  { name: "NINE（ブランドページ）", href: "/review/nine/" },
+  { name: "LEADING（ブランドページ）", href: "/review/leading/" },
   { name: "リアルボディ（新宿で探す方へ）", href: "/review/real-body/shinjuku/" },
   { name: "4Fのパーソナルジム（新宿で探す方へ）", href: "/review/4f-gym/shinjuku/" },
 ];
