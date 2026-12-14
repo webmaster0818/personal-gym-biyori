@@ -4,6 +4,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 import ReviewSummary from "@/components/ReviewSummary";
 import GymCta from "@/components/GymCta";
+import MoshimoText from "@/components/MoshimoText";
 
 export const metadata: Metadata = {
   title: "ハコジムの口コミ・評判｜料金・メリット・デメリットを解説",
@@ -191,6 +192,7 @@ export default function HakogymReview() {
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">ハコジムが気になった方へ</h2>
           <p className="text-teal-100 text-sm mb-6">最寄りの店舗と料金プランは、公式サイトにてご確認ください。</p>
+          <MoshimoText id="hakogym" label="公式サイト" />
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングに戻る</Link>
         </section>
 

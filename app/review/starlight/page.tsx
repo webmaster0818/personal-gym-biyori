@@ -4,6 +4,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 import ReviewSummary from "@/components/ReviewSummary";
 import GymCta from "@/components/GymCta";
+import MoshimoText from "@/components/MoshimoText";
 
 export const metadata: Metadata = {
   title: "スターライトフィットネスの口コミ・評判｜料金・メリット・デメリットの解説",
@@ -194,6 +195,7 @@ export default function StarlightReview() {
         <section className="bg-teal-500 text-white rounded-xl p-8 text-center mb-10">
           <h2 id="s8" className="text-xl font-bold mb-3">スターライトフィットネスが気になった方へ</h2>
           <p className="text-teal-100 text-sm mb-6">初回限定の60分無料体験で、設備とプランをご確認ください。</p>
+          <MoshimoText id="starlight" label="公式サイト（無料体験の申し込み）" />
           <Link href="/#ranking" className="inline-block bg-white text-teal-600 font-bold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition-colors text-sm">ランキングに戻る</Link>
         </section>
 
