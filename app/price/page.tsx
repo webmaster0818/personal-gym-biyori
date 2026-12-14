@@ -8,9 +8,9 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: `パーソナルジムの料金を60ブランド実査【${FEE_SURVEYED_MONTH}】公式サイトの掲載額一覧`,
+  title: `パーソナルジムの料金を${BRAND_PRICES.length}ブランド実査【${FEE_SURVEYED_MONTH}】公式サイトの掲載額一覧`,
   description:
-    `パーソナルジム60ブランドの公式サイトを1件ずつ確認し、掲載されている金額のみを転記しています（${FEE_SURVEYED_AT}実査）。月額制・コース制・都度払いに分けて安い順に掲載し、入会金と公式ページのリンクも併記しています。金額を公式サイトで確認できない${BRAND_PRICES.filter((b) => b.kind === "未公表").length}ブランドは、推定せず「公表していない」と記載しています。`,
+    `パーソナルジム${BRAND_PRICES.length}ブランドの公式サイトを1件ずつ確認し、掲載されている金額のみを転記しています（${feeCheckedRange()}に確認）。月額制・コース制・都度払いに分けて安い順に掲載し、入会金と公式ページのリンクも併記しています。金額を公式サイトで確認できない${BRAND_PRICES.filter((b) => b.kind === "未公表").length}ブランドは、推定せず「公表していない」と記載しています。`,
   alternates: { canonical: "/price/" },
 };
 
@@ -109,7 +109,7 @@ export default function PricePage() {
               ブランド別の公表料金（{BRAND_PRICES.length}ブランドを公式サイトで実査）
             </h2>
             <p className="text-sm text-gray-700 leading-relaxed mb-3">
-              {FEE_SURVEYED_AT}に、{BRAND_PRICES.length}ブランドすべての公式サイトを1件ずつ確認し、
+              {FEE_SURVEYED_AT}以降、{BRAND_PRICES.length}ブランドすべての公式サイトを1件ずつ確認し、
               <strong>掲載されている金額のみ</strong>を転記しました。{RECHECK && `その後、${RECHECK.n}ブランドは${RECHECK.range}に料金を再確認しています。`}各行の「公式」のリンク先が、その金額を掲載しているページで、各行に料金の確認日を記載しています。
               公式サイトで金額が公表されていないブランドは、推定で補完せず
               <strong>「公表していない」と記載しています</strong>（{unpublished.length}ブランド）。
