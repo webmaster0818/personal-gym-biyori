@@ -14,14 +14,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "Nexusジム 赤坂店" },
-  { label: "エリア", value: "東京都港区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
+  { label: "住所", value: "〒107-0052 東京都港区赤坂8-12-16NOZY赤坂601（公式の店舗ページ・2026年12月14日確認）" },
+  { label: "公式の店舗名", value: "乃木坂・赤坂店" },
+  { label: "営業時間", value: "7:00〜23:00（不定休）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
 const faqItems = [
   { q: "Nexusジム赤坂店の料金はいくらですか？", a: "マンツーマンはライトコース（30分）月4回18,000円〜、ベーシックコース（60分）月4回34,000円〜、セミパーソナルコース（60分）は1人あたり月2回11,000円〜です（いずれも税込）。入会金は東日本55,000円・西日本33,000円（税込）で、無料体験当日の入会で東日本15,000円・西日本10,000円（西日本のライトコースは15,000円）です。各コースとも原則2ヶ月の継続が必要です（公式料金表・2026年12月13日確認）。" },
-  { q: "Nexusジム赤坂店の最寄駅はどこですか？", a: "赤坂駅から徒歩5分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "Nexusジム赤坂店の場所を教えてください。", a: "公式の店舗ページでは、所在地は〒107-0052 東京都港区赤坂8-12-16NOZY赤坂601と案内されています（2026年12月14日確認）。駅からの所要時間は公式サイトに記載がないため、当サイトでは掲載していません。Googleマップなどでご確認ください。" },
   { q: "Nexusジム赤坂店のトレーナーの特徴を教えてください。", a: "資格を持つ専門トレーナーがマンツーマンで指導します。目標に合わせた個別プログラムの作成が特徴です。" },
   { q: "Nexusジム赤坂店は体験トレーニングがありますか？", a: "はい、体験トレーニングを実施しています。詳細や予約は公式サイトでご確認ください。" },
 ];
@@ -61,7 +62,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">Nexusジム 赤坂店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月14日</p>
         <p className="text-sm mb-6">
           <a href={affiliateLink} target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">Nexusジム の公式サイトはこちら</a>
         </p>
@@ -97,7 +98,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            Nexusジム赤坂店は赤坂駅から徒歩5分の立地にあるパーソナルジムです。
+            Nexusジム赤坂店は、公式の店舗ページで所在地を東京都港区赤坂8-12-16NOZY赤坂601と案内しているパーソナルジムです（駅からの所要時間は公式サイトに記載がありません）。
           </p>
         </section>
 

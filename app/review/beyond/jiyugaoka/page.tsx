@@ -15,15 +15,16 @@ export const metadata: Metadata = {
 /* ---------- 基本情報 ---------- */
 const basicInfo = [
   { label: "店舗名", value: "BEYOND 自由が丘店" },
-  { label: "エリア", value: "東京都目黒区自由が丘（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間（ブランド標準）", value: "10:00〜22:00（店舗により異なります。公式サイトでご確認ください）" },
+  { label: "住所", value: "東京都目黒区自由が丘2丁目14-20 不二ビル 1F（公式の店舗ページ・2026年12月14日確認）" },
+  { label: "アクセス", value: "東急東横線、東急大井町線自由が丘駅正面口から徒歩3分" },
+  { label: "営業時間", value: "9:00〜22:00（定休日: 年中無休）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
 /* ---------- FAQ ---------- */
 const faqItems = [
   { q: "BEYOND自由が丘店の料金はいくらですか？", a: "回数券はSTANDARD 10（10回）102,300円・ACHIEVE 20（20回）187,000円・BEYOND 30（30回）264,000円、食事管理付きのライフプランニングコースは16回290,400円・24回435,600円です（いずれも税込）。月額のマンスリー（月2回17,600円〜）は、これらのコース終了後の継続プランです。入会金は全コース無料です（公式料金ページ・2026年12月13日確認。北海道の店舗は一部料金形態が異なると記載されています）。" },
-  { q: "BEYOND自由が丘店の営業時間を教えてください。", a: "10:00〜22:00です。最新情報は公式サイトでご確認ください。" },
+  { q: "BEYOND自由が丘店の営業時間を教えてください。", a: "公式の店舗ページでは、営業時間は9:00〜22:00、定休日は「年中無休」と案内されています（2026年12月14日確認）。最新情報は公式サイトでご確認ください。" },
   { q: "BEYOND自由が丘店のトレーナーの特徴を教えてください。", a: "公式のよくある質問では、全店舗にコンテスト出場者が在籍し、SSA・JBBF・BBJなどの大会で実績のあるトレーナーも在籍していると案内しています。担当トレーナーの経歴は、カウンセリングの際にご確認ください。" },
   { q: "BEYOND自由が丘店は入会金がかかりますか？", a: "いいえ、BEYONDは全店舗入会金無料です。コース料金のみでパーソナルトレーニングを始められます。" },
 ];
@@ -64,7 +65,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           BEYOND 自由が丘店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月14日</p>
         <p className="text-sm mb-6">
           <a href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+62ENL" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">
             BEYOND の公式サイトはこちら
@@ -122,7 +123,7 @@ export default function StorePage() {
             店舗の概要
           </h2>
           <p className="text-gray-700 leading-relaxed">
-            BEYOND自由が丘店は自由が丘駅から徒歩3分の立地にある店舗です。
+            BEYOND自由が丘店は、公式の店舗ページで「東急東横線、東急大井町線自由が丘駅正面口から徒歩3分」と案内されている店舗です（所在地は東京都目黒区自由が丘2丁目14-20 不二ビル 1F）。
           </p>
         </section>
                 

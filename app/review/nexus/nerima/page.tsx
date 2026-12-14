@@ -15,14 +15,15 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "Nexusジム 練馬店" },
-  { label: "エリア", value: "東京都練馬区（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間", value: "※公式サイトでご確認ください" },
+  { label: "住所", value: "〒176-0001 東京都練馬区練馬1丁目22-5 セラユートヨタマキタ 303号室（公式の店舗ページ・2026年12月14日確認）" },
+  { label: "公式の店舗名", value: "練馬店" },
+  { label: "営業時間", value: "8:00〜23:00（不定休）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
 const faqItems = [
   { q: "Nexusジム練馬店の料金はいくらですか？", a: "マンツーマンはライトコース（30分）月4回18,000円〜、ベーシックコース（60分）月4回34,000円〜、セミパーソナルコース（60分）は1人あたり月2回11,000円〜です（いずれも税込）。入会金は東日本55,000円・西日本33,000円（税込）で、無料体験当日の入会で東日本15,000円・西日本10,000円（西日本のライトコースは15,000円）です。各コースとも原則2ヶ月の継続が必要です（公式料金表・2026年12月13日確認）。" },
-  { q: "Nexusジム練馬店の最寄駅はどこですか？", a: "練馬駅から徒歩3分の立地です。詳しいアクセスは公式サイトでご確認ください。" },
+  { q: "Nexusジム練馬店の場所を教えてください。", a: "公式の店舗ページでは、所在地は〒176-0001 東京都練馬区練馬1丁目22-5 セラユートヨタマキタ 303号室と案内されています（2026年12月14日確認）。駅からの所要時間は公式サイトに記載がないため、当サイトでは掲載していません。Googleマップなどでご確認ください。" },
   { q: "Nexusジム練馬店のトレーナーの特徴を教えてください。", a: "資格を持つ専門トレーナーがマンツーマンで指導します。目標に合わせた個別プログラムの作成が特徴です。" },
   { q: "Nexusジム練馬店は体験トレーニングがありますか？", a: "はい、体験トレーニングを実施しています。詳細や予約は公式サイトでご確認ください。" },
 ];
@@ -54,7 +55,7 @@ export default function StorePage() {
       <ReviewSummary gymName="練馬店" />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">Nexusジム 練馬店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月14日</p>
         <p className="text-sm mb-6"><a href={affiliateLink} target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">Nexusジム の公式サイトはこちら</a></p>
         <section className="mb-10"><h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2><div className="overflow-x-auto"><table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden"><tbody>{basicInfo.map((row) => (<tr key={row.label} className="border-b border-gray-100"><th className="bg-gray-50 px-4 py-3 text-left font-medium text-gray-700 w-32 whitespace-nowrap">{row.label}</th><td className="px-4 py-3 text-gray-800">{row.value}</td></tr>))}</tbody></table></div></section>
         {/* CTA ボタン */}
@@ -62,7 +63,7 @@ export default function StorePage() {
           <a href="https://t.felmat.net/fmcl?ak=S7941C.1.L119607K.A132329L" target="_blank" rel="noopener noreferrer nofollow" className="inline-block bg-orange-500 text-white font-bold py-3 px-8 rounded-lg hover:bg-orange-600 transition-colors text-sm">無料カウンセリングを予約する</a>
         </div>
         <section className="mb-10"><h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">アクセス・地図</h2><div className="bg-gray-100 rounded-lg p-8 text-center"><p className="text-gray-600 mb-4">Nexusジム 練馬店の所在地をGoogleマップで確認できます。</p><a href="https://www.google.com/maps/search/Nexus+ジム+練馬店" target="_blank" rel="noopener noreferrer" className="inline-block bg-teal-600 text-white px-6 py-3 rounded-lg hover:bg-teal-700 transition-colors">Googleマップで見る</a></div></section>
-        <section className="mb-10"><h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2><p className="text-gray-700 leading-relaxed">Nexusジム練馬店は練馬駅から徒歩3分の立地にあるパーソナルジムです。</p></section>
+        <section className="mb-10"><h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2><p className="text-gray-700 leading-relaxed">Nexusジム練馬店は、公式の店舗ページで所在地を東京都練馬区練馬1丁目22-5 セラユートヨタマキタ 303号室と案内しているパーソナルジムです（駅からの所要時間は公式サイトに記載がありません）。</p></section>
 
                 
         <StorePrice brandSlug="nexus" brandName="Nexusジム" />
