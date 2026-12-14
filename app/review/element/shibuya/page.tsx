@@ -42,6 +42,7 @@ const faqJsonLd = {
 const relatedStores = [
   { name: "ELEMENT 新宿店", href: "/review/element/shinjuku/" },
   { name: "ELEMENT 池袋店", href: "/review/element/ikebukuro/" },
+  { name: "STUDIO KOMPAS 渋谷店", href: "/review/studio-kompas/shibuya/" },
 ];
 
 export default function StorePage() {
