@@ -121,7 +121,7 @@ export const BRAND_PRICES: BrandPrice[] = [
     price: "月額コース 月9,900円（税込）＋1回5,060円（税込）〜／回数券 8回64,240円・16回123,200円・24回179,520円・32回228,800円・40回272,800円（税込）",
     kind: "月額制", lowest: 9900, entry: "通常33,000円（税込）／キャンペーンで0円",
     officialUrl: "https://personal.rexer-group.com/", area: "赤坂・五反田（東京）、梅田中津・天六（大阪）、苦楽園・西宮（兵庫）の6店",
-    checkedOn: "2026年11月14日",
+    checkedOn: "2026年12月15日",
   },
   {
     slug: "fis-ladys", name: "fis.lady's",
@@ -136,7 +136,7 @@ export const BRAND_PRICES: BrandPrice[] = [
     price: "月額 月2回17,600円・月4回33,000円・月6回47,850円・月8回61,600円／回数券10回88,000円・20回165,000円・30回231,000円・40回286,000円／ボディメイクコンサル 2ヶ月16回281,600円・3ヶ月24回408,000円・6ヶ月48回720,000円（すべて税込・1回約60分）",
     kind: "月額制", lowest: 17600, entry: "現在無料（公式のよくある質問）",
     officialUrl: "https://the-personal-gym.com/price/", area: "全国50店舗以上（東京・大阪・名古屋・福岡ほか）",
-    checkedOn: "2026年11月25日",
+    checkedOn: "2026年12月15日",
   },
   {
     slug: "beyond", name: "BEYOND",
@@ -160,7 +160,7 @@ export const BRAND_PRICES: BrandPrice[] = [
     kind: "月額制", lowest: 18200, entry: "公式の料金ページ・よくある質問に記載なし（体験トレーニング0円）",
     officialUrl: "https://www.diet-undeux.jp/price/", area: "全国40店舗以上",
     note: "UNDEUX SUPERBODY LIFE と同じ料金ページです。公式サイトには現在この2プランのみ掲載されています。",
-    checkedOn: "2026年11月25日",
+    checkedOn: "2026年12月15日",
   },
   {
     slug: "lala-fit", name: "LALA FIT",
@@ -175,7 +175,7 @@ export const BRAND_PRICES: BrandPrice[] = [
     price: "月額 月2回19,800円・月4回37,400円・月6回52,800円／回数券10回99,000円・20回187,000円・30回264,000円／食事指導付16回236,500円・24回316,800円（すべて税込・60分）",
     kind: "月額制", lowest: 19800, entry: "5,500円（税込・公式料金表では無料キャンペーン中）",
     officialUrl: "https://www.raysgym.jp/raysgymprice", area: "埼玉県川越市（川越駅徒歩3分）",
-    checkedOn: "2026年11月25日",
+    checkedOn: "2026年12月15日",
   },
   {
     slug: "calorie-trade", name: "CALORIE TRADE JAPAN",

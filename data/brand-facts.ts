@@ -160,7 +160,7 @@ export const BRAND_FACTS: Record<string, BrandFacts> = {
     facts: [
       { label: "正式名称", value: "パーソナルジムラスタイル（表記はLastyle。「ラストスタイル」ではありません）", src: "https://www.last-style.com/" },
       { label: "運営会社", value: "株式会社ラスタイル（東京都豊島区東池袋3-1-1 サンシャイン60 11階）。設立年・資本金は記載なし", src: "https://www.last-style.com/company/" },
-      { label: "店舗", value: "店舗一覧は池袋東口本店（豊島区東池袋1-23-13 第一岡村ビル）のみ。別に新宿・代々木店（渋谷区代々木1-31-17）の店舗ページあり", src: "https://www.last-style.com/gym/" },
+      { label: "店舗", value: "店舗一覧は池袋東口本店（豊島区東池袋1-23-13 第一岡村ビル）・新宿西口店・荻窪・阿佐ヶ谷店の3店舗（2026年12月15日確認。新宿西口店・荻窪・阿佐ヶ谷店の住所は記載なし）。別に新宿・代々木店（渋谷区代々木1-31-17）の店舗ページあり", src: "https://www.last-style.com/gym/" },
       { label: "入会金", value: "通常50,000円（税抜）→ キャンペーンで25,000円（税抜・税込27,500円）", src: "https://www.last-style.com/" },
       { label: "料金（税込）", value: "スタンダード16回コース 1回60分・1回13,200円（16回で211,200円・当サイト計算）。8回コースは料金の記載なし（料金表は画像掲載）", src: "https://www.last-style.com/ikebukuro/" },
       { label: "返金保証", value: "全コース対象。セッション開始から30日以内に来店・書面で手続き。2%以上減量した場合、当日キャンセル・遅刻2回以上、食事報告3日以上なし、自己都合退会などは対象外", src: "https://www.last-style.com/" },

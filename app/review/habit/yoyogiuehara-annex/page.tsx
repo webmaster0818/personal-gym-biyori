@@ -21,7 +21,7 @@ const basicInfo = [
 
 const faqItems = [
   { q: "HABIT 代々木上原ANNEX店の料金はいくらですか？", a: "集中ダイエットコース（1回50分）は10回99,800円・16回142,400円・32回278,400円、回数券は4回39,300円、月額プランは週1回（月4回）29,780円〜です（いずれも税込）。入会金は通常30,000円（税込）で、体験当日に入会する場合は0円です。料金は全店舗共通で、公式の料金ページに掲載されています（2026年12月13日確認）。" },
-  { q: "HABIT 代々木上原ANNEX店の営業時間を教えてください。", a: "平日・土曜は7:00〜23:00、日曜・祝日は7:00〜20:00です（全店共通・公式のよくある質問）。年末年始の休業や臨時休業は公式サイトのお知らせでご確認ください。" },
+  { q: "HABIT 代々木上原ANNEX店の営業時間を教えてください。", a: "平日・土曜は7:00〜23:00、日曜・祝日は7:00〜20:00です（全店共通・公式のよくある質問）。各店舗の公式ページでは、年末年始（12月30日〜1月2日）は休業、1月3日は9:00〜18:00の営業と案内されています（2026年12月15日確認）。臨時休業は公式サイトのお知らせでご確認ください。" },
   { q: "HABIT 代々木上原ANNEX店は初心者でも大丈夫ですか？", a: "はい、初心者の方も利用できます。トレーナーが一から丁寧に指導します。" },
   { q: "HABIT 代々木上原ANNEX店の体験トレーニングはありますか？", a: "はい、体験トレーニングが用意されています。公式サイトから予約できます。" },
 ];
@@ -58,7 +58,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">HABIT 代々木上原ANNEX店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月13日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月15日（住所・営業時間・アクセスを公式の店舗ページで確認）</p>
         <p className="text-sm mb-6">
           <a href="https://t.felmat.net/fmcl?ak=D113571.1.L156651H.Q136169A" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">HABIT の公式サイトはこちら</a>
         </p>
@@ -94,7 +94,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            HABIT代々木上原ANNEX店は、代々木上原店の姉妹店として同じく駅徒歩1分の立地にオープンした店舗です。
+            HABIT代々木上原ANNEX店は、代々木上原店と同じ渋谷区西原3丁目にある店舗で、小田急小田原線・東京メトロ千代田線の代々木上原駅から徒歩1分です（公式の店舗ページ・2026年12月15日確認）。
           </p>
         </section>
 
