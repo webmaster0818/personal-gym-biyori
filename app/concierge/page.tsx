@@ -535,7 +535,7 @@ const stores: Store[] = [
   ]),
   /* ── THE PERSONAL GYM (no affiliate, mid) ────────────── */
   ...mkStores('THE PERSONAL GYM', {
-    price: '月額17,600円〜（月2回・入会金無料・公式11/25確認）',
+    price: '月額17,600円〜（月2回・入会金22,000円は体験当日の入会で無料・公式12/16確認）',
     priceCategory: 'mid',
     hours: '7:00〜23:00（多くの店舗）',
     lateNight: false,
