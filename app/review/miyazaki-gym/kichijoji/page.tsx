@@ -6,14 +6,16 @@ import ReviewSummary from "@/components/ReviewSummary";
 export const metadata: Metadata = {
   title: "MIYAZAKI GYM 吉祥寺店の口コミ・評判",
   description:
-    "MIYAZAKI GYM（ミヤザキジム）吉祥寺店の口コミ・評判をご紹介します。住所・アクセス・営業時間などの基本情報と、利用者の評価の傾向をご説明します。",
+    "MIYAZAKI GYM（ミヤザキジム）吉祥寺店の基本情報をご紹介します。所在地・最寄り駅からのアクセス・営業時間・料金を、公式サイトで確認した日付とともにご案内します。",
 };
 
 const basicInfo = [
   { label: "店舗名", value: "MIYAZAKI GYM（ミヤザキジム）吉祥寺店" },
-  { label: "エリア", value: "東京都武蔵野市（正確な所在地は公式サイト・Googleマップでご確認ください）" },
-  { label: "営業時間（ブランド標準）", value: "7:00〜23:00（店舗により異なります。公式サイトでご確認ください）" },
-  { label: "電話番号", value: "※公式サイトでご確認ください" },
+  { label: "所在地", value: "東京都武蔵野市吉祥寺本町1丁目11-30 サンロードプラザ ダイアパレス吉祥寺407号室（公式の店舗ページ・2026年12月17日確認）" },
+  { label: "アクセス", value: "吉祥寺駅北口からサンロード商店街を2分ほど歩いた先（公式の店舗ページ・2026年12月17日確認）" },
+  { label: "営業時間", value: "7:00〜23:00（公式の店舗ページ・2026年12月17日確認）" },
+  { label: "定休日", value: "無し（公式の店舗ページ・2026年12月17日確認）" },
+  { label: "お問い合わせ", value: "メールフォーム（公式の店舗ページに電話番号の記載はありません）" },
 ];
 
 const faqItems = [
@@ -56,7 +58,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           MIYAZAKI GYM 吉祥寺店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月16日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月17日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -89,7 +91,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            MIYAZAKI GYM吉祥寺店は、吉祥寺駅から徒歩5分に位置する月額制パーソナルジムです。有資格トレーナーが運動経験や体の状態に合わせてメニューをカスタマイズしてくれるため、初心者でも安心です。
+            MIYAZAKI GYM吉祥寺店は、吉祥寺駅北口からサンロード商店街を2分ほど歩いた先にある、回数制のコースと都度払いのパーソナルジムです。営業時間は7:00〜23:00、定休日はありません（<a href="https://miyazaki-gym.jp/shop/kichijozi/" target="_blank" rel="noopener noreferrer" className="underline">公式の吉祥寺店ページ</a>・2026年12月17日確認）。年末年始などの営業は変わる場合があるため、公式サイトのお知らせもあわせてご確認ください。
           </p>
         </section>
 

@@ -57,7 +57,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">24/7ワークアウト 新潟店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年5月</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月17日</p>
 
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">基本情報</h2>
@@ -90,7 +90,7 @@ export default function StorePage() {
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">店舗の概要</h2>
           <p className="text-gray-700 leading-relaxed">
-            24/7ワークアウト新潟店は、新潟駅から徒歩圏内に位置する新潟県唯一の店舗です。
+            24/7ワークアウト新潟店は、礎町のバス停から徒歩3分の場所にある新潟県唯一の店舗です（公式店舗ページ・2026年12月17日確認）。
           </p>
         </section>
                 

@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 
 const basicInfo = [
   { label: "店舗名", value: "RIZAP 錦糸町店" },
-  { label: "所在地", value: "東京都墨田区江東橋3-9-10 丸井錦糸町店 6F（RIZAP公式の店舗ページ・2026年11月20日確認）" },
-  { label: "営業時間（ブランド標準）", value: "7:00〜23:00（店舗により異なります。公式サイトでご確認ください）" },
+  { label: "所在地", value: "東京都墨田区江東橋3-9-10 丸井錦糸町店 6F（RIZAP公式の店舗ページ・2026年12月17日確認）" },
+  { label: "営業時間", value: "10:00〜22:00（RIZAP公式の店舗ページ・2026年12月17日確認）" },
   { label: "電話番号", value: "※公式サイトでご確認ください" },
 ];
 
@@ -23,7 +23,7 @@ const faqItems = [
   { q: "RIZAP錦糸町店の料金はいくらですか？", a: "RIZAP錦糸町店の料金はコースにより異なりますが、ベーシックコースは全16回（2ヶ月）で327,800円（税込）が目安です。入会金は55,000円（税込）です。最新の料金は公式サイトでご確認ください。" },
   { q: "RIZAP錦糸町店は結果にコミットできますか？", a: "はい、RIZAPは「結果にコミット」をコンセプトに、専属トレーナーがマンツーマンで指導します。食事指導・トレーニング・メンタルサポートの三位一体で目標達成を目指します。" },
   { q: "RIZAP錦糸町店に30日間返金保証はありますか？", a: "はい、RIZAPには30日間全額返金保証制度があります。公式サイトでは、プログラム開始から30日間はいかなる理由でも、納得できない場合にコース代金を全額返金するとしています。ただし、申し出の期限は入会時に契約したコースの初回利用日から30日以内で、手続きは来店のうえ書面で行う必要があります（電話・メール等では受け付けていません）。RIZAPで販売する物品は対象外で、保証を利用すると再入会はできません。会則第26条は返還対象を「支払い済みの諸費用」としているため、入会金の扱いは契約前に書面でご確認ください（出典: RIZAP公式「お支払い方法・返金保証」https://www.rizap.jp/guide/payment ・RIZAP会則 第26条 https://www.rizap.jp/images/rizap_kaisoku.pdf 、2026年11月21日確認）。" },
-  { q: "RIZAP錦糸町店のアクセスを教えてください。", a: "JR錦糸町駅南口、東京メトロ半蔵門線錦糸町駅出入口1から徒歩2分です（RIZAP公式の店舗ページ・2026年11月20日確認）。" },
+  { q: "RIZAP錦糸町店のアクセスを教えてください。", a: "JR錦糸町駅南口、東京メトロ半蔵門線錦糸町駅出入口1から徒歩2分です（RIZAP公式の店舗ページ・2026年12月17日確認）。" },
 ];
 
 const faqJsonLd = {
@@ -58,7 +58,7 @@ export default function StorePage() {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">RIZAP 錦糸町店の口コミ・評判</h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年11月20日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月17日</p>
         <p className="text-sm mb-6">
           <a href="https://px.a8.net/svt/ejp?a8mat=45E3Q1+EF60AA+3D3Q+6ARKX" target="_blank" rel="noopener noreferrer nofollow" className="text-teal-600 hover:underline font-medium">RIZAP の公式サイトはこちら</a>
         </p>

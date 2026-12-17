@@ -63,7 +63,7 @@ export default function StorePage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           24/7ワークアウト 銀座店の口コミ・評判
         </h1>
-        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年11月19日</p>
+        <p className="text-gray-500 text-sm mb-6">最終更新: 2026年12月17日</p>
 
         {/* ---------- 基本情報テーブル ---------- */}
         <section className="mb-10">
@@ -116,7 +116,7 @@ export default function StorePage() {
             店舗の概要
           </h2>
           <p className="text-gray-700 leading-relaxed">
-            24/7ワークアウト銀座店は、銀座駅から徒歩圏内に位置する都心型店舗です。
+            24/7ワークアウト銀座店は、新橋駅から徒歩1分の場所にある都心型店舗です（公式店舗ページ・2026年12月17日確認）。
           </p>
         </section>
                 
