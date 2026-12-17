@@ -197,14 +197,14 @@ export const BRAND_FACTS: Record<string, BrandFacts> = {
   },
   "calorie-trade": {
     name: "CALORIE TRADE JAPAN（カロリートレードジャパン）",
-    checkedAt: "2026年10月28日",
+    checkedAt: "2026年12月17日",
     facts: [
       { label: "運営会社", value: "株式会社EVANESS（愛知県一宮市・2019年設立）", src: "https://calorietradejapan.com/company/" },
       { label: "入会金", value: "50,000円", src: "https://calorietradejapan.com/plan/" },
-      { label: "料金（税込）", value: "短期集中（食事サポート付き）2ヶ月16回149,800円・3ヶ月24回198,800円／月プラン 月4回29,800円・月8回54,800円（店舗により異なる場合あり）", src: "https://calorietradejapan.com/plan/" },
-      { label: "店舗", value: "店舗一覧は名古屋瑞穂区・一宮本町・名古屋緑区・松戸八柱・宜野湾の5店舗（トップページは「全国に10店舗」と表記）", src: "https://calorietradejapan.com/store/" },
+      { label: "料金（税込）", value: "短期集中（食事サポート付き）2ヶ月16回99,800円・3ヶ月24回139,800円／月プラン 月4回29,800円・月8回54,800円（店舗により異なる場合あり）", src: "https://calorietradejapan.com/plan/" },
+      { label: "店舗", value: "店舗一覧は一宮本町・名古屋緑区の2店舗。名古屋瑞穂区・松戸八柱・宜野湾は店舗ごとの公式サイトあり（トップページは「全国に10店舗」と表記）", src: "https://calorietradejapan.com/store/" },
       { label: "体験", value: "無料カウンセリング60分（体験込みは＋30分）。体験 通常5,000円 → 現在無料", src: "https://calorietradejapan.com/faq/" },
-      { label: "店舗別の料金", value: "各店舗ページの料金は店舗ごとに異なる（例: 2ヶ月16回は松戸八柱店140,800円・一宮本町店149,800円・宜野湾店99,000円〈期間限定〉）", src: "https://calorietradejapan.com/store/" },
+      { label: "店舗別の料金", value: "各店舗ページの料金は店舗ごとに異なる（例: 2ヶ月16回は一宮本町店99,800円・名古屋緑区店149,800円・宜野湾店99,000円〈期間限定〉）", src: "https://calorietradejapan.com/store/" },
       { label: "返金保証", value: "公式の料金・FAQ・店舗ページに記載なし", src: "https://calorietradejapan.com/faq/" },
     ],
     qa: [

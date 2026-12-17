@@ -82,9 +82,9 @@ const APPLE_GYM_AFF = 'https://t.felmat.net/fmcl?ak=E45324.1.T82347J.A132329L';
 const stores: Store[] = [
   /* ── BEYOND (affiliate, premium) ─────────────────────── */
   ...mkStores('BEYOND', {
-    price: '月額8,250円〜 / 回あたり8,800円〜',
+    price: '回数券10回102,300円〜・2ヶ月16回コース290,400円（税込・入会金0円・公式12/17確認）',
     priceCategory: 'premium',
-    hours: '10:00〜22:00',
+    hours: '営業時間は店舗により異なる',
     lateNight: false,
     features: ['コンテスト入賞トレーナー', 'ボディメイク特化', '糖質制限なし食事指導'],
     purpose: ['ダイエット・減量', '筋肥大・ボディメイク', 'ストレス発散'],
@@ -102,10 +102,10 @@ const stores: Store[] = [
     ['大阪', '梅田', '/review/beyond/umeda/'],
     ['愛知', '名古屋', '/review/beyond/nagoya/'],
   ]),
-  /* ── RIZAP (affiliate, luxury) ───────────────────────── */
+  /* ── RIZAP (affiliate, premium) ───────────────────────── */
   ...mkStores('RIZAP', {
-    price: '2ヶ月 約38万円〜',
-    priceCategory: 'luxury',
+    price: 'BASICプラン2ヶ月16回 総額382,800円〜（税込・入会金55,000円を含む・公式12/17確認）',
+    priceCategory: 'premium',
     hours: '7:00〜23:00',
     lateNight: true,
     features: ['完全個室', '30日間返金保証', '食事管理徹底', '全国97店舗'],
@@ -123,24 +123,36 @@ const stores: Store[] = [
   ]),
   /* ── 24/7ワークアウト (no affiliate, premium) ─────────── */
   ...mkStores('24/7ワークアウト', {
-    price: '2ヶ月 約25万円〜',
+    price: '固定プラン 月4回33,440円〜・月8回65,120円（税込・入会金不要・公式12/17確認）',
     priceCategory: 'premium',
     hours: '7:00〜24:00',
     lateNight: true,
-    features: ['深夜24時まで営業', '3食食べるダイエット', '完全個室', '全国80+店舗'],
+    features: ['深夜24時まで営業', '3食食べるダイエット', '完全個室', '全国90店舗以上'],
     purpose: ['ダイエット・減量', '健康維持・運動不足解消'],
     intensity: ['しっかり追い込みたい', '本格的に結果を出したい'],
     options: ['食事指導あり', '手ぶらで通える', '完全個室', '深夜営業', '駅近(徒歩5分以内)'],
   }, [
     ['東京', '新宿', '/review/247workout/shinjuku/'],
-    ['東京', '渋谷', '/review/247workout/shibuya/'],
     ['東京', '池袋', '/review/247workout/ikebukuro/'],
     ['東京', '銀座', '/review/247workout/ginza/'],
-    ['神奈川', '横浜', '/review/247workout/yokohama/'],
-    ['大阪', '梅田', '/review/247workout/umeda/'],
     ['愛知', '名古屋', '/review/247workout/nagoya/'],
     ['福岡', '天神', '/review/247workout/fukuoka/'],
     ['北海道', '札幌', '/review/247workout/sapporo/'],
+  ]),
+  // 2026-12-17: 公式の店舗ページで最寄駅から徒歩7〜10分の店舗（「駅近」を付けない）
+  ...mkStores('24/7ワークアウト', {
+    price: '固定プラン 月4回33,440円〜・月8回65,120円（税込・入会金不要・公式12/17確認）',
+    priceCategory: 'premium',
+    hours: '7:00〜24:00',
+    lateNight: true,
+    features: ['深夜24時まで営業', '3食食べるダイエット', '完全個室', '全国90店舗以上'],
+    purpose: ['ダイエット・減量', '健康維持・運動不足解消'],
+    intensity: ['しっかり追い込みたい', '本格的に結果を出したい'],
+    options: ['食事指導あり', '手ぶらで通える', '完全個室', '深夜営業'],
+  }, [
+    ['東京', '渋谷', '/review/247workout/shibuya/'],
+    ['神奈川', '横浜', '/review/247workout/yokohama/'],
+    ['大阪', '梅田', '/review/247workout/umeda/'],
   ]),
   /* ── チキンジム (no affiliate, budget) ───────────────── */
   ...mkStores('チキンジム', {
@@ -175,9 +187,9 @@ const stores: Store[] = [
   ]),
   /* ── HABIT (affiliate, mid) ──────────────────────────── */
   ...mkStores('HABIT', {
-    price: '月額29,800円〜',
+    price: '月額プラン 月4回29,780円〜・2ヶ月16回142,400円（税込・公式12/17確認）',
     priceCategory: 'mid',
-    hours: '7:00〜23:00',
+    hours: '平日・土曜7:00〜23:00',
     lateNight: true,
     features: ['初心者特化', '手ぶらで通える', '完全個室', '都内中心'],
     purpose: ['ダイエット・減量', '健康維持・運動不足解消', '姿勢改善・腰痛改善'],
@@ -195,7 +207,7 @@ const stores: Store[] = [
   ]),
   /* ── FURDI (affiliate, budget, women-only) ───────────── */
   ...mkStores('FURDI', {
-    price: '月額7,678円〜',
+    price: '月額7,678円〜（年間契約のプレミアム会員・税込・一部店舗は異なる・公式12/17確認）',
     priceCategory: 'budget',
     hours: '6:00〜23:00',
     lateNight: true,
@@ -212,10 +224,10 @@ const stores: Store[] = [
     ['千葉', '船橋', '/review/furdi/funabashi/'],
     ['大阪', '梅田', '/review/furdi/umeda/'],
   ]),
-  /* ── Nexus (affiliate, budget) ───────────────────────── */
+  /* ── Nexus (affiliate, mid) ───────────────────────── */
   ...mkStores('Nexus', {
-    price: '月額18,800円〜',
-    priceCategory: 'budget',
+    price: '30分 月4回18,000円〜・60分 月4回34,000円〜（税込・入会金別途・公式12/17確認）',
+    priceCategory: 'mid',
     hours: '7:00〜23:00',
     lateNight: true,
     features: ['低価格パーソナル', '都度払い対応', '完全個室', '長期継続向き'],
@@ -305,7 +317,7 @@ const stores: Store[] = [
   ]),
   /* ── b-concept (no affiliate, mid, women-only) ───────── */
   ...mkStores('b-concept', {
-    price: '2ヶ月 約20万円〜',
+    price: '2ヶ月18回179,685円〜（税込・入会金0円・公式12/17確認）',
     priceCategory: 'mid',
     hours: '7:00〜23:00',
     lateNight: true,
@@ -322,29 +334,79 @@ const stores: Store[] = [
     ['愛知', '名古屋', '/review/b-concept/nagoya/'],
   ]),
   /* ── CALORIE TRADE JAPAN (affiliate, mid) ────────────── */
+  // 2026-12-17: 公式の料金表・店舗一覧・各店舗サイトで確認。料金と営業時間が店舗ごとに異なる
   ...mkStores('CALORIE TRADE JAPAN', {
-    price: '2ヶ月 約20万円〜',
+    price: '月4回29,800円〜（税込・入会金は店舗により異なる・公式12/17確認）',
     priceCategory: 'mid',
-    hours: '9:00〜22:00',
-    lateNight: false,
-    features: ['食事指導特化', '名古屋中心に展開', 'ダイエット指導実績豊富', '管理栄養士監修'],
+    hours: '8:00〜23:00',
+    lateNight: true,
+    features: ['食事指導', 'ウェア・シューズ無料貸し出し'],
     purpose: ['ダイエット・減量', '健康維持・運動不足解消'],
     intensity: ['しっかり追い込みたい', '本格的に結果を出したい'],
-    options: ['食事指導あり', '駅近(徒歩5分以内)'],
+    options: ['食事指導あり', '手ぶらで通える'],
+    affiliateUrl: CALORIE_TRADE_AFF,
+  }, [
+    ['愛知', '一宮', '/review/calorie-trade/ichinomiya/'],
+    ['愛知', '名古屋緑', '/review/calorie-trade/nagoya-midori/'],
+  ]),
+  ...mkStores('CALORIE TRADE JAPAN', {
+    price: '月2回16,500円〜・月4回29,700円（税込・入会金5,500円・公式12/17確認）',
+    priceCategory: 'mid',
+    hours: '24時間営業（不定休）',
+    lateNight: true,
+    features: ['食事指導', 'ウェア・シューズ無料貸し出し'],
+    purpose: ['ダイエット・減量', '健康維持・運動不足解消'],
+    intensity: ['しっかり追い込みたい', '本格的に結果を出したい'],
+    options: ['食事指導あり', '手ぶらで通える'],
     affiliateUrl: CALORIE_TRADE_AFF,
   }, [
     ['愛知', '名古屋瑞穂', '/review/calorie-trade/nagoya-mizuho/'],
-    ['愛知', '一宮', '/review/calorie-trade/ichinomiya/'],
-    ['愛知', '名古屋緑', '/review/calorie-trade/nagoya-midori/'],
+  ]),
+  ...mkStores('CALORIE TRADE JAPAN', {
+    price: '月2回16,500円〜・月4回30,800円（税込・入会金別途・公式12/17確認）',
+    priceCategory: 'mid',
+    hours: '24時間営業（日曜定休）',
+    lateNight: true,
+    features: ['食事指導', 'ウェア・シューズ無料貸し出し'],
+    purpose: ['ダイエット・減量', '健康維持・運動不足解消'],
+    intensity: ['しっかり追い込みたい', '本格的に結果を出したい'],
+    options: ['食事指導あり', '手ぶらで通える'],
+    affiliateUrl: CALORIE_TRADE_AFF,
+  }, [
     ['千葉', '松戸', '/review/calorie-trade/matsudo/'],
-    ['宮城', '仙台', '/review/calorie-trade/sendai/'],
-    ['大分', '別府', '/review/calorie-trade/beppu/'],
+  ]),
+  ...mkStores('CALORIE TRADE JAPAN', {
+    price: '月4回29,700円〜・2ヶ月16回99,000円（税込・期間限定・公式12/17確認）',
+    priceCategory: 'mid',
+    hours: '10:00〜22:00',
+    lateNight: false,
+    features: ['食事指導', 'ウェア・シューズ無料貸し出し'],
+    purpose: ['ダイエット・減量', '健康維持・運動不足解消'],
+    intensity: ['しっかり追い込みたい', '本格的に結果を出したい'],
+    options: ['食事指導あり', '手ぶらで通える'],
+    affiliateUrl: CALORIE_TRADE_AFF,
+  }, [
     ['沖縄', '宜野湾', '/review/calorie-trade/ginowan/'],
   ]),
-  /* ── RITA STYLE (affiliate, budget) ──────────────────── */
+  ...mkStores('CALORIE TRADE JAPAN', {
+    price: '',
+    priceUrl: 'https://calorietradejapan.com/store/',
+    priceCategory: 'mid',
+    hours: '営業時間は公式サイトで確認',
+    lateNight: false,
+    features: ['食事指導', 'ウェア・シューズ無料貸し出し', 'この店舗は公式の店舗一覧に掲載なし（12/17確認）'],
+    purpose: ['ダイエット・減量', '健康維持・運動不足解消'],
+    intensity: ['しっかり追い込みたい', '本格的に結果を出したい'],
+    options: ['食事指導あり', '手ぶらで通える'],
+    affiliateUrl: CALORIE_TRADE_AFF,
+  }, [
+    ['宮城', '仙台', '/review/calorie-trade/sendai/'],
+    ['大分', '別府', '/review/calorie-trade/beppu/'],
+  ]),
+  /* ── RITA STYLE (affiliate, mid) ──────────────────── */
   ...mkStores('RITA STYLE', {
-    price: '2ヶ月 約16万円〜',
-    priceCategory: 'budget',
+    price: '1ヶ月4回97,680円〜・2ヶ月16回259,380円（税込・入会金込み・公式12/17確認）',
+    priceCategory: 'mid',
     hours: '10:00〜22:00',
     lateNight: false,
     features: ['九州中心', '食事指導付き低価格', 'ダイエット特化', '完全個室'],
@@ -374,11 +436,13 @@ const stores: Store[] = [
   ]),
   /* ── VASE (affiliate, mid) ───────────────────────────── */
   ...mkStores('VASE', {
-    price: '月額4万円〜',
+    price: '',
+    // 2026-12-17: 公式サイトに接続できず料金を確認できないため、金額は出さず公式へ案内
+    priceUrl: 'https://personal-gym-vase.com/',
     priceCategory: 'mid',
     hours: '10:00〜22:00',
     lateNight: false,
-    features: ['少人数制', 'きめ細かい指導', 'アットホーム'],
+    features: ['少人数制', 'きめ細かい指導', 'アットホーム', 'この店舗は公式の店舗一覧に掲載なし（12/13確認）'],
     purpose: ['ダイエット・減量', '筋肥大・ボディメイク', '健康維持・運動不足解消'],
     intensity: ['無理なく楽しく', 'しっかり追い込みたい'],
     options: ['駅近(徒歩5分以内)'],
@@ -418,10 +482,10 @@ const stores: Store[] = [
     ['東京', '池袋', '/review/laststyle/ikebukuro/'],
     ['東京', '代々木', '/review/laststyle/shinjuku-yoyogi/'],
   ]),
-  /* ── Plez (affiliate, budget, online) ────────────────── */
+  /* ── Plez (affiliate, mid, online) ────────────────── */
   ...mkStores('Plez', {
-    price: '月額2万円〜',
-    priceCategory: 'budget',
+    price: '月あたり16,170円〜（税込・6ヶ月プラン・入会金10,780円別途・公式12/17確認）',
+    priceCategory: 'mid',
     hours: 'オンライン（24時間対応）',
     lateNight: true,
     features: ['オンライン専用', '自宅でトレーニング', '食事指導付き', '全国どこでも対応'],
@@ -512,9 +576,9 @@ const stores: Store[] = [
   ]),
   /* ── chocozap (no affiliate, budget) ─────────────────── */
   ...mkStores('chocozap', {
-    price: '月額3,278円',
+    price: '月額3,278円（税込・公式12/17確認）',
     priceCategory: 'budget',
-    hours: '24時間営業',
+    hours: '24時間営業（一部店舗を除く）',
     lateNight: true,
     features: ['24時間', 'セルフ型', '超低価格', '全国展開'],
     purpose: ['健康維持・運動不足解消', 'ストレス発散', 'ダイエット・減量'],
@@ -820,7 +884,7 @@ function buildReason(s: Store & { score: number }, a: Answers): string {
   else if (a.purpose === '筋肥大・ボディメイク') p.push(`${loc}本格的なボディメイクを目指す方には、${s.gymName}の${feat}が適しています`);
   else if (a.purpose === 'ブライダル準備') p.push(`${loc}ブライダル準備をされる方には、${s.gymName}の${feat}をおすすめします`);
   else p.push(`${loc}${a.purpose}を目的とする方には、${s.gymName}の${feat}が適しています`);
-  if (s.lateNight) p.push(`${s.hours}まで営業しており、仕事帰りでも通えます`);
+  if (s.lateNight) p.push(s.hours.includes('〜') ? `${s.hours}まで営業しており、仕事帰りでも通えます` : `${s.hours}で、仕事帰りでも通えます`);
   if (s.options.includes('駅近(徒歩5分以内)')) p.push('駅に近く、アクセスが便利です');
   if (s.options.includes('手ぶらで通える')) p.push('手ぶらで通えるため、荷物の心配がありません');
   if (s.options.includes('食事指導あり')) p.push('食事指導があり、効率的に結果を目指せます');

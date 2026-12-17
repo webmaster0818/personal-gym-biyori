@@ -20,6 +20,8 @@ export const metadata: Metadata = {
  * 口コミは各口コミサイトの件数・点数のみ掲載し、本文は転載しない。
  */
 const CHECKED = "2026年10月28日";
+// 2026-12-17: 公式料金表の短期集中プランが149,800円→99,800円・198,800円→139,800円に変わり、公式の店舗一覧は2店舗になっていた。各店舗ページも再確認
+const PRICE_CHECKED = "2026年12月17日";
 
 const SRC = {
   top: "https://calorietradejapan.com/",
@@ -43,8 +45,8 @@ function Src({ href, children }: { href: string; children: React.ReactNode }) {
 
 const summary = [
   { label: "どんなジムか", value: "株式会社EVANESS（愛知県一宮市）が運営する、ダイエットを主な目的としたパーソナルジムです。レッスン時間は30分か50分を選べます。男性も利用でき、公式FAQでは会員の男女比を3:7としています。" },
-  { label: "料金", value: "公式の料金表では、短期集中プラン（食事サポート付き）2ヶ月16回149,800円、月プラン月4回29,800円、入会金50,000円です（税込）。入会金を含めた2ヶ月16回の総額は199,800円です（当サイト計算）。ただし各店舗ページの料金は店舗ごとに異なり、2ヶ月16回は99,000円（宜野湾店・期間限定）から149,800円まで差があります。" },
-  { label: "店舗", value: "公式の店舗一覧に掲載されているのは、名古屋瑞穂区店・一宮本町店・名古屋緑区店・松戸八柱店・宜野湾店の5店舗です。トップページには「全国に10店舗展開」、松戸八柱店のページには「全国22店舗」と記載されており、表記が一致していません。" },
+  { label: "料金", value: "公式の料金表では、短期集中プラン（食事サポート付き）2ヶ月16回99,800円、月プラン月4回29,800円、入会金50,000円です（税込）。入会金を含めた2ヶ月16回の総額は149,800円です（当サイト計算・2026年12月17日確認）。ただし各店舗ページの料金は店舗ごとに異なり、2ヶ月16回は99,000円（宜野湾店・期間限定）から149,800円（名古屋緑区店のページの表記）まで差があります。" },
+  { label: "店舗", value: "公式の店舗一覧に掲載されているのは、一宮本町店と名古屋緑区店の2店舗です（2026年12月17日確認）。名古屋瑞穂区店・松戸八柱店・宜野湾店は一覧に掲載がありませんが、店舗ごとの公式サイトが公開されています。トップページには「全国に10店舗展開」、松戸八柱店のページには「全国22店舗」と記載されており、表記が一致していません。" },
   { label: "支払い", value: "分割払いは短期集中プランのみ、月1万円から利用できます。公式サイトでは、入会金と各プランの費用以外はかからない料金体系と説明しています。" },
   { label: "口コミ", value: "当サイトが確認した口コミサイトの掲載件数は各店舗1件程度で、傾向を判断できる件数ではありません。体験（通常5,000円・現在無料）で指導内容を確認することをおすすめします。" },
 ];
@@ -54,8 +56,8 @@ const basicInfo = [
   { label: "運営会社", value: "株式会社EVANESS（エヴァネス）。本社 愛知県一宮市、創業2018年3月・設立2019年9月。フランチャイズ加盟店を募集しています" },
   { label: "タイプ", value: "ダイエット向けのパーソナルジム（男女とも利用可）" },
   { label: "レッスン時間", value: "30分か50分を選択" },
-  { label: "料金", value: "公式料金表: 月4回29,800円〜／2ヶ月16回149,800円（税込）、入会金50,000円。店舗ごとに異なります" },
-  { label: "店舗", value: "公式店舗一覧に5店舗（愛知県3・千葉県1・沖縄県1）" },
+  { label: "料金", value: "公式料金表: 月4回29,800円〜／2ヶ月16回99,800円（税込）、入会金50,000円。店舗ごとに異なります" },
+  { label: "店舗", value: "公式店舗一覧に2店舗（愛知県）。ほかに店舗ごとの公式サイトがある店舗が3店舗（愛知県1・千葉県1・沖縄県1・2026年12月17日確認）" },
   { label: "貸し出し", value: "ウェア上下・シューズを無料で貸し出し（手ぶらで来店可）" },
 ];
 
@@ -91,12 +93,12 @@ const merits = [
 
 const demerits = [
   {
-    title: "公式店舗一覧の店舗が5店舗に限られる",
+    title: "公式サイトで確認できる店舗が5店舗に限られる",
     desc: "通える地域は愛知県（名古屋市・一宮市）、千葉県松戸市、沖縄県宜野湾市です。第三者サイトに掲載されている他地域の店舗は、公式店舗一覧に掲載されていません。",
   },
   {
     title: "店舗ごとに料金と入会金が異なる",
-    desc: "店舗ページの料金は店舗ごとに異なり、たとえば2ヶ月16回は松戸八柱店140,800円、一宮本町店149,800円です。通う店舗のページで金額をご確認ください。",
+    desc: "店舗ページの料金は店舗ごとに異なり、たとえば2ヶ月16回は一宮本町店99,800円、名古屋緑区店149,800円と記載されています。通う店舗のページで金額をご確認ください。",
   },
   {
     title: "返金保証の記載がない",
@@ -104,10 +106,10 @@ const demerits = [
   },
 ];
 
-// 2026-10-28: 公式料金ページ（calorietradejapan.com/plan/）の掲載値
+// 2026-12-17: 公式料金ページ（calorietradejapan.com/plan/）の掲載値
 const pricingPlans = [
-  { name: "短期集中（食事サポート付き）2ヶ月", duration: "16回", price: "149,800円", note: "税込。1回あたり約9,363円（入会金を除く・当サイト計算）" },
-  { name: "短期集中（食事サポート付き）3ヶ月", duration: "24回", price: "198,800円", note: "税込。1回あたり約8,283円（同）" },
+  { name: "短期集中（食事サポート付き）2ヶ月", duration: "16回", price: "99,800円", note: "税込。1回あたり約6,238円（入会金を除く・当サイト計算）" },
+  { name: "短期集中（食事サポート付き）3ヶ月", duration: "24回", price: "139,800円", note: "税込。1回あたり5,825円（同）" },
   { name: "月プラン 月4回", duration: "月4回", price: "29,800円/月", note: "税込。1回あたり7,450円" },
   { name: "月プラン 月8回", duration: "月8回", price: "54,800円/月", note: "税込。1回あたり6,850円" },
   { name: "継続プラン 月4回／月8回", duration: "短期集中からの延長者限定", price: "26,800円／49,800円", note: "税込。入会金は不要" },
@@ -116,27 +118,27 @@ const pricingPlans = [
 
 // 当サイト計算: 入会金50,000円＋プラン料金
 const totalRows = [
-  { plan: "短期集中 2ヶ月16回", total: "199,800円", per: "約12,488円" },
-  { plan: "短期集中 3ヶ月24回", total: "248,800円", per: "約10,367円" },
+  { plan: "短期集中 2ヶ月16回", total: "149,800円", per: "約9,363円" },
+  { plan: "短期集中 3ヶ月24回", total: "189,800円", per: "約7,908円" },
   { plan: "月プラン 月4回を2ヶ月（計8回）", total: "109,600円", per: "13,700円" },
   { plan: "月プラン 月8回を2ヶ月（計16回）", total: "159,600円", per: "9,975円" },
 ];
 
-// 2026-10-28: 公式の各店舗ページに掲載されている料金（税込）。キャンペーンは10月31日までの表記
+// 2026-12-17: 公式の各店舗ページ・店舗別サイトに掲載されている料金（税込）
 const storePrices = [
-  { name: "一宮本町店", src: "https://calorietradejapan.com/store/p38197/", short: "2ヶ月16回149,800円／3ヶ月24回198,800円", monthly: "月4回29,800円／月8回54,800円", entry: "22,000円（10月31日までキャンペーンで0円）" },
-  { name: "名古屋緑区店", src: "https://calorietradejapan.com/store/p538/", short: "2ヶ月16回149,800円／3ヶ月24回198,800円", monthly: "月4回29,800円／月8回54,800円", entry: "55,000円（10月31日までキャンペーンで0円）" },
-  { name: "松戸八柱店", src: "https://calorietradejapan.com/store/p38216/", short: "1ヶ月8回121,000円／2ヶ月16回140,800円／3ヶ月24回196,900円", monthly: "月2回19,800円／月4回35,200円／月6回52,800円／月8回70,400円", entry: "50,000円（10月31日まで25,000円）" },
-  { name: "宜野湾店", src: "https://calorietradejapan.com/store/p38235/", short: "2ヶ月16回99,000円／3ヶ月24回139,700円（期間限定）", monthly: "月4回29,700円／月8回49,500円（期間限定）", entry: "金額の記載なし（「今なら入会金無料」と表記）" },
-  { name: "名古屋瑞穂区店", src: "https://calorietradejapan.com/store/p38200/", short: "掲載なし", monthly: "50分 月2回16,500円／月4回29,700円／月8回55,000円（LINEでの毎日の食事管理込み）", entry: "金額の記載なし（入会時に2ヶ月分の会費が必要と記載）" },
+  { name: "一宮本町店", src: "https://calorietradejapan.com/ichinomiya/", short: "2ヶ月16回99,800円／3ヶ月24回139,800円", monthly: "月4回29,800円／月8回54,800円。回数券 4回35,000円／8回64,000円", entry: "店舗ページに金額の記載なし（公式料金表は50,000円）" },
+  { name: "名古屋緑区店", src: "https://calorietradejapan.com/midoriku/", short: "2ヶ月16回149,800円／3ヶ月24回198,800円（公式料金表の99,800円／139,800円と異なる）", monthly: "月4回29,800円／月8回54,800円", entry: "55,000円（キャンペーンで0円と表記）" },
+  { name: "松戸八柱店", src: "https://calorietradejapan-matsudo.com/", short: "掲載なし", monthly: "月2回16,500円／月4回30,800円／月8回48,400円。食事指導付き 月2回19,360円／月4回36,300円／月8回57,200円", entry: "50,000円（12月31日まで25,000円）" },
+  { name: "宜野湾店", src: "https://calorietradejapan-ginowan.com/", short: "2ヶ月16回99,000円／3ヶ月24回139,700円（期間限定）", monthly: "月4回29,700円／月8回49,500円（期間限定）", entry: "金額の記載なし（「入会金無料」と表記）" },
+  { name: "名古屋瑞穂区店", src: "https://calorietradejapan-mizuhoku.com/", short: "掲載なし", monthly: "50分 月2回16,500円／月4回29,700円／月8回55,000円（LINEでの毎日の食事管理込み）", entry: "5,500円" },
 ];
 
 const stores = [
   { name: "名古屋瑞穂区店", addr: "愛知県名古屋市瑞穂区瑞穂通8丁目", hours: "24時間営業・不定休" },
   { name: "一宮本町店", addr: "愛知県一宮市本町4丁目", hours: "8:00〜23:00・不定休" },
   { name: "名古屋緑区店", addr: "愛知県名古屋市緑区大将ヶ根", hours: "8:00〜23:00・不定休" },
-  { name: "松戸八柱店", addr: "千葉県松戸市松戸新田", hours: "8:00〜23:30" },
-  { name: "宜野湾店", addr: "沖縄県宜野湾市我如古", hours: "10:00〜22:00・年中無休" },
+  { name: "松戸八柱店", addr: "千葉県松戸市松戸新田", hours: "24時間・日曜定休" },
+  { name: "宜野湾店", addr: "沖縄県宜野湾市我如古", hours: "10:00〜22:00・不定休" },
 ];
 
 const reviewRows = [
@@ -147,10 +149,10 @@ const reviewRows = [
 ];
 
 const faqItems = [
-  { q: "カロリートレードジャパンの入会金はいくらですか？", a: "公式の料金ページでは50,000円と記載されています。店舗ページでは、一宮本町店22,000円、名古屋緑区店55,000円、松戸八柱店50,000円と店舗ごとに異なり、いずれも10月31日までのキャンペーンで割引の表記があります（2026年10月28日確認）。短期集中プランから継続プランに移る場合、入会金はかかりません。" },
-  { q: "入会金を含めた総額はいくらですか？", a: "公式料金表の金額で計算すると、短期集中プラン2ヶ月16回は入会金を含めて199,800円（1回あたり約12,488円）、3ヶ月24回は248,800円（1回あたり約10,367円）です（税込・当サイト計算）。店舗ごとに料金とキャンペーンが異なるため、実際の金額は通う店舗のページでご確認ください。" },
-  { q: "店舗はどこにありますか？", a: "公式の店舗一覧に掲載されているのは、名古屋瑞穂区店・一宮本町店・名古屋緑区店・松戸八柱店・宜野湾店の5店舗です。トップページには「全国に10店舗展開」と記載されているため、上記以外の地域の方は本社（050-3177-4904）にお問い合わせください。" },
-  { q: "分割払いはできますか？", a: "短期集中プランのみ、月1万円から分割払いができます（公式FAQ）。" },
+  { q: "カロリートレードジャパンの入会金はいくらですか？", a: "公式の料金ページでは50,000円と記載されています。店舗ページでは、名古屋緑区店55,000円（キャンペーンで0円と表記）、松戸八柱店50,000円（12月31日まで25,000円）、名古屋瑞穂区店5,500円と店舗ごとに異なります（2026年12月17日確認）。短期集中プランから継続プランに移る場合、入会金はかかりません。" },
+  { q: "入会金を含めた総額はいくらですか？", a: "公式料金表の金額で計算すると、短期集中プラン2ヶ月16回は入会金を含めて149,800円（1回あたり約9,363円）、3ヶ月24回は189,800円（1回あたり約7,908円）です（税込・当サイト計算）。店舗ごとに料金とキャンペーンが異なるため、実際の金額は通う店舗のページでご確認ください。" },
+  { q: "店舗はどこにありますか？", a: "公式の店舗一覧に掲載されているのは、一宮本町店と名古屋緑区店の2店舗です（2026年12月17日確認）。名古屋瑞穂区店・松戸八柱店・宜野湾店は一覧に掲載がありませんが、店舗ごとの公式サイトが公開されています。トップページには「全国に10店舗展開」と記載されているため、上記以外の地域の方は本社（050-3177-4904）にお問い合わせください。" },
+  { q: "分割払いはできますか？", a: "公式FAQでは、短期集中プランのみ月1万円から分割払いができると案内しています。松戸八柱店のサイトでは最大12回払いまで対応と記載されています（2026年12月17日確認）。" },
   { q: "食事制限は厳しい内容ですか？", a: "公式FAQによると、制限よりも、たんぱく質・脂質・糖質のバランスを基本に、食べる量とタイミング、摂取カロリーを助言する方針です。" },
   { q: "男性も通えますか？", a: "通えます。女性専用ではなく、公式FAQでは会員の男女比を3:7としています。" },
   { q: "無料体験はありますか？", a: "あります。無料カウンセリングは60分で、体験を含める場合は30分延長されます。体験は通常5,000円のところ、現在は無料と記載されています。" },
@@ -192,7 +194,7 @@ export default function CalorieTradeReview() {
           "name": "パーソナルジムびより"
         },
         "datePublished": "2026-04-01",
-        "dateModified": "2026-10-28"
+        "dateModified": "2026-12-17"
       }) }} />
       <Breadcrumb items={[{ name: "口コミ・レビュー", href: "/#ranking" }, { name: "CALORIE TRADE JAPAN" }]} />
 
@@ -200,7 +202,7 @@ export default function CalorieTradeReview() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">
           カロリートレードジャパンの口コミ・評判｜料金総額・公式5店舗・分割払いを検証
         </h1>
-        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年10月28日（公式の料金表・各店舗ページ・FAQ・運営会社情報を再確認し、口コミサイト別の件数を整理）</p>
+        <p className="text-gray-500 text-sm mb-4">最終更新: 2026年12月17日（公式の料金表・店舗一覧・各店舗ページを再確認し、料金と店舗の情報を更新。口コミの件数は2026年10月28日時点）</p>
 
         <section className="rounded-xl border border-teal-200 bg-teal-50/60 p-5 mb-6" aria-label="カロリートレードジャパンとは">
           <h2 className="font-bold text-gray-900 mb-3">カロリートレードジャパン（CALORIE TRADE JAPAN）とは：要点のまとめ</h2>
@@ -213,7 +215,7 @@ export default function CalorieTradeReview() {
             ))}
           </dl>
           <p className="text-xs text-gray-500 mt-3">
-            出典: <Src href={SRC.plan}>公式 料金表</Src>・<Src href={SRC.store}>公式 店舗一覧と各店舗ページ</Src>・<Src href={SRC.faq}>公式FAQ</Src>・<Src href={SRC.company}>運営会社情報</Src>（いずれも{CHECKED}確認）。料金・キャンペーンは変更される場合があります。
+            出典: <Src href={SRC.plan}>公式 料金表</Src>・<Src href={SRC.store}>公式 店舗一覧と各店舗ページ</Src>・<Src href={SRC.faq}>公式FAQ</Src>・<Src href={SRC.company}>運営会社情報</Src>（料金・店舗・FAQは{PRICE_CHECKED}、運営会社情報は{CHECKED}確認）。料金・キャンペーンは変更される場合があります。
           </p>
         </section>
 
@@ -232,7 +234,7 @@ export default function CalorieTradeReview() {
             <li><a href="#s3" className="text-teal-600 hover:underline">CALORIE TRADE JAPANの3つの強み</a></li>
             <li><a href="#s4" className="text-teal-600 hover:underline">CALORIE TRADE JAPANのメリット・デメリット</a></li>
             <li><a href="#s5" className="text-teal-600 hover:underline">CALORIE TRADE JAPANの料金（店舗別・総額）</a></li>
-            <li><a href="#s5b" className="text-teal-600 hover:underline">公式店舗一覧の5店舗</a></li>
+            <li><a href="#s5b" className="text-teal-600 hover:underline">公式サイトで確認できる5店舗</a></li>
             <li><a href="#s6" className="text-teal-600 hover:underline">カロリートレードジャパンの口コミ・評判（出典別の件数）</a></li>
             <li><a href="#s7" className="text-teal-600 hover:underline">CALORIE TRADE JAPANのよくある質問</a></li>
             <li><a href="#s8" className="text-teal-600 hover:underline">CALORIE TRADE JAPANが気になった方へ</a></li>
@@ -329,7 +331,7 @@ export default function CalorieTradeReview() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">出典: <Src href={SRC.plan}>公式 料金表</Src>（{CHECKED}確認）。レッスン時間は30分か50分を選べますが、料金表に時間別の金額の記載はありません。</p>
+          <p className="text-xs text-gray-500 mt-3">出典: <Src href={SRC.plan}>公式 料金表</Src>（{PRICE_CHECKED}確認）。レッスン時間は30分か50分を選べますが、料金表に時間別の金額の記載はありません。</p>
 
           <h3 className="text-lg font-bold mt-8 mb-3">入会金を含めた総額（公式料金表で計算）</h3>
           <div className="overflow-x-auto">
@@ -378,11 +380,11 @@ export default function CalorieTradeReview() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">※ 税込。各店舗ページを{CHECKED}に確認した掲載値です。キャンペーンは各店舗ページに「10月1日〜10月31日」などの期間の記載があります。宜野湾店の料金は「期間限定」と表記されています。</p>
+          <p className="text-xs text-gray-500 mt-3">※ 税込。各店舗ページを{PRICE_CHECKED}に確認した掲載値です。宜野湾店の料金は「期間限定」と表記されています。</p>
         </section>
 
         <section className="mb-12">
-          <h2 id="s5b" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">公式店舗一覧の5店舗</h2>
+          <h2 id="s5b" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">公式サイトで確認できる5店舗</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
               <thead>
@@ -403,7 +405,7 @@ export default function CalorieTradeReview() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">出典: <Src href={SRC.store}>公式 店舗一覧</Src>（{CHECKED}確認）。駅探PICKSなどの第三者サイトには旭川・仙台・新潟・大阪・姫路・小倉・別府などの店舗が掲載されていますが、公式の店舗一覧には掲載されていません。</p>
+          <p className="text-xs text-gray-500 mt-3">出典: <Src href={SRC.store}>公式 店舗一覧</Src>と各店舗のサイト（{PRICE_CHECKED}確認）。公式の店舗一覧に掲載されているのは一宮本町店・名古屋緑区店の2店舗で、ほかの3店舗は店舗ごとの公式サイトの記載です。駅探PICKSなどの第三者サイトには旭川・仙台・新潟・大阪・姫路・小倉・別府などの店舗が掲載されていますが、公式の店舗一覧には掲載されていません。</p>
         </section>
 
         {/* 中間CTA */}
@@ -417,7 +419,7 @@ export default function CalorieTradeReview() {
 
         <section className="mb-12">
           <h2 id="s6" className="text-xl font-bold mb-4 pb-2 border-b-2 border-teal-500">カロリートレードジャパンの口コミ・評判（出典別の件数）</h2>
-          <p className="text-sm text-gray-700 leading-relaxed mb-4">当サイトでは{CHECKED}に、公式店舗一覧の店舗が掲載されている口コミサイトと、「カロリートレードジャパン 口コミ」で上位に表示される記事を確認しました。個別の投稿文は転載していません。</p>
+          <p className="text-sm text-gray-700 leading-relaxed mb-4">当サイトでは{CHECKED}に、上記の店舗が掲載されている口コミサイトと、「カロリートレードジャパン 口コミ」で上位に表示される記事を確認しました。個別の投稿文は転載していません。</p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-sm border border-gray-200 rounded-lg overflow-hidden">
               <thead>

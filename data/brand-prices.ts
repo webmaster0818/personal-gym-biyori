@@ -179,10 +179,10 @@ export const BRAND_PRICES: BrandPrice[] = [
   },
   {
     slug: "calorie-trade", name: "CALORIE TRADE JAPAN",
-    price: "短期集中（食事サポート付き）2ヶ月16回149,800円・3ヶ月24回198,800円／月プラン 月4回29,800円・月8回54,800円（税込）／継続プラン（延長者限定）月4回26,800円・月8回49,800円",
+    price: "短期集中（食事サポート付き）2ヶ月16回99,800円・3ヶ月24回139,800円／月プラン 月4回29,800円・月8回54,800円（税込）／継続プラン（延長者限定）月4回26,800円・月8回49,800円",
     kind: "月額制", lowest: 29800, entry: "50,000円",
     officialUrl: "https://calorietradejapan.com/plan/", area: "全国（公式に「店舗により料金が異なる場合あり」の注記）",
-    checkedOn: "2026年12月6日",
+    checkedOn: "2026年12月17日",
   },
   {
     slug: "4f-gym", name: "4F",
