@@ -11,5 +11,4 @@ export const themes: Theme[] = [
   { slug: "onaka-naizoushibou", title: "お腹まわりと内臓脂肪", lead: "腹囲の基準と、運動で言えること・言えないことを分けて説明します。", published: true },
   { slug: "undou-busoku", title: "運動不足の解消", lead: "国のガイドの目安と、年代別の運動習慣・歩数（令和6年調査）を紹介します。", published: true },
   { slug: "koureisha-kintore", title: "高齢者の筋トレ", lead: "高齢者向けの推奨事項とサルコペニアの予防、シニア向けコースのある公式情報を紹介します。", published: true },
-  { slug: "sorigoshi", title: "反り腰", lead: "公的資料や医師監修の資料で確認できる範囲に限って作成します。", published: false },
 ];

@@ -53,7 +53,7 @@ export default function Page() {
             <tr><th scope="col">活動（強度）</th><th scope="col">50kg</th><th scope="col">60kg</th><th scope="col">70kg</th><th scope="col">80kg</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">速歩10分（4.0メッツ）</th><td className="num">20kcal</td><td className="num">30kcal</td><td className="num">35kcal</td><td className="num">40kcal</td></tr>
+            <tr><th scope="row">速歩10分（4.0メッツ）</th><td className="num">25kcal</td><td className="num">30kcal</td><td className="num">35kcal</td><td className="num">40kcal</td></tr>
           </tbody>
         </table>
         <caption>出典：厚生労働省「健康づくりのための身体活動・運動ガイド2023」PDF 38ページの表（確認日：{CHECKED}）。ガイドの注記では、強度（メッツ）×時間（h）×体重（kg）の式から安静時のエネルギー量を引き、5kcal単位で示した値とされています。</caption>
