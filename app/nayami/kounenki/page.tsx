@@ -11,6 +11,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/kounenki/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "更年期の体重と運動｜内臓脂肪と骨の変化、公的資料がすすめる運動",
   description:
     "閉経の前後で、内臓脂肪がつきやすくなることや骨密度の減少が加速することを、厚生労働省事業のヘルスケアラボとe-ヘルスネットの記載で整理しました。骨に刺激が加わる運動、筋トレの目安、受診したほうがよい場合を出典と確認日つきでまとめています。",

@@ -10,6 +10,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/youtsuu-kintore/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "腰痛があるときの筋トレ｜始める前の確認と、国のガイドに書かれた4つの工夫",
   description:
     "腰痛は国民生活基礎調査（2022年）で男女とも自覚症状の1位です。腰痛がある人が筋トレを始める前に確認したいこと、国の身体活動・運動ガイド2023に書かれた工夫、運動を中止するサインを、出典と確認日つきでまとめています。",

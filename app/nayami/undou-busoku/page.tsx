@@ -11,6 +11,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/undou-busoku/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "運動不足の解消｜国のガイドの目安と、年代別の運動習慣・歩数（令和6年調査）",
   description:
     "運動不足を解消したいときの目安を、厚生労働省の身体活動・運動ガイド2023で確認しました。令和6年国民健康・栄養調査の年代別の運動習慣と歩数、短い時間の積み重ねでもよいとするガイドの回答、始め方の例を出典と確認日つきでまとめています。",

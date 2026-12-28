@@ -10,6 +10,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/katakori-nekoze/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "肩こり・猫背と筋トレ｜座りすぎとの関係と、姿勢改善メニューのあるジムの公式情報",
   description:
     "肩こりは国民生活基礎調査（2022年）で男女とも自覚症状の2位です。国の身体活動・運動ガイド2023に書かれた座りすぎと肩こりの関係、座りっぱなしを減らす目安、姿勢改善のメニューがあるパーソナルジムの公式情報を、出典と確認日つきでまとめています。",

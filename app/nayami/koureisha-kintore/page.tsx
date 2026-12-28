@@ -10,6 +10,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/koureisha-kintore/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "高齢者の筋トレとサルコペニア予防｜国のガイドの推奨と、家でできる椅子スクワット",
   description:
     "高齢者向けの身体活動・運動の推奨（1日約6,000歩、多要素な運動を週3日以上、筋トレ週2〜3日）、サルコペニアとフレイルの説明、家でできる椅子スクワット、シニア向けコースのあるジムの公式情報を、出典と確認日つきでまとめています。",

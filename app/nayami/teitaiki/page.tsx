@@ -11,6 +11,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/teitaiki/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "ダイエットの停滞期はなぜ起こる？国のガイドで分かる仕組みと消費エネルギーの計算",
   description:
     "ダイエットを続けると体重が減りにくくなる理由を、厚生労働省の身体活動・運動ガイド2023の記載と、体重別の消費エネルギーの表から説明します。停滞を感じたときに見直す点も、出典と確認日つきでまとめています。",

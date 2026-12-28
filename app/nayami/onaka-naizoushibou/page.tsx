@@ -10,6 +10,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/onaka-naizoushibou/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "ぽっこりお腹と内臓脂肪｜腹囲の基準、年代別の肥満の割合、運動で言えること",
   description:
     "内臓脂肪の目安となる腹囲の基準（男性85cm・女性90cm）、令和6年国民健康・栄養調査の年代別の肥満者の割合、体脂肪1kg＝約7,000kcalの考え方を、出典と確認日つきでまとめています。お腹だけを狙った運動について公的資料で言えることも整理しました。",

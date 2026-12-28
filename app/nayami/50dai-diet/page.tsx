@@ -11,6 +11,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/50dai-diet/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "50代のダイエット｜30〜40代と比べた基礎代謝と必要エネルギーの差（食事摂取基準2025年版）",
   description:
     "50代になると、必要なエネルギーはどのくらい変わるのか。日本人の食事摂取基準（2025年版）の基礎代謝基準値と推定エネルギー必要量を30〜49歳と50〜64歳で比べ、体重が同じ場合の差を計算しました。50代男性の運動習慣のデータもあわせて紹介します。",

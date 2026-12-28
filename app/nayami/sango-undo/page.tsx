@@ -11,6 +11,8 @@ import { SRC, CHECKED } from "@/lib/sources";
 const PATH = "/nayami/sango-undo/";
 
 export const metadata: Metadata = {
+  // 公開（施主許可済み）：このページだけ index。サイト共通の noindex（site.indexable=false）は他ページに残す
+  robots: { index: true, follow: true },
   title: "産後の運動とダイエットはいつから？公的資料で分かることと始める前の確認",
   description:
     "産後に運動やダイエットを始める時期は、産後の健診で医師に確認するのが基本です。国の身体活動・運動ガイド2023での産後の女性の扱い、授乳中に増える食事の量（食事摂取基準2025年版）、家でできる骨盤底筋体操を、出典と確認日つきでまとめています。",
